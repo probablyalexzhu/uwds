@@ -18,8 +18,696 @@ showPagination: false
 We've been around for a while and the results speak for themselves.
 {{< /lead >}}
 
+2026
+----
+
+### Canadian Universities Debating Championship 2026
+
+Team UW Why would I deceive you?: Advait and Alex
+
+Team UW Warden Daughter or Accomplice Son: Taira and Elaine
+
+Team UW Guests of the J Tobin Hotel: Jonathan and Acon
+
+Team UW Use Your Brain: Nonit and Emily
+
+Team IND Hunger-bar-gate: Jessica T and Alice
+
+Judges: Ted, Eric and Nyx
+
+Results: UW Use Your Brain sweeps the novice bracket and wins the Novice Championship! UW Why would I deceive you? and UW Warden Daughter or Accomplice Son break to quarterfinals
+
+Alex places best open speaker
+
+Advait places 2nd best open speaker
+
+Taira places 8th best open speaker
+
+Elaine places 12th best open speaker
+
+Nonit places 13th best novice speaker
+
+Ted wins a Top 5 Institutional Judge Award, chairs novice semifinals, and panels semifinals and grand finals
+
+### Laurier Golden Cup 2026
+
+Team UW Where the Vampires Hangout: Acon and Jonathan
+
+Team UW LB: Grace and Jayda
+
+Team UW GS: Emily and Charlie
+
+Team UW LJ: Jack and Garvit
+
+Swing: Taira
+
+Judges: Alex, Jessica T, Advait, Alice, Arman and Eric
+
+Results: UW Where the Vampires Hangout and UW LJ break to open semifinals, UW LB breaks to novice finals
+
+Garvit places top novice speaker
+
+Jack places 4th best novice speaker
+
+Jonathan places 8th best open speaker
+
+Acon places 12th best open speaker
+
+Alex, Jessica T, Advait, Alice, Arman and Eric all break as judges
+
+### Chancellor's Cup 2026
+
+Team UW too little, too late: Advait and Nonit
+
+Team UW C: Jessica T and Sarah
+
+Team UW A: Ted and Jessica C
+
+Team UW D: Acon and Thomas
+
+Team Hybrid HH/UW NI: Nyx and Ibrahim
+
+Judges: Breanna and Sitansh
+
+Results: UW too little, too late, UW C and HH/UW NI break to semifinals
+
+Advait places 5th best open speaker
+
+Nyx places 6th best open speaker
+
+Ted places 10th best open speaker
+
+Sarah, Jessica T and Nonit tie for 15th best open speaker
+
+Nonit places 3rd best novice speaker
+
+### Hart House IV 2026
+
+Team UW We're Here Because We're Here: Alex and Advait
+
+Team UW Frankly Sunstruck: Frank and Andy
+
+Team UW SY: Eric and Eva
+
+Team IND MC: Taira and Guo
+
+Judges: Arman, Nyx, Elaine and Raed
+
+Results: UW We're Here Because We're Here breaks 5th to quarterfinals
+
+Alex places 13th best open speaker
+
+Advait places 18th best open speaker
+
+Andy and Frank tie for 14th best novice speaker
+
+Nyx and Elaine break as judges, Nyx panels novice semifinals, Elaine chairs open semifinals and panels grand finals
+
+### Western IV 2026
+
+Team Waterloo Chen & Ren: Ted and Jessica C
+
+Results: Waterloo Chen & Ren breaks to semifinals
+
+### Unity Cup 2026
+
+Team UW hugh meower and playboy kitten: Acon and Jonathan
+
+Team UW Erase One Piece: Rudy and Emmy
+
+Team UW GR: Nonit and Jack
+
+Judges: Jad and Ricky
+
+Results: UW GR wins the Novice Championship, keeping Waterloo's Unity Cup novice winning streak alive! UW hugh meower and playboy kitten breaks to open finals and finishes as runners up
+
+Nonit places top novice speaker and 8th best open speaker
+
+Jack places 4th best novice speaker
+
+Jonathan places 6th best open speaker
+
+Acon places 7th best open speaker
+
+### Central Novice 2026
+
+Team UW LS: Frank and Andy
+
+Team UW YS: Eric and Rohan
+
+Judge: Mohamed
+
+Equity: Nyx
+
+Results: UW LS breaks to semifinals, Nyx breaks as a judge
+
+Frank places 2nd best speaker
+
+Andy places 8th best speaker
+
+Rohan places 10th best NHSE speaker
+
+### Tartu Pre-EUDC 2026
+
+Team Chen & Ren: Ted and Jessica C
+
+Results: Chen & Ren breaks to semifinals
+
+Ted ties for 7th best speaker
+
+Jessica C places 10th best speaker
+
+### Waterloo IV 2026
+
+Team Waterloo: Arman and Shaurya
+
+Team Hybrid LN: Eric and Clara
+
+Results: Acon, Advait, Elaine and Guo break as judges
+
+Eric places 10th best novice speaker
+
+### Middlebury IV 2026
+
+Team Hybrid john is tanner than I remember: Jonathan and Brandon
+
+Team Hybrid UWODS they didnt send me their team name: Eric and Hileri
+
+Results: john is tanner than I remember breaks to finals
+
+Jonathan places 5th best speaker
+
+Eric ties for 4th best novice speaker
+
+### Berkeley IV 2026
+
+Team Hybrid Burrito Is Imminent: Alex and Anders
+
+Results: Burrito Is Imminent breaks to finals
+
+Alex places 7th best speaker
+
+### North American Universities Debating Championship 2026
+
+Team Waterloo A: Taira and Guo
+
+Results: Alex breaks as a judge
+
+### Lord Dorchester Cup 2026
+
+Team Hybrid a yelling advantage: Advait and Ayal
+
+Team Hybrid wuhan haifa powered up remix: Jonathan and David
+
+Results: a yelling advantage breaks to finals, wuhan haifa powered up remix breaks to semifinals
+
+Advait ties for 8th best speaker
+
+### Seagram's IV 2026
+
+Team Hybrid UW(O)DS RA: Arman and Richard
+
+Team Waterloo Bread & Spice: Shira and Emma
+
+Team Waterloo eight nineeee: Acon and Richard
+
+Tournament Director: Jonathan
+
+CAs: Jonathan, Advait and Taira
+
+Tabs: Ted
+
+Equity: Alice
+
+Judges: Elizabeth, Guo, Jessica C, Jessica T, Nyx and Sarah
+
+Results: Advait, Guo, Jessica C, Jessica T, Jonathan, Taira and Ted break as judges
+
+Acon places 3rd best novice speaker
+
+### McGill IV 2026
+
+Team Waterloo Je Suis Geek en Tabarnak: Taira and Guo
+
+Team Waterloo What The Fuck is Mcgill: Elaine and Advait
+
+Team Hybrid Get it While it's Cold: Jonathan and David
+
+Team Hybrid UW(O)DS AA: Acon and Aarian
+
+Team Waterloo SM: Simran and Mohamed
+
+Results: Waterloo Je Suis Geek en Tabarnak breaks to semifinals
+
+Acon ties for 10th best novice speaker
+
+### Ottawa IV 2026
+
+Team Waterloo goosing it at rizz club: Ted and Jonathan
+
+Team Waterloo ZL: Acon
+
+Team Hybrid westerloo: Arman and Richard
+
+Results: westerloo breaks to novice finals
+
+Acon ties for 5th best novice speaker
+
+Arman places 9th best novice speaker
+
+### Sofia World Universities Debating Championship 2026
+
+Team Waterloo A: Alex and Advait
+
+Team Waterloo B: Taira and Guo
+
+Team Waterloo C: Nyx and Jonathan
+
+Judges: Ted, Alice and Jessica T
+
+Results: Waterloo A finishes on 17 points and breaks to partial double octofinals, finishing 48th in the world. This is the first time since 1991 that a Waterloo team has broken at Worlds! ([UWaterloo news](https://uwaterloo.ca/software-engineering/news/waterloo-team-breaks-world-universities-debating))
+
+Waterloo B finishes on 15 points, Waterloo C finishes on 12 points
+
+Ted chairs 4 rounds
+
+2025
+----
+
+### Vienna Pre-WUDC 2025
+
+Team Waterloo Apna time aayega: Alex and Advait
+
+Team Hybrid Mech in Sofia: Acon and Bilguun
+
+Results: Waterloo Apna time aayega breaks to quarterfinals
+
+### Singapore Debate Open 2025
+
+Team Hybrid budget raymond qiu: Alex and Way
+
+Results: budget raymond qiu breaks to semifinals
+
+### Laurier Golden Cup 2025
+
+Team Hybrid schools with dubs: Arman and Richard
+
+Team UW Bring Back MC/DC Erotica: Sarah and Jessica C
+
+Team Waterloo NB stands for no bitches: Nyx and Acon
+
+Team UW ES: Emma and Shira
+
+Team UW HH: Haoming and Haadi
+
+CA: Ted
+
+Judges: Jonathan and Elaine
+
+Results: schools with dubs, UW Bring Back MC/DC Erotica and Waterloo NB stands for no bitches break to semifinals
+
+Elaine, Ted and Jonathan break as judges, Elaine chairs grand finals
+
+### Canadian Universities Debating Championship 2025
+
+Team Waterloo stealing alex zhu's partner pt 2: Advait and Ted
+
+Team Waterloo Homecoming 🕷️: Nyx and Jonathan
+
+Team Waterloo Society 145 study room: Taira and Acon
+
+Team Waterloo I ain't talking about Eiffel's: Simran and Mohamed
+
+Tournament Director: Nyx
+
+Tabs: Elaine
+
+Judges: Jessica C and Akshat
+
+Results: Waterloo stealing alex zhu's partner pt 2 and Waterloo Homecoming 🕷️ break to quarterfinals
+
+Acon places 2nd best novice speaker
+
+Jessica C and Akshat break as judges
+
+### Chancellor's Cup 2025
+
+Team Hybrid stealing alex zhu's partner pt 1: Ted and David
+
+Team #1 goomy supporters :3: Elaine and Sherry
+
+Team UW Far From Home: Nyx and Jonathan
+
+Team UW 404 appendix not found: Matthew and Acon
+
+Team UW SM: Simran and Mohamed
+
+Equity: Alice
+
+Judges: Emma, Madhav and Jessica C
+
+Results: Hybrid stealing alex zhu's partner pt 1 breaks to open semifinals, UW 404 appendix not found breaks to novice finals
+
+Ted places 9th best open speaker
+
+Jessica C breaks as a judge
+
+### Unity Cup 2025
+
+Team Overprotective Older Siblings: Nyx and Bilguun
+
+Team Waterloo six seeeven: Acon and Haoming
+
+Team Waterloo Group 7 💎 💰 🪜 🔦 🥷: Emma and Shira
+
+Team Waterloo Bakanation ✊🏽: Mohamed and Simran
+
+CA: Ted
+
+Results: Waterloo six seeeven wins the Novice Championship, Waterloo Group 7 💎 💰 🪜 🔦 🥷 breaks to novice finals, Overprotective Older Siblings breaks to open semifinals
+
+Ted breaks as a judge and chairs novice finals
+
+### Oxford Charity Open 2025
+
+Team elaine ⊕ advait: Alex and Taira
+
+Results: elaine ⊕ advait wins the bronze final
+
+### Hart House IV 2025
+
+Team Waterloo taira ⊕ alex: Elaine and Advait
+
+Team Waterloo ET: Ted and Nyx
+
+Team Waterloo LM: Leonardo and Madhav
+
+Team recent sad relationship spec holders: Jaclyn and Acon
+
+Equity: Alice
+
+Judges: Emma and Shira
+
+Results: Waterloo taira ⊕ alex breaks to quarterfinals
+
+### Central Novice 2025
+
+Team UW AA: Ally and Acon
+
+Team UW AC: Arman and Charlie
+
+Team UW Kama Lime: Emma and Kali
+
+Team UW The Goofy Gooberz: Mohamed and Simran
+
+Judges: Ted and Nyx
+
+Results: UW AC wins NHSE finals, UW AA breaks to open semifinals
+
+Acon places 3rd best open speaker
+
+Arman places 8th best open speaker and top NHSE speaker
+
+Ally places 5th best NHSE speaker
+
+Charlie places 9th best NHSE speaker
+
+### Princeton IV 2025
+
+Team Waterloo you won't be an ocean away: Alex and Advait
+
+Team Hybrid 2 gay 2 asian: Ted and Aubrey
+
+Results: Waterloo you won't be an ocean away breaks to quarterfinals
+
+### Tokyo IV 2025
+
+Team Hybrid Red October: Alex and Anders
+
+Results: Red October breaks to finals
+
+Alex ties for 10th best speaker
+
+### Drexel Pre-WUDC 2025
+
+Team Hybrid Who's gonna portage the boats?: Alex and Annika
+
+Results: Who's gonna portage the boats? breaks to quarterfinals
+
+### Ottawa Open 2025
+
+Team Waterloo AFC Parkdale: Alex and Advait
+
+Team Waterloo MC: Taira and Guo
+
+Team Waterloo RZ: Ted and Eddy
+
+Team Waterloo/Carleton KP: Nyx and Kaylie
+
+Results: Waterloo AFC Parkdale breaks to semifinals
+
+### Warwick Pre-EUDC 2025
+
+Team Hybrid Zhu-ko & Hum-iroh take on Ba Sing Se: Alex and Humam
+
+Team Hybrid uw(o)ds (t)ed: Ted and Edward
+
+Team Hybrid 4 am start 😄 3 am start 😢: Nyx and Bilguun
+
+Results: Zhu-ko & Hum-iroh take on Ba Sing Se breaks to semifinals
+
+### Waterloo IV 2025
+
+Team Waterloo BC: Jessica C and Sarah
+
+Team Waterloo XS: Daisy and Shrirang
+
+Team Waterloo Regret Reality: Adit and Kevin
+
+Team Waterloo NEWSbreakers: Robert and Prashanth
+
+Team Waterloo Battery Boys: Jackson and Nafay
+
+Results: Elaine breaks as a judge
+
+Jessica C places 4th best novice speaker
+
+### Zagreb Pre-EUDC 2025
+
+Team Waterloo still waiting for the 504 streetcar: Alex and Advait
+
+Results: Waterloo still waiting for the 504 streetcar breaks to quarterfinals
+
+### North American Universities Debating Championship 2025
+
+Team Waterloo 1: Advait and Alex
+
+Team Waterloo 2: Elaine and Taira
+
+Team Waterloo 3: Nihal and Jaclyn
+
+Judge: Guo
+
+Results: Guo breaks as a judge
+
+### McGill IV 2025
+
+Team Hybrid HH/UW BG: Guo and Adam
+
+Team Hybrid HH/UW ZZ: Alex and David
+
+Team UW SR: Ted and Advait
+
+Team UW ZM: Elaine and Taira
+
+Team UW BM: Ally and Sarah
+
+Team UW LS: Simran and Mohamed
+
+Judges: Muriel and Nihal
+
+Results: HH/UW BG breaks to semifinals, UW SR and UW ZM break to quarterfinals
+
+### Canadian Parliamentary National Championship 2025
+
+Team UWaterloo x UofT tsundere: Guo and Cam
+
+Team Organised Chaos: Sayan and Angie
+
+Team Waterloo Batson Banks: Ted and Jonathan
+
+Results: UWaterloo x UofT tsundere breaks to semifinals, Waterloo Batson Banks breaks to quarterfinals
+
+Ted places 5th best open speaker
+
+Guo places 6th best open speaker
+
+### Leger Cup 2025
+
+Team UW Fear is the mind-killer: Alex and Ananya
+
+Team UW Epic of the musical brainrot: Alice and Muriel
+
+Team UW TunaMisu: Nihal and Jessica C
+
+Team UW Overthinking Out Loud: Mohamed and Simran
+
+Team UW CZ: Leonardo and Raysing
+
+Team UW GM: Emma and Ally
+
+Judges: Ted, Jessica T, Hamza and Kali
+
+Results: UW Fear is the mind-killer wins grand finals, UW TunaMisu wins novice finals
+
+Alex places 2nd best open speaker
+
+Ananya places 4th best open speaker
+
+Jessica C places 2nd best novice speaker
+
+Ted, Jessica T and Hamza break as judges, Ted chairs semifinals and Jessica T chairs novice finals
+
+### Sutherland IV 2025
+
+Team UW Walking talking WUDC manual: Ted and Muriel
+
+Team UW NS: Scott and Nihal
+
+Results: UW Walking talking WUDC manual breaks to quarterfinals
+
+Ted places 5th best open speaker
+
+Muriel places 9th best open speaker
+
+### Father Roger Guindon Cup 2025
+
+Team Hybrid Hart House/Waterloo Snorlax: Alex and David
+
+Team Independent CF: Guo and Annika
+
+Team Waterloo Borscht and Road Initiative: Ted and Jonathan
+
+Team Waterloo You let him eat the biohazard cream cheese???: Advait and Ananya
+
+Team Waterloo anti-cube: Elaine and Taira
+
+Results: Hart House/Waterloo Snorlax breaks to grand finals, Independent CF and Waterloo Borscht and Road Initiative break to partial quarterfinals
+
+Alex places 10th best open speaker
+
+### Panama World Universities Debating Championship 2025
+
+Team Waterloo A: Alex and Guo
+
+Team Waterloo B: Ted and Advait
+
+Team Waterloo C: Elaine and Taira
+
+Judges: Alice and Nyx
+
+Results: Waterloo A, Waterloo B and Waterloo C each finish on 14 points
+
 2024
 ----
+
+### Canadian Universities Debating Championship 2024
+
+Team UWDS Money Masala: Shaurya and Jonathan
+
+Team UWDS Perfectly Normal: Sayan and Shreya
+
+Team UWDS ZZ: Leonardo and Jess
+
+Tournament Directors: Ted and Nyx
+
+CAs: Alex and Guo
+
+Tabs: Sam and Saharsh
+
+Equity: Alice
+
+Social Directors: Elaine and Taira
+
+Judges: Adam, Alex, Alex, Ananya, Angela, Elaine, Guo, Jessica, Muriel, Saharsh, Sam, Sanjana, Taira and Ted
+
+Results: UWDS Money Masala and UWDS Perfectly Normal break to novice finals
+
+Jonathan places 4th best novice speaker
+
+Sayan places 8th best novice speaker
+
+Shaurya places 10th best novice speaker
+
+Alex, Alice, Elaine, Guo, Jessica and Ted break as judges
+
+### Chancellor's Cup 2024
+
+Team UW guorb and alexagon: Guo and Alex
+
+Team UW garc marneau dumbass punkimg: Taira and Elaine
+
+Team UW charlie and tao revenge tour: Ted and Advait
+
+Team UW Who's Yer Fawder: Nyx and Jonathan
+
+Team UW do NOT put our roommates in the same room: Jaclyn and Sayan
+
+DCA: Alice
+
+Judges: Alice and Saharsh
+
+Results: UW Who's Yer Fawder wins the Novice Championship, UW guorb and alexagon breaks to grand finals
+
+Alex places 7th best open speaker
+
+Guo places 10th best open speaker
+
+Nyx places 3rd best novice speaker
+
+Jonathan places 4th best novice speaker
+
+Alice breaks as a judge
+
+### Unity Cup 2024
+
+Team UW Earl Grey: Ted and Nyx
+
+Results: UW Earl Grey wins grand finals
+
+Nyx places 2nd best open speaker
+
+Ted places 3rd best open speaker
+
+### Hart House IV 2024
+
+Team Waterloo moo deng and pesto: Alex and Guo
+
+Team Waterloo B: Ananya and Inqiyad
+
+Team Waterloo charlie and tao: Ted and Advait
+
+Team Waterloo concepts of a plan: Elaine and Taira
+
+Team Waterloo Open to Network: Eric and Angela
+
+Judges: Alice and Nyx
+
+Results: Waterloo moo deng and pesto breaks to semifinals
+
+### Central Novice 2024
+
+Team UW Watermelon: Sam and Nyx
+
+Team UW JK: Manal and Krisha
+
+Team UW SG: Anish and Sayan
+
+Judges: Alex, Guo and Ted
+
+Results: UW Watermelon wins NHSE finals
+
+Alex, Guo and Ted break as judges
 
 ### Canadian Parliamentary National Championship 2024
 
