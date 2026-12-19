@@ -1,6 +1,6 @@
 ---
 title: How To Get Involved
-date: 2024-02-11
+date: 2026-12-19
 showDate: false
 showWordCount: false
 showReadingTime: false
@@ -26,7 +26,7 @@ start going to tournaments. Also take a look at our [tournament results](/result
 
 For the most updated information, please refer to our [How to Join](/join) page. 
 
-A weekly meeting typically starts with a quick debate lesson by our VP Training, followed by a debate round on a different motion each week! After the debate round, our judges give a call on who won the round, explanation for the call, as well as some feedback on how each team could improve for next time.
+A weekly meeting typically starts with a quick debate lesson by our VP Training team, followed by a debate round on a different motion each week! After the debate round, our judges give a call on who won the round, explanation for the call, as well as some feedback on how each team could improve for next time. We usually get dinner afterwards.
 
 ## Tournaments
 {{< badge >}}

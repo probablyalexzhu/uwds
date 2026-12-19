@@ -1,6 +1,6 @@
 ---
 title: Results
-date: 2024-02-09
+date: 2026-12-19
 showDate: false
 showWordCount: false
 showReadingTime: false
@@ -13,8 +13,6 @@ showComments: false
 showRecent: false
 showPagination: false
 ---
-
-{{< carousel images="gallery/*" aspectRatio="16-9" interval="2500" >}}
 
 {{< lead >}}
 We've been around for a while and the results speak for themselves.
@@ -732,9 +730,9 @@ According to our records, UW Debate competed!
 
 ...
 
-2006
+1981
 ----
 
 ### University of Waterloo Debate Society Was Established
 
-For full tabs for any tournament, check out [Western's Tabs Archive](https://westerndebate.com/tabs) and feel free to join our Discord server to ask for any!
+More records: [CUSID Wikipedia](https://en.wikipedia.org/wiki/Canadian_University_Society_for_Intercollegiate_Debate)
