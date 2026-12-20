@@ -1,5 +1,6 @@
 ---
 title: How To Get Involved
+weight: 1
 date: 2026-12-19
 showDate: false
 showWordCount: false

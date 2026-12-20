@@ -1,5 +1,6 @@
 ---
 title: Novice Guide
+weight: 3
 date: 2026-12-19
 showDate: false
 showWordCount: false
