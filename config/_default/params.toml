@@ -6,6 +6,7 @@
 # https://blowfish.page/docs/configuration/#theme-parameters
 
 colorScheme = "dabate"
+images = ["og.jpg"] # default preview image when links are shared
 defaultAppearance = "dark" # valid options: light or dark
 autoSwitchAppearance = true
 

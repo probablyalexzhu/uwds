@@ -9,6 +9,16 @@
     <copyright>© 2026 University of Waterloo Debate Club</copyright>
     <lastBuildDate>Sat, 19 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://debate.uwaterloo.ca/index.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>2026</title>
+      <link>https://debate.uwaterloo.ca/results/2026/</link>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>https://debate.uwaterloo.ca/results/2026/</guid>
+      <description>Sofia WUDC, NAUDC, Hart House, CUDC and more, including the CUDC 2026 Novice Championship</description>
+      <media:content xmlns:media="http://search.yahoo.com/mrss/" url="https://debate.uwaterloo.ca/results/2026/featured.jpg" />
+    </item>
+    
+    <item>
       <title>How To Get Involved</title>
       <link>https://debate.uwaterloo.ca/resources/get-involved/</link>
       <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
@@ -29,6 +39,16 @@
     </item>
     
     <item>
+      <title>2025</title>
+      <link>https://debate.uwaterloo.ca/results/2025/</link>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>https://debate.uwaterloo.ca/results/2025/</guid>
+      <description>Panama WUDC, Hart House, CUDC, Waterloo IV and more</description>
+      <media:content xmlns:media="http://search.yahoo.com/mrss/" url="https://debate.uwaterloo.ca/results/2025/featured.jpg" />
+    </item>
+    
+    <item>
       <title>Novice Guide</title>
       <link>https://debate.uwaterloo.ca/resources/novice/</link>
       <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
@@ -36,6 +56,36 @@
       <guid>https://debate.uwaterloo.ca/resources/novice/</guid>
       <description>Collection of resources for new debaters to help you get started</description>
       <media:content xmlns:media="http://search.yahoo.com/mrss/" url="https://debate.uwaterloo.ca/resources/novice/feature.png" />
+    </item>
+    
+    <item>
+      <title>2024</title>
+      <link>https://debate.uwaterloo.ca/results/2024/</link>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>https://debate.uwaterloo.ca/results/2024/</guid>
+      <description>Vietnam WUDC, CUDC, Hart House, Leger Cup and more</description>
+      <media:content xmlns:media="http://search.yahoo.com/mrss/" url="https://debate.uwaterloo.ca/results/2024/featured.jpg" />
+    </item>
+    
+    <item>
+      <title>2023</title>
+      <link>https://debate.uwaterloo.ca/results/2023/</link>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>https://debate.uwaterloo.ca/results/2023/</guid>
+      <description>Madrid WUDC, Hart House, Chancellor&amp;rsquo;s Cup and more</description>
+      <media:content xmlns:media="http://search.yahoo.com/mrss/" url="https://debate.uwaterloo.ca/results/2023/featured.jpg" />
+    </item>
+    
+    <item>
+      <title>1981-2022</title>
+      <link>https://debate.uwaterloo.ca/results/1981-2022/</link>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>https://debate.uwaterloo.ca/results/1981-2022/</guid>
+      <description>Toronto WUDC 1991 break, Hart House, Western IV, Chancellor&amp;rsquo;s Cup and more</description>
+      <media:content xmlns:media="http://search.yahoo.com/mrss/" url="https://debate.uwaterloo.ca/results/1981-2022/featured.png" />
     </item>
     
     <item>
@@ -55,16 +105,6 @@
       
       <guid>https://debate.uwaterloo.ca/join/</guid>
       <description>How to join UW Debate</description>
-      
-    </item>
-    
-    <item>
-      <title>Results</title>
-      <link>https://debate.uwaterloo.ca/results/</link>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
-      
-      <guid>https://debate.uwaterloo.ca/results/</guid>
-      <description>We&amp;rsquo;ve been around for a while and the results speak for themselves.</description>
       
     </item>
     

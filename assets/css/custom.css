@@ -2,6 +2,33 @@
 html {
     font-size: 13pt;
   }
+/* Sponsor/organization logos on the About page.
+   Padding applies in both modes so the gallery layout doesn't shift
+   when switching appearance; the light tile only shows in dark mode. */
+.gallery img[src^="sponsors/"] {
+    height: 140px;
+    object-fit: contain;
+    padding: 14px;
+    border-radius: 12px;
+}
+.dark .gallery img[src^="sponsors/"] {
+    background-color: #f5f5f5;
+}
+@media (max-width: 640px) {
+    .gallery img[src^="sponsors/"] {
+        height: 80px;
+        padding: 8px;
+        border-radius: 8px;
+    }
+}
+
+/* Article banner images: the theme's fixed heights make a very wide strip
+   on desktop (~3.5:1) that crops photos too tightly. Use a 2.4:1 banner. */
+.single_hero_basic {
+    height: auto !important;
+    aspect-ratio: 2.4 / 1;
+}
+
 /* Instagram embeds: centred card with consistent spacing */
 .ig-embed {
   display: flex;

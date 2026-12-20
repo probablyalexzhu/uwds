@@ -206,7 +206,7 @@ Jumanah Ahmed and Meehakk Mulani break 7th to semi-finals
 
 Jumanah Ahmed places 10th best open speaker and 2nd best novice speaker
 
-![](tournaments/guindon%202019.png)
+![](tournaments/guindon%202019.jpg)
 
 ### McMaster Pro-Ams 2019
 
@@ -234,7 +234,7 @@ Jumanah Ahmed and Towseef **break 1st to novice finals and win novice championsh
 
 {{< instagram-post id="B35ZMxuAPrp" >}}
 
-![](tournaments/hhiv%202019.png)
+![](tournaments/hhiv%202019.jpg)
 
 ### NAW*DC 2019
 
@@ -257,7 +257,7 @@ Waterloo Debate hosts!
 
 Jumanah Ahmed and Jeffrey break to novice semi-finals
 
-![](tournaments/naudc%202019.png)
+![](tournaments/naudc%202019.jpg)
 
 ### Central Novice 2019
 
@@ -282,13 +282,13 @@ Sid Dadlani breaks as a judge
 ### Winter Carnival 2019
 
 Meehakk Mulani and Yoni break 7th to quarterfinals
-![](tournaments/wcarnival%202019.png)
+![](tournaments/wcarnival%202019.jpg)
 
 ### Leger Cup 2018
 
 Mallory breaks as a judge
 
-![](tournaments/leger%202018.png)
+![](tournaments/leger%202018.jpg)
 
 ### Mexico World Universities Debating Championship 2018
 
@@ -306,7 +306,7 @@ David Yin and Jeric Pauig break to quarterfinals
 
 Jeric Pauig breaks to semi-finals
 
-![](tournaments/colgate%202017.png)
+![](tournaments/colgate%202017.jpg)
 
 ### Leger Cup 2017 🎤
 
@@ -318,10 +318,10 @@ Jeric Pauig **places best speaker** 🎤
 
 Brian Forbes places 9th best speaker
 
-![](tournaments/leger%202017.png)
+![](tournaments/leger%202017.jpg)
 
 ### NAW*DC 2017
-![](tournaments/nawdc%202017.png)
+![](tournaments/nawdc%202017.jpg)
 
 ### Monkhouse IV 2017
 
@@ -354,7 +354,7 @@ Chris Braithwaite places 9th best speaker
 ![](tournaments/leger%202016.png)
 
 ### NAW*DC 2016
-![](tournaments/nawdc%202016.png)
+![](tournaments/nawdc%202016.jpg)
 
 ### HHIV 2016
 ![](tournaments/hhiv%202016.png)
@@ -373,10 +373,10 @@ Brian Forbes places 5th best speaker
 
 Sid Dadlani, Chris Braithwaite and Brooke break as judges
 
-![](tournaments/guelph%202016.png)
+![](tournaments/guelph%202016.jpg)
 
 ### Central Novice 2016
-![](tournaments/cnovs%202016.png)
+![](tournaments/cnovs%202016.jpg)
 
 ...
 
