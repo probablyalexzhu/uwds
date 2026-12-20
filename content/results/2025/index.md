@@ -111,7 +111,7 @@ Jessica Chen breaks as a judge
 
 **CA:** Ted Ren
 
-**Results:** Waterloo six seeeven wins the Novice Championship, Waterloo Group 7 💎 💰 🪜 🔦 🥷 breaks to novice finals, Overprotective Older Siblings breaks to open semifinals
+**Results:** Waterloo six seeeven **wins the Novice Championship** 🏆, Waterloo Group 7 💎 💰 🪜 🔦 🥷 breaks to novice finals, Overprotective Older Siblings breaks to open semifinals
 
 Waterloo Bakanation ✊🏽 is the reserve novice break
 
@@ -157,11 +157,11 @@ Ted Ren breaks as a judge and chairs novice finals
 
 **Judges:** Ted Ren and Nyx Kucharski
 
-**Results:** UW AC wins NHSE finals, UW AA breaks to open semifinals
+**Results:** UW AC **wins NHSE finals** 🏆, UW AA breaks to open semifinals
 
 Acon Lin places 3rd best open speaker
 
-Arman Sydykhanov places 8th best open speaker and top NHSE speaker
+Arman Sydykhanov places 8th best open speaker and **top NHSE speaker** 🎤
 
 Ally MacLeod places 5th best NHSE speaker
 
@@ -345,7 +345,7 @@ Guo Chen places 6th best open speaker
 
 **Judges:** Ted Ren, Jessica Tobin, Hamza and Kali Asmussen
 
-**Results:** UW Fear is the mind-killer wins grand finals, UW TunaMisu wins novice finals
+**Results:** UW Fear is the mind-killer **wins grand finals** 🏆, UW TunaMisu **wins novice finals** 🏆
 
 Alex Zhu places 2nd best open speaker
 

@@ -75,7 +75,7 @@ Ananya Bose places 10th best Novice speaker
 
 **Judges:** Ibrahim and Ben
 
-**Results:** Waterloo BW wins Novice Championship
+**Results:** Waterloo BW **wins Novice Championship** 🏆
 
 Tanishq Bomman places 3rd best Novice speaker
 
@@ -129,7 +129,7 @@ Jumanah Ahmed and Mir Abdullah Al Rakib break to open finals
 
 ### McMaster Pro-Ams 2020 🏆
 
-Chris Braithwaite and Inqiyad Patwary break 1st to quarterfinals
+Chris Braithwaite and Inqiyad Patwary **break 1st to quarterfinals** 🏆
 
 Chris Braithwaite places 4th best open speaker
 
@@ -153,7 +153,7 @@ Jumanah Ahmed places 3rd best open speaker
 
 ### Chancellor's Cup 2020 🏆
 
-Meehakk Mulani and Jun win open championship
+Meehakk Mulani and Jun **win open championship** 🏆
 
 Jumanah Ahmed and Mir Abdullah Al Rakib break to open finals
 
@@ -163,7 +163,7 @@ Meehakk Mulani places 6th best open speaker
 
 ### Western IV 2020 🏆
 
-Chris Braithwaite and Jeric Pauig win open championship
+Chris Braithwaite and Jeric Pauig **win open championship** 🏆
 
 Jumanah Ahmed and Mir Abdullah Al Rakib break to open finals
 
@@ -213,7 +213,7 @@ Jumanah Ahmed is DCA member
 
 ### Chancellor's Cup 2019 🏆
 
-Jumanah Ahmed and Towseef break 4th and win open championship
+Jumanah Ahmed and Towseef break 4th and **win open championship** 🏆
 
 Meehakk Mulani and Corey break 5th to semi-finals
 
@@ -229,7 +229,7 @@ Meehakk Mulani places 7th best open speaker
 
 Chris Braithwaite and Tianzhi break to open semi-finals
 
-Jumanah Ahmed and Towseef break 1st to novice finals and win novice championship
+Jumanah Ahmed and Towseef **break 1st to novice finals and win novice championship** 🏆
 
 {{< instagram-post id="B35ZMxuAPrp" >}}
 
@@ -274,7 +274,7 @@ Nawal and Jessica break to quarterfinals
 
 ### Hart House IV 2018 🏆
 
-Brent and Ivy wins open championship, thus becoming eligible for HWS Round Robin
+Brent and Ivy **wins open championship** 🏆, thus becoming eligible for HWS Round Robin
 
 Sid Dadlani breaks as a judge
 
@@ -313,7 +313,7 @@ Brian Forbes and Jeric Pauig break 4th to semi-finals
 
 Shaan and Patrick break to novice finals
 
-Jeric Pauig places best speaker
+Jeric Pauig **places best speaker** 🎤
 
 Brian Forbes places 9th best speaker
 
@@ -342,7 +342,7 @@ Chris Braithwaite and Jeric Pauig break 7th to quarterfinals.
 
 Jeric Pauig and Chris Braithwaite break 4th to semi-finals
 
-Andrew Chen and Kinton Cheung break to novice finals and win novice championship
+Andrew Chen and Kinton Cheung break to novice finals and **win novice championship** 🏆
 
 Sid Dadlani breaks as a judge
 
@@ -360,11 +360,11 @@ Chris Braithwaite places 9th best speaker
 
 ### Royal City Tournament Guelph 2016 🏆🎤
 
-Andrew Chen and Kinton Cheung break 1st to finals.
+Andrew Chen and Kinton Cheung **break 1st to finals** 🏆
 
 Sam and Brian Forbes break 4th to semi-finals.
 
-Andrew Chen places best speaker
+Andrew Chen **places best speaker** 🎤
 
 Kinton Cheung places 4th best speaker
 
@@ -434,7 +434,7 @@ Sid Dadlani, Chris Braithwaite and Brooke break as judges
 
 ### Toronto World Universities Debating Championship 1991 💥
 
-**Results:** Waterloo A breaks 6th to double octofinals, Waterloo's last break at Worlds until Sofia 2026
+**Results:** Waterloo A **breaks 6th to double octofinals** 💥, Waterloo's last break at Worlds until Sofia 2026
 
 ## 1989
 

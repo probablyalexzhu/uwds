@@ -67,7 +67,7 @@ Alex Zhu, Alice Qi, Elaine Zhao, Guo Chen, Jessica and Ted Ren break as judges
 
 **Judges:** Alice Qi and Saharsh Suryadevara
 
-**Results:** UW Who's Yer Fawder wins the Novice Championship, UW guorb and alexagon breaks to grand finals
+**Results:** UW Who's Yer Fawder **wins the Novice Championship** 🏆, UW guorb and alexagon breaks to grand finals
 
 Alex Zhu places 7th best open speaker
 
@@ -83,7 +83,7 @@ Alice Qi breaks as a judge
 
 **UW Earl Grey:** Ted Ren and Nyx Kucharski
 
-**Results:** UW Earl Grey wins grand finals
+**Results:** UW Earl Grey **wins grand finals** 🏆
 
 Nyx Kucharski places 2nd best open speaker
 
@@ -117,7 +117,7 @@ Ted Ren places 3rd best open speaker
 
 **Judges:** Alex Zhu, Guo Chen and Ted Ren
 
-**Results:** UW Watermelon wins NHSE finals
+**Results:** UW Watermelon **wins NHSE finals** 🏆
 
 Alex Zhu, Guo Chen and Ted Ren break as judges
 
@@ -149,17 +149,17 @@ Alex Zhu, Guo Chen and Ted Ren break as judges
 
 **Results:** 
 
-UW May thy knife chip and shatter! win grand finals
+UW May thy knife chip and shatter! **win grand finals** 🏆
 
 Hybrid UW(O)DS Présidents breaks to grand finals
 
-UW England is our city! wins novice finals
+UW England is our city! **wins novice finals** 🏆
 
 Alex Zhu and Ananya Bose tie for 2nd open speaker
 
 Ted Ren places 4th best open speaker
 
-Nyx Kucharski places 5th best open speaker and top novice speaker
+Nyx Kucharski places 5th best open speaker and **top novice speaker** 🎤
 
 Alice Qi places 9th best open speaker 4th novice speaker
 

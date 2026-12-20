@@ -39,7 +39,7 @@ showPagination: false
 
 **Results:** UW nvm we’re barack 🫡 break to finals, UW Covfefe and Hamberders breaks to novice finals, Alice Qi breaks as a judge
 
-Guo Chen places 10th open speaker and top novice speaker
+Guo Chen places 10th open speaker and **top novice speaker** 🎤
 
 Alex Zhu places 2nd novice speaker
 
@@ -82,7 +82,7 @@ Arul Kumar places 6th novice speaker
 
 **Results:** UW Kessel dogs breaks to open finals, UW Flames breaks to NHSE finals and finishes as runner ups, Ted Ren breaks as a judge
 
-Alex Zhu places top speaker
+Alex Zhu **places top speaker** 🎤
 
 Jonathan Lyashko places 3rd best speaker
 
@@ -105,7 +105,7 @@ Advait Sangle places 2nd NHSE speaker
 
 **Results:** 
 
-UW retiring any 2nd now wins Senior Championship
+UW retiring any 2nd now **wins Senior Championship** 🏆
 
 UW BP breaks to senior finals
 
@@ -165,11 +165,11 @@ Elaine Zhao places 10th open speaker and 7th Novice speaker
 
 **Results:** Waterloo BM breaks to open semi finals, Hybrid John Cook: last dance breaks to open quarter finals, Waterloo Ted Cruz 🤝 Modi breaks novice semi finals, Muriel Wang breaks as a judge
 
-Jumanah Ahmed places best open speaker
+Jumanah Ahmed **places best open speaker** 🎤
 
 Mir Abdullah Al Rakib places 2nd open speaker
 
-Ananya Bose breaks 5th open speaker and best Novice speaker
+Ananya Bose breaks 5th open speaker and **best Novice speaker** 🎤
 
 Taira Mehta places 7th open speaker and 2nd Novice speaker
 
