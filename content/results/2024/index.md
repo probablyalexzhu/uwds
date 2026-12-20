@@ -47,6 +47,8 @@ Alex Zhu, Alice Qi, Elaine Zhao, Guo Chen, Jessica and Ted Ren break as judges
 
 {{< youtube Et8b6H0orr0 >}}
 
+<blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DE_OSMPAonD/" data-instgrm-version="14"><a href="https://www.instagram.com/p/DE_OSMPAonD/">View this post on Instagram</a></blockquote> <script async src="//www.instagram.com/embed.js"></script>
+
 ## Chancellor's Cup 2024
 
 Team UW guorb and alexagon: Guo Chen and Alex Zhu

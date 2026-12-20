@@ -313,6 +313,18 @@ Guo Chen places 6th best open speaker
 
 <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DHADffDM87C/" data-instgrm-version="14"><a href="https://www.instagram.com/p/DHADffDM87C/">View this post on Instagram</a></blockquote> <script async src="//www.instagram.com/embed.js"></script>
 
+## Winter 2025 In-House Tournament (UWDS Internal)
+
+Tournament Directors: Elaine Zhao, Sayan Saha and Advait Sangle
+
+Adjudication: Ananya Bose, Alex Zhu, Ted Ren and Jessica
+
+Tabs: Alex Zhu
+
+Equity: Muriel Wang and Cilo
+
+<blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DGwSJsAOBvC/" data-instgrm-version="14"><a href="https://www.instagram.com/p/DGwSJsAOBvC/">View this post on Instagram</a></blockquote> <script async src="//www.instagram.com/embed.js"></script>
+
 ## Leger Cup 2025
 
 Team UW Fear is the mind-killer: Alex Zhu and Ananya Bose
@@ -339,6 +351,8 @@ Jessica Chen places 2nd best novice speaker
 
 Ted Ren, Jessica Tobin and Hamza break as judges, Ted Ren chairs semifinals and Jessica Tobin chairs novice finals
 
+<blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DGPH8X9sRvU/" data-instgrm-version="14"><a href="https://www.instagram.com/p/DGPH8X9sRvU/">View this post on Instagram</a></blockquote> <script async src="//www.instagram.com/embed.js"></script>
+
 ## Sutherland IV 2025
 
 Team UW Walking talking WUDC manual: Ted Ren and Muriel Wang
@@ -351,9 +365,17 @@ Ted Ren places 5th best open speaker
 
 Muriel Wang places 9th best open speaker
 
+<blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DGBUtxpRnk3/" data-instgrm-version="14"><a href="https://www.instagram.com/p/DGBUtxpRnk3/">View this post on Instagram</a></blockquote> <script async src="//www.instagram.com/embed.js"></script>
+
+## Sodales Magic Wand 2025
+
+Results: Nyx Kucharski breaks 2nd and places 3rd best speaker
+
+<blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DGBUtxpRnk3/" data-instgrm-version="14"><a href="https://www.instagram.com/p/DGBUtxpRnk3/">View this post on Instagram</a></blockquote> <script async src="//www.instagram.com/embed.js"></script>
+
 ## Seagram's IV 2025
 
-Tournament Directors: Nyx Kucharski, Samuel Bai and Mehak Tambe
+Tournament Directors: Nyx Kucharski, Samuel Bai, Ted Ren, Lulia and Mehak Tambe
 
 CAs: Jonathan Lyashko, Ananya Bose and Elaine Zhao
 
@@ -366,6 +388,8 @@ Social Director: Taira Mehta
 Judges: Advait Sangle, Alex Zhu, Alice Qi, Ananya Bose, Elaine Zhao, Guo Chen, Jess Zhang, Jessica Chen, Jonathan Lyashko, Krisha Jariwala, Saharsh Suryadevara, Sarah Bansal, Taira Mehta and Ted Ren
 
 {{< youtube -oTW5lKB7rk >}}
+
+<blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DFYDjXduucY/" data-instgrm-version="14"><a href="https://www.instagram.com/p/DFYDjXduucY/">View this post on Instagram</a></blockquote> <script async src="//www.instagram.com/embed.js"></script>
 
 ## Father Roger Guindon Cup 2025
 
@@ -383,6 +407,10 @@ Results: Hart House/Waterloo Snorlax breaks to grand finals, Independent CF and 
 
 Alex Zhu places 10th best open speaker
 
+Taira Mehta places 13th best open speaker
+
+<blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DFtz-fmsJmu/" data-instgrm-version="14"><a href="https://www.instagram.com/p/DFtz-fmsJmu/">View this post on Instagram</a></blockquote> <script async src="//www.instagram.com/embed.js"></script>
+
 ## Panama World Universities Debating Championship 2025
 
 Team Waterloo A: Alex Zhu and Guo Chen
@@ -393,6 +421,8 @@ Team Waterloo C: Elaine Zhao and Taira Mehta
 
 Judges: Alice Qi and Nyx Kucharski
 
-Results: Waterloo A, Waterloo B and Waterloo C each finish on 14 points
+Results: Waterloo A, Waterloo B and Waterloo C each finish on 14 points, with two teams bubbling in round 9
 
 {{< youtube bRp_RvUUTHM >}}
+
+<blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DE_O9pUOml5/" data-instgrm-version="14"><a href="https://www.instagram.com/p/DE_O9pUOml5/">View this post on Instagram</a></blockquote> <script async src="//www.instagram.com/embed.js"></script>
