@@ -1,5 +1,6 @@
 ---
 title: How To Get Involved
+weight: 1
 date: 2026-12-19
 showDate: false
 showWordCount: false
@@ -56,7 +57,7 @@ Regardless, the best way to get an introduction to how this looks is to watch ou
 
 ## Organizing Waterloo Tournaments
 
-We host two external tournaments throughout the year: Seagram's IV in the winter and Waterloo HST in the spring. We also organize internal tournaments (e.g. Celestial Cup 2023 in honour of our alum Celeste Laube). Opportunities to get involved in the organizing committees for these events include being a Tournament Director (TD), Chief Adjudicator (CA), Equity Officer, or a Tab Director. In the case of Seagram's and internal tournaments, you could always debate if you're still a novice, or just show up for the weekend and be a judge!
+We host three external tournaments throughout the year: the Waterloo IV, Seagram's IV in the winter, and Waterloo HST in the spring. We also organize internal tournaments (e.g. Celestial Cup 2023 in honour of our alum Celeste Laube). Opportunities to get involved in the organizing committees for these events include being a Tournament Director (TD), Chief Adjudicator (CA), Equity Officer, or a Tab Director. In the case of Seagram's and internal tournaments, you could always debate if you're still a novice, or just show up for the weekend and be a judge!
 
 Applications for these roles open up a couple of months before the tournament date, but do make sure to reach out to a member of the exec team at any point if you're interested.
 

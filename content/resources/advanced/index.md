@@ -1,6 +1,7 @@
 ---
 title: Advanced Guide
-date: 2024-02-12
+weight: 2
+date: 2026-12-19
 showDate: false
 showWordCount: false
 showReadingTime: false
@@ -42,7 +43,7 @@ The learning curve for debate can be steep without help. Luckily, for those look
 
 - [How to win debates without really making arguments](https://www.youtube.com/watch?v=Xd_8jrid_mk) with Adam Hawksbee
 
-- [Framing and Characterization](https://www.youtube.com/watch?v=IRR0-iQuy7U) by Tin Puljic
+- [Framing and Characterization](https://www.youtube.com/watch?v=IRR0-iQuy7U) by Tin Puljić
 
 - [Delivering and Impacting](https://www.youtube.com/watch?v=O8oX_3V5RGI) with Tin Puljić
 
@@ -52,7 +53,7 @@ The learning curve for debate can be steep without help. Luckily, for those look
 
 - ['Advanced' Strategy in BP Debating](https://www.youtube.com/watch?v=AZViPZYFdZs) by Dylan McCarthy
 
-- [Strategic Vision and Execution](https://www.notion.so/Strategic-Vision-and-Execution-821a6eb33afc47a08f59f47ffa828280?pvs=21) by Alex Zhu
+- [Strategic Vision and Execution](https://probablyalexzhu.notion.site/Strategic-Vision-and-Execution-821a6eb33afc47a08f59f47ffa828280) by Alex Zhu
 
 - [International Debating Gym](https://www.youtube.com/@debating_gym) by Hadar Goldberg and Milos Marjanovic for interactive drills
 

@@ -43,8 +43,6 @@ We’re a **super beginner-friendly club** with an amazing community of debaters
   <img src="sponsors/subway.png" class="grid-w40" />
 {{< /gallery >}}
 
-<br><br>
-<details>
-    <summary>About This Site</summary>
-    This site was rebuilt by Alex Zhu, Advait Sangle, and Nyx Kucharski in Winter 2024 and most recently updated in Fall 2026. It's hosted on the Waterloo CSC servers in the MC 3015 server room!
-</details>
+## About This Site
+
+This site was rebuilt by Alex Zhu, Advait Sangle, and Nyx Kucharski in Winter 2024 and most recently updated in Fall 2026. It's hosted on the Waterloo CSC servers in the MC 3015 server room!

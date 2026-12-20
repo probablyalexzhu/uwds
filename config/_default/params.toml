@@ -6,7 +6,8 @@
 # https://blowfish.page/docs/configuration/#theme-parameters
 
 colorScheme = "dabate"
-defaultAppearance = "light" # valid options: light or dark
+images = ["og.jpg"] # default preview image when links are shared
+defaultAppearance = "dark" # valid options: light or dark
 autoSwitchAppearance = true
 
 enableSearch = true
@@ -37,7 +38,7 @@ disableTextInHeader = false
 
 [homepage]
   layout = "background" # valid options: page, profile, hero, card, background, custom
-  homepageImage = "dp.jpeg" # used in: hero, and card
+  homepageImage = "fountain.jpg" # used in: hero, and card
   showRecent = false
   showRecentItems = 5
   showMoreLink = false

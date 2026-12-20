@@ -15,14 +15,11 @@ title = "UW Debate"
 
 [author]
   name = "University of Waterloo Debate Club"
-  image = "logo.png"
   headline = ""
   bio = "Waterloo’s varsity debate team!"
   links = [
     { instagram = "https://instagram.com/uwdebate" },
     { youtube = "https://youtube.com/@uwdebate" },
-    { discord = "https://discord.gg/DzF6ubWkRc" },
-    { facebook = "https://www.facebook.com/uwdebate" },
     { email = "mailto:debateuw@gmail.com" },
     { link = "https://linktr.ee/uwdebate" },
   ]
