@@ -18,21 +18,29 @@ invertPagination: true
 
 <div class="results-list">
 
+## Trinity Pre-WUDC 2026
+
+**UW CM:** Guo Chen and Taira Mehta
+
+**UW Chen & Ren:** Ted Ren and Jessica Chen
+
+**Results:** UW CM break to quarterfinals
+
 ## Canadian Universities Debating Championship 2026 🏆🎤
 
-**UW Why would I deceive you?:** Advait Sangle and Alex Zhu
+**Waterloo Why would I deceive you?:** Advait Sangle and Alex Zhu
 
-**UW Warden Daughter or Accomplice Son:** Taira Mehta and Elaine Zhao
+**Waterloo Warden Daughter or Accomplice Son:** Taira Mehta and Elaine Zhao
 
-**UW Guests of the J Tobin Hotel:** Jonathan Lyashko and Acon Lin
+**Waterloo Guests of the J Tobin Hotel:** Jonathan Lyashko and Acon Lin
 
-**UW Use Your Brain:** Nonit Gupta and Emily Sloan
+**Waterloo Use Your Brain:** Nonit Gupta and Emily Sloan
 
 **IND Hunger-bar-gate:** Jessica Tobin and Alice Qi
 
 **Judges:** Ted Ren, Eric and Nyx Kucharski
 
-**Results:** UW Use Your Brain **wins the Novice Championship** 🏆, UW Why would I deceive you? and UW Warden Daughter or Accomplice Son break to quarterfinals
+**Results:** Waterloo Use Your Brain **wins the Novice Championship** 🏆, Waterloo Why would I deceive you? and Waterloo Warden Daughter or Accomplice Son break to quarterfinals
 
 Alex Zhu **places best open speaker** 🎤
 
