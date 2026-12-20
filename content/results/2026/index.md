@@ -57,11 +57,17 @@ Team UW LJ: Jack Reynolds and Garvit Jain
 
 Swing: Taira Mehta
 
+Tournament Director: Jessica Tobin
+
+CA: Alex Zhu
+
+Tabs: Eric
+
 Judges: Alex Zhu, Jessica Tobin, Advait Sangle, Alice Qi, Arman Sydykhanov and Eric
 
 Results: UW Where the Vampires Hangout and UW LJ break to open semifinals, UW LB breaks to novice finals
 
-Garvit Jain places top novice speaker
+Garvit Jain places top novice speaker and 11th best open speaker
 
 Jack Reynolds places 4th best novice speaker
 
@@ -70,6 +76,18 @@ Jonathan Lyashko places 8th best open speaker
 Acon Lin places 12th best open speaker
 
 Alex Zhu, Jessica Tobin, Advait Sangle, Alice Qi, Arman Sydykhanov and Eric all break as judges
+
+<blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/Dg9J5fAGTWi/" data-instgrm-version="14"><a href="https://www.instagram.com/p/Dg9J5fAGTWi/">View this post on Instagram</a></blockquote> <script async src="//www.instagram.com/embed.js"></script>
+
+## Yale IV 2026
+
+Team Waterloo MC: Taira Mehta and Guo Chen
+
+Judges: Ted Ren, Simran Singh and Mohamed Lateef
+
+Results: Ted Ren panels quarterfinals
+
+<blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/Dg9Cz3tmd8L/" data-instgrm-version="14"><a href="https://www.instagram.com/p/Dg9Cz3tmd8L/">View this post on Instagram</a></blockquote> <script async src="//www.instagram.com/embed.js"></script>
 
 ## Chancellor's Cup 2026
 
@@ -97,6 +115,8 @@ Sarah Bansal, Jessica Tobin and Nonit Gupta tie for 15th best open speaker
 
 Nonit Gupta places 3rd best novice speaker
 
+<blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DgOPLilGZfS/" data-instgrm-version="14"><a href="https://www.instagram.com/p/DgOPLilGZfS/">View this post on Instagram</a></blockquote> <script async src="//www.instagram.com/embed.js"></script>
+
 ## Hart House IV 2026
 
 Team UW We're Here Because We're Here: Alex Zhu and Advait Sangle
@@ -106,6 +126,10 @@ Team UW Frankly Sunstruck: Frank Li and Andy Sun
 Team UW SY: Eric Yang and Eva Siao
 
 Team IND MC: Taira Mehta and Guo Chen
+
+Team Hybrid Hungover Ricky and Just Ted: Ted Ren and Ricky
+
+Equity: Nyx Kucharski
 
 Judges: Arman Sydykhanov, Nyx Kucharski, Elaine Zhao and Raed
 
@@ -118,6 +142,8 @@ Advait Sangle places 18th best open speaker
 Andy Sun and Frank Li tie for 14th best novice speaker
 
 Nyx Kucharski and Elaine Zhao break as judges, Nyx Kucharski panels novice semifinals, Elaine Zhao chairs open semifinals and panels grand finals
+
+<blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DgOFhFamRXv/" data-instgrm-version="14"><a href="https://www.instagram.com/p/DgOFhFamRXv/">View this post on Instagram</a></blockquote> <script async src="//www.instagram.com/embed.js"></script>
 
 ## Western IV 2026
 
@@ -145,6 +171,8 @@ Jonathan Lyashko places 6th best open speaker
 
 Acon Lin places 7th best open speaker
 
+<blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DfiFtEWGfJI/" data-instgrm-version="14"><a href="https://www.instagram.com/p/DfiFtEWGfJI/">View this post on Instagram</a></blockquote> <script async src="//www.instagram.com/embed.js"></script>
+
 ## Central Novice 2026
 
 Team UW LS: Frank Li and Andy Sun
@@ -162,6 +190,8 @@ Frank Li places 2nd best speaker
 Andy Sun places 8th best speaker
 
 Rohan Sane places 10th best NHSE speaker
+
+<blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DfiFtEWGfJI/" data-instgrm-version="14"><a href="https://www.instagram.com/p/DfiFtEWGfJI/">View this post on Instagram</a></blockquote> <script async src="//www.instagram.com/embed.js"></script>
 
 ## Tartu Pre-EUDC 2026
 
