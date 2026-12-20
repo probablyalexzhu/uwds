@@ -51,7 +51,7 @@ Alex Zhu, Alice Qi, Elaine Zhao, Guo Chen, Jessica and Ted Ren break as judges
 
 {{< instagram-post id="DE_OSMPAonD" >}}
 
-## Chancellor's Cup 2024
+## Chancellor's Cup 2024 🏆
 
 **UW guorb and alexagon:** Guo Chen and Alex Zhu
 
@@ -79,7 +79,7 @@ Jonathan Lyashko places 4th best novice speaker
 
 Alice Qi breaks as a judge
 
-## Unity Cup 2024
+## Unity Cup 2024 🏆
 
 **UW Earl Grey:** Ted Ren and Nyx Kucharski
 
@@ -107,7 +107,7 @@ Ted Ren places 3rd best open speaker
 
 {{< youtube 1Pi4BL5Qkk8 >}}
 
-## Central Novice 2024
+## Central Novice 2024 🏆
 
 **UW Watermelon:** Samuel Bai and Nyx Kucharski
 
@@ -137,7 +137,7 @@ Alex Zhu, Guo Chen and Ted Ren break as judges
 
 {{< instagram-post id="C5EeSJ6A142" >}}
 
-## Leger Cup 2024
+## Leger Cup 2024 🏆🎤
 
 **Hybrid UW(O)DS Presidents:** Ted Ren and Daniel
 

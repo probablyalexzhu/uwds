@@ -99,7 +99,7 @@ Jessica Chen breaks as a judge
 
 {{< instagram-post id="DSMhGHvDvi6" >}}
 
-## Unity Cup 2025
+## Unity Cup 2025 🏆
 
 **Overprotective Older Siblings:** Nyx Kucharski and Bilguun Tserenbadral
 
@@ -145,7 +145,7 @@ Ted Ren breaks as a judge and chairs novice finals
 
 {{< instagram-post id="DRF9GBgEbT0" >}}
 
-## Central Novice 2025
+## Central Novice 2025 🏆🎤
 
 **UW AA:** Ally MacLeod and Acon Lin
 
@@ -327,7 +327,7 @@ Guo Chen places 6th best open speaker
 
 {{< instagram-post id="DGwSJsAOBvC" >}}
 
-## Leger Cup 2025
+## Leger Cup 2025 🏆
 
 **UW Fear is the mind-killer:** Alex Zhu and Ananya Bose
 

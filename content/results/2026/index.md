@@ -17,7 +17,7 @@ showPagination: false
 
 <div class="results-list">
 
-## Canadian Universities Debating Championship 2026
+## Canadian Universities Debating Championship 2026 🏆🎤
 
 **UW Why would I deceive you?:** Advait Sangle and Alex Zhu
 
@@ -47,7 +47,7 @@ Ted Ren wins a Top 5 Institutional Judge Award, chairs novice semifinals, and pa
 
 {{< instagram-post id="DhCP5QYmdiJ" >}}
 
-## Laurier Golden Cup 2026
+## Laurier Golden Cup 2026 🎤
 
 **UW Where the Vampires Hangout:** Acon Lin and Jonathan Lyashko
 
@@ -153,7 +153,7 @@ Nyx Kucharski and Elaine Zhao break as judges, Nyx Kucharski panels novice semif
 
 **Results:** Waterloo Chen & Ren breaks to semifinals
 
-## Unity Cup 2026
+## Unity Cup 2026 🏆🎤
 
 **UW hugh meower and playboy kitten:** Acon Lin and Jonathan Lyashko
 
@@ -269,7 +269,7 @@ Advait Sangle ties for 8th best speaker
 
 {{< instagram-post id="DXfBFv6GaAE" >}}
 
-## Leger Cup 2026
+## Leger Cup 2026 🎤
 
 **Waterloo:** Nyx Kucharski and Sarah Bansal
 

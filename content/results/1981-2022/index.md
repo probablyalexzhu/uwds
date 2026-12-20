@@ -63,7 +63,7 @@ Ananya Bose places 10th best Novice speaker
 
 **Finalists:** Ananya Bose and Guo Chen, Ted Ren and Muriel Wang
 
-### Chancellor's Cup 2022
+### Chancellor's Cup 2022 🏆
 
 **Waterloo Legally Blonde:** Celeste Laube and Alice Feng
 
@@ -127,7 +127,7 @@ Jumanah Ahmed and Mir Abdullah Al Rakib break open to semi-finals
 
 Jumanah Ahmed and Mir Abdullah Al Rakib break to open finals
 
-### McMaster Pro-Ams 2020
+### McMaster Pro-Ams 2020 🏆
 
 Chris Braithwaite and Inqiyad Patwary break 1st to quarterfinals
 
@@ -151,7 +151,7 @@ Jeric Pauig places 2nd best open speaker
 
 Jumanah Ahmed places 3rd best open speaker
 
-### Chancellor's Cup 2020
+### Chancellor's Cup 2020 🏆
 
 Meehakk Mulani and Jun win open championship
 
@@ -161,7 +161,7 @@ Jumanah Ahmed places 2nd best open speaker
 
 Meehakk Mulani places 6th best open speaker
 
-### Western IV 2020
+### Western IV 2020 🏆
 
 Chris Braithwaite and Jeric Pauig win open championship
 
@@ -211,7 +211,7 @@ Jumanah Ahmed places 10th best open speaker and 2nd best novice speaker
 
 Jumanah Ahmed is DCA member
 
-### Chancellor's Cup 2019
+### Chancellor's Cup 2019 🏆
 
 Jumanah Ahmed and Towseef break 4th and win open championship
 
@@ -225,7 +225,7 @@ Meehakk Mulani places 7th best open speaker
 
 {{< instagram-post id="B4deymTAtWb" >}}
 
-### Hart House IV 2019
+### Hart House IV 2019 🏆
 
 Chris Braithwaite and Tianzhi break to open semi-finals
 
@@ -272,7 +272,7 @@ Anushka and Tiana break to novice semi-finals
 
 Nawal and Jessica break to quarterfinals
 
-### Hart House IV 2018
+### Hart House IV 2018 🏆
 
 Brent and Ivy wins open championship, thus becoming eligible for HWS Round Robin
 
@@ -307,7 +307,7 @@ Jeric Pauig breaks to semi-finals
 
 ![](tournaments/colgate%202017.png)
 
-### Leger Cup 2017
+### Leger Cup 2017 🎤
 
 Brian Forbes and Jeric Pauig break 4th to semi-finals
 
@@ -338,7 +338,7 @@ Sid Dadlani and David Yin break as judges
 
 Chris Braithwaite and Jeric Pauig break 7th to quarterfinals.
 
-### Leger Cup 2016
+### Leger Cup 2016 🏆
 
 Jeric Pauig and Chris Braithwaite break 4th to semi-finals
 
@@ -358,7 +358,7 @@ Chris Braithwaite places 9th best speaker
 ### HHIV 2016
 ![](tournaments/hhiv%202016.png)
 
-### Royal City Tounament Guelph 2016
+### Royal City Tournament Guelph 2016 🏆🎤
 
 Andrew Chen and Kinton Cheung break 1st to finals.
 

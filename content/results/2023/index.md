@@ -25,7 +25,7 @@ showPagination: false
 
 {{< instagram-post id="Cyl6ruvughL" type="reel" >}}
 
-## Queen’s IV: Chancellor’s Cup 2023
+## Queen’s IV: Chancellor’s Cup 2023 🎤
 
 **Hybrid UW(O)DS:** Ted Ren and Allen Zhu
 
@@ -70,7 +70,7 @@ Arul Kumar places 6th novice speaker
 {{< youtube DSdRQ4TGYrI >}}
 {{< instagram-post id="CznK1v-A5SJ" >}}
 
-## Central Novice 2023
+## Central Novice 2023 🎤
 
 **UW Kessel Dogs:** Alex Zhu and Jonathan Lyashko
 
@@ -91,7 +91,7 @@ Advait Sangle places 2nd NHSE speaker
 {{< youtube UT8wZtqPsdY >}}
 {{< instagram-post id="Cx6hdLcgvU8" >}}
 
-## Toronto Open 2023
+## Toronto Open 2023 🏆
 
 **UW retiring any 2nd now:** Jumanah Ahmed and Alex Zhu
 
@@ -153,7 +153,7 @@ Elaine Zhao places 10th open speaker and 7th Novice speaker
 
 **WDU Bubblegum:** Ananya Bose and Ted Ren
 
-## Sutherland IV 2023
+## Sutherland IV 2023 🎤
 
 **Hybrid John Cook: last dance:** Jumanah Ahmed and Mir Abdullah Al Rakib
 
