@@ -60,3 +60,19 @@ html {
   color: rgb(var(--color-neutral-900));
 }
 .dark .results-list p > strong:first-child { color: rgb(var(--color-neutral-100)); }
+
+/* Table of contents: scroll independently of the page when it's taller than the window */
+@media (min-width: 1024px) {
+  .toc {
+    max-height: calc(100vh - 160px);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    scrollbar-width: thin;
+  }
+}
+/* Active section in the table of contents (set by extend-footer.html) */
+#TableOfContents a.toc-active {
+  color: rgb(var(--color-primary-600));
+  font-weight: 600;
+}
+.dark #TableOfContents a.toc-active { color: rgb(var(--color-primary-400)); }

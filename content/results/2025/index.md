@@ -12,7 +12,8 @@ showAuthor: false
 showTableOfContents: true
 showComments: false
 showRecent: false
-showPagination: false
+showPagination: true
+invertPagination: true
 ---
 
 <div class="results-list">
