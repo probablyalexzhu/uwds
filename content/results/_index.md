@@ -6,6 +6,7 @@ showWordCount: false
 showReadingTime: false
 
 summary: "Results over four decades of debating, across Canada and the world."
+description: "Results over four decades of debating, across Canada and the world."
 showSummary: true
 showAuthor: false
 showComments: false

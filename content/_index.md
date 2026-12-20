@@ -1,6 +1,7 @@
 ---
-title: Home page
+title: UW Debate
 summary: "Waterloo's varsity debate team"
+description: "Waterloo's varsity debate team"
 ---
 
 <p class="text-xl font-bold text-neutral-800 dark:text-neutral-200" style="margin:0 0 0.6em">As Waterloo's varsity debate team, we:</p>
