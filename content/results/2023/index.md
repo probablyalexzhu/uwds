@@ -27,13 +27,13 @@ showPagination: false
 
 ## Queen’s IV: Chancellor’s Cup 2023
 
-**Hybrid UW(O)DS** — Ted Ren and Allen Zhu
+**Hybrid UW(O)DS:** Ted Ren and Allen Zhu
 
-**UW it’s so joever 🙃** — Ananya Bose and Elaine Zhao
+**UW it’s so joever 🙃:** Ananya Bose and Elaine Zhao
 
-**UW nvm we’re barack 🫡** — Alex Zhu and Guo Chen
+**UW nvm we’re barack 🫡:** Alex Zhu and Guo Chen
 
-**UW Covfefe and Hamberders** — Advait Sangle and Arul Kumar
+**UW Covfefe and Hamberders:** Advait Sangle and Arul Kumar
 
 **Judges:** Nick and Alice Qi
 
@@ -53,15 +53,15 @@ Arul Kumar places 6th novice speaker
 
 ## Hart House IV 2023
 
-**UW retiring any second now** — Alex Zhu and Jumanah Ahmed
+**UW retiring any second now:** Alex Zhu and Jumanah Ahmed
 
-**UW BC** — Ananya Bose and Guo Chen
+**UW BC:** Ananya Bose and Guo Chen
 
-**UW ZM** — Taira Mehta and Elaine Zhao
+**UW ZM:** Taira Mehta and Elaine Zhao
 
-**UW BlackPink** — Ted Ren and Muriel Wang
+**UW BlackPink:** Ted Ren and Muriel Wang
 
-**UW Rhetorical Roundabouts** — Advait Sangle and Alex Horoyski
+**UW Rhetorical Roundabouts:** Advait Sangle and Alex Horoyski
 
 **Judge:** Saharsh Suryadevara
 
@@ -72,11 +72,11 @@ Arul Kumar places 6th novice speaker
 
 ## Central Novice 2023
 
-**UW Kessel Dogs** — Alex Zhu and Jonathan Lyashko
+**UW Kessel Dogs:** Alex Zhu and Jonathan Lyashko
 
-**UW Flames** — Advait Sangle and Cameron
+**UW Flames:** Advait Sangle and Cameron
 
-**UW lost to a Zamboni driver** — Alice Qi and Saad
+**UW lost to a Zamboni driver:** Alice Qi and Saad
 
 **Judge:** Ted Ren
 
@@ -93,13 +93,13 @@ Advait Sangle places 2nd NHSE speaker
 
 ## Toronto Open 2023
 
-**UW retiring any 2nd now** — Jumanah Ahmed and Alex Zhu
+**UW retiring any 2nd now:** Jumanah Ahmed and Alex Zhu
 
-**UW BP** — Ananya Bose and Inqiyad Patwary
+**UW BP:** Ananya Bose and Inqiyad Patwary
 
-**UW ZM** — Taira Mehta and Elaine Zhao
+**UW ZM:** Taira Mehta and Elaine Zhao
 
-**UW don’t say more shitty things** — Ted Ren and Muriel Wang
+**UW don’t say more shitty things:** Ted Ren and Muriel Wang
 
 **Judges:** Graydon Power, Alice Qi and Advait Sangle
 
@@ -121,19 +121,19 @@ Alex Zhu places 3rd best Novice speaker
 
 ## Princeton IV 2023
 
-**UW ✨ generation gap ✨** — Jumanah Ahmed and Alex Zhu
+**UW ✨ generation gap ✨:** Jumanah Ahmed and Alex Zhu
 
-**UW BlackPink** — Muriel Wang and Ted Ren
+**UW BlackPink:** Muriel Wang and Ted Ren
 
 **Judge:** Alex Horoyski
 
 ## Leger Cup 2023
 
-**UW zugzwang go bragh** — Alex Zhu and Ananya Bose
+**UW zugzwang go bragh:** Alex Zhu and Ananya Bose
 
-**UW Harold and Kumar: Chainsaw Man** — Taira Mehta and Elaine Zhao
+**UW Harold and Kumar: Chainsaw Man:** Taira Mehta and Elaine Zhao
 
-**UW 1** — Celeste Laube and Alice Feng
+**UW 1:** Celeste Laube and Alice Feng
 
 **Judges:** Saharsh Suryadevara
 
@@ -151,15 +151,15 @@ Elaine Zhao places 10th open speaker and 7th Novice speaker
 
 ## Lord Dorchester Cup 2023
 
-**WDU Bubblegum** — Ananya Bose and Ted Ren
+**WDU Bubblegum:** Ananya Bose and Ted Ren
 
 ## Sutherland IV 2023
 
-**Hybrid John Cook: last dance** — Jumanah Ahmed and Mir Abdullah Al Rakib
+**Hybrid John Cook: last dance:** Jumanah Ahmed and Mir Abdullah Al Rakib
 
-**Waterloo BM** — Ananya Bose and Taira Mehta
+**Waterloo BM:** Ananya Bose and Taira Mehta
 
-**Waterloo Ted Cruz 🤝 Modi** — Ted Ren and Saharsh Suryadevara
+**Waterloo Ted Cruz 🤝 Modi:** Ted Ren and Saharsh Suryadevara
 
 **Judges:** Muriel Wang
 
@@ -179,11 +179,11 @@ Ted Ren places 3rd Novice speaker
 
 ## North American Debating Championship 2023
 
-**UWaterloo 1** — Jumanah Ahmed and Tanishq Bomman
+**UWaterloo 1:** Jumanah Ahmed and Tanishq Bomman
 
-**UWaterloo 2** — Saharsh Suryadevara and Sophie
+**UWaterloo 2:** Saharsh Suryadevara and Sophie
 
-**UWaterloo 3** — Ted Ren and Muriel Wang
+**UWaterloo 3:** Ted Ren and Muriel Wang
 
 **Judges:** Ananya Bose, Guo Chen and Elaine Zhao
 
@@ -191,13 +191,13 @@ Ted Ren places 3rd Novice speaker
 
 ## Seagram's IV 2023
 
-**Like no one ever was** — Saharsh Suryadevara and Celeste Laube
+**Like no one ever was:** Saharsh Suryadevara and Celeste Laube
 
-**I want to be the very best** — Alice Feng and Muriel Wang
+**I want to be the very best:** Alice Feng and Muriel Wang
 
-**The Cogent Contrivers** — Alex Zhu and Liz Yanguez
+**The Cogent Contrivers:** Alex Zhu and Liz Yanguez
 
-**The Baiters!** — Emre and Sepehr
+**The Baiters!:** Emre and Sepehr
 
 **Tournament Director:** Jumanah Ahmed
 
@@ -217,9 +217,9 @@ Alex Zhu places 9th best novice speaker
 
 ## Madrid World Universities Debating Championship 2023
 
-**Waterloo A** — Alice Feng and Celeste Laube
+**Waterloo A:** Alice Feng and Celeste Laube
 
-**Waterloo B** — Jumanah Ahmed and Juan Carlos Segovia Garza
+**Waterloo B:** Jumanah Ahmed and Juan Carlos Segovia Garza
 
 **Judges:** Bianca
 

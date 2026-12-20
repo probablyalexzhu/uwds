@@ -1,5 +1,5 @@
 ---
-title: "1981–2022"
+title: "1981-2022"
 date: 2026-12-15
 weight: 5
 showDate: false
@@ -21,9 +21,9 @@ showPagination: false
 
 ### Father Roger Guindon Cup 2022
 
-**Waterloo Guindon/Guindoff** — Ananya Bose and Saharsh Suryadevara
+**Waterloo Guindon/Guindoff:** Ananya Bose and Saharsh Suryadevara
 
-**Waterloo UW1** — Ted Ren and Muriel Wang
+**Waterloo UW1:** Ted Ren and Muriel Wang
 
 **Results:** Waterloo Guindon/Guindoff breaks to Novice Finals
 
@@ -33,15 +33,15 @@ Ananya Bose places 5th best Novice speaker
 
 ### British Parliamentary National Championship 2022
 
-**UW Jungkook Best FIFA Opener** — Jumanah Ahmed and Tanishq Bomman
+**UW Jungkook Best FIFA Opener:** Jumanah Ahmed and Tanishq Bomman
 
-**UW fifa x budweiser; lovers to enemies** — Ananya Bose and Guo Chen
+**UW fifa x budweiser; lovers to enemies:** Ananya Bose and Guo Chen
 
-**UW Harold and Kumar: The World** — Taira Mehta and Elaine Zhao
+**UW Harold and Kumar: The World:** Taira Mehta and Elaine Zhao
 
-**UW Luis Suarez' Fourth Biting Incident** — Celeste Laube and Graydon Power
+**UW Luis Suarez' Fourth Biting Incident:** Celeste Laube and Graydon Power
 
-**UW Saudi Sports Tourism Ambassadors** — Ted Ren and Nicholas Aboagye
+**UW Saudi Sports Tourism Ambassadors:** Ted Ren and Nicholas Aboagye
 
 **Judges:** Mark, Saharsh Suryadevara, Sami and Sydney
 
@@ -65,13 +65,13 @@ Ananya Bose places 10th best Novice speaker
 
 ### Chancellor's Cup 2022
 
-**Waterloo Legally Blonde** — Celeste Laube and Alice Feng
+**Waterloo Legally Blonde:** Celeste Laube and Alice Feng
 
-**Waterloo BW** — Tanishq Bomman and Yvonne Wang
+**Waterloo BW:** Tanishq Bomman and Yvonne Wang
 
-**Waterloo Skunks** — Saharsh Suryadevara and Nicholas Aboagye
+**Waterloo Skunks:** Saharsh Suryadevara and Nicholas Aboagye
 
-**Waterloo Thank Mr.Goose** — Ananya Bose and Liz Yanguez
+**Waterloo Thank Mr.Goose:** Ananya Bose and Liz Yanguez
 
 **Judges:** Ibrahim and Ben
 
@@ -85,17 +85,17 @@ Yvonne Wang places 4th best Novice speaker
 
 ### Western IV 2022
 
-**Waterloo A** — Ted Ren and Saharsh Suryadevara
+**Waterloo A:** Ted Ren and Saharsh Suryadevara
 
 ### Hart House IV 2022
 
-**Waterloo FL** — Celeste Laube and Alice Feng
+**Waterloo FL:** Celeste Laube and Alice Feng
 
-**Waterloo AC** — Jumanah Ahmed and Juan Carlos Segovia Garza
+**Waterloo AC:** Jumanah Ahmed and Juan Carlos Segovia Garza
 
-**Waterloo ZM** — Elaine Zhao and Taira Mehta
+**Waterloo ZM:** Elaine Zhao and Taira Mehta
 
-**Waterloo SD** — Saharsh Suryadevara and William
+**Waterloo SD:** Saharsh Suryadevara and William
 
 **Judges:** Liz Yanguez, Isabel, Serafima
 
@@ -191,9 +191,9 @@ Towseef places 10th best open speaker and 4th best ESL speaker
 
 ### Thailand World Universities Debating Championship 2020
 
-**Waterloo A** — Brian Forbes and Samuel Wu
+**Waterloo A:** Brian Forbes and Samuel Wu
 
-**Waterloo B** — Jessica Zhang and Meehakk Mulani
+**Waterloo B:** Jessica Zhang and Meehakk Mulani
 
 **Results:** Waterloo A finishes on 16 points, Waterloo B finishes on 10 points
 
@@ -291,7 +291,7 @@ Mallory breaks as a judge
 
 ### Mexico World Universities Debating Championship 2018
 
-**Waterloo A** — David Yin and Sid Dadlani
+**Waterloo A:** David Yin and Sid Dadlani
 
 **Results:** Waterloo A finishes on 13 points
 
@@ -382,7 +382,7 @@ Sid Dadlani, Chris Braithwaite and Brooke break as judges
 ## 2011
 ### Botswana WUDC 2011
 
-**Waterloo A** — Andrew Choat and Megan Brown
+**Waterloo A:** Andrew Choat and Megan Brown
 
 **Results:** Waterloo A finishes 87th of 316 teams on 16 points
 
@@ -390,7 +390,7 @@ Sid Dadlani, Chris Braithwaite and Brooke break as judges
 
 ### Koç World Universities Debating Championship 2010
 
-**Waterloo A** — Andrew Choat and Dafne Gokcen
+**Waterloo A:** Andrew Choat and Dafne Gokcen
 
 **Results:** Waterloo A finishes 138th of 388 teams on 15 points
 
@@ -398,7 +398,7 @@ Sid Dadlani, Chris Braithwaite and Brooke break as judges
 
 ### Cork World Universities Debating Championship 2009
 
-**Waterloo A** — Thor Thurn and Dafne Gokcen
+**Waterloo A:** Thor Thurn and Dafne Gokcen
 
 **Results:** Waterloo A finishes 204th of 316 teams on 12 points
 
@@ -406,9 +406,9 @@ Sid Dadlani, Chris Braithwaite and Brooke break as judges
 
 ### Stellenbosch World Universities Debating Championship 2003
 
-**Waterloo A** — Joanna Nairn and Michael Currie
+**Waterloo A:** Joanna Nairn and Michael Currie
 
-**Waterloo B** — Christopher Ferguson and Aaron Shull
+**Waterloo B:** Christopher Ferguson and Aaron Shull
 
 **Results:** Waterloo A finishes 68th of 193 teams on 15 points, Waterloo B finishes 103rd on 13 points
 

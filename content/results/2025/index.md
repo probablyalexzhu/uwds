@@ -19,29 +19,29 @@ showPagination: false
 
 ## Vienna Pre-WUDC 2025
 
-**Waterloo Apna time aayega** — Alex Zhu and Advait Sangle
+**Waterloo Apna time aayega:** Alex Zhu and Advait Sangle
 
-**Hybrid Mech in Sofia** — Acon Lin and Bilguun Tserenbadral
+**Hybrid Mech in Sofia:** Acon Lin and Bilguun Tserenbadral
 
 **Results:** Waterloo Apna time aayega breaks to quarterfinals
 
 ## Singapore Debate Open 2025
 
-**Hybrid budget raymond qiu** — Alex Zhu and Way De Neo
+**Hybrid budget raymond qiu:** Alex Zhu and Way De Neo
 
 **Results:** budget raymond qiu breaks to semifinals
 
 ## Laurier Golden Cup 2025
 
-**Hybrid schools with dubs** — Arman Sydykhanov and Richard Sonibare
+**Hybrid schools with dubs:** Arman Sydykhanov and Richard Sonibare
 
-**UW Bring Back MC/DC Erotica** — Sarah Bansal and Jessica Chen
+**UW Bring Back MC/DC Erotica:** Sarah Bansal and Jessica Chen
 
-**Waterloo NB stands for no bitches** — Nyx Kucharski and Acon Lin
+**Waterloo NB stands for no bitches:** Nyx Kucharski and Acon Lin
 
-**UW ES** — Emma Greenley and Shira Jafri
+**UW ES:** Emma Greenley and Shira Jafri
 
-**UW HH** — Haoming Yi and Haadi Bajwa
+**UW HH:** Haoming Yi and Haadi Bajwa
 
 **CA:** Ted Ren
 
@@ -53,13 +53,13 @@ Elaine Zhao, Ted Ren and Jonathan Lyashko break as judges, Elaine Zhao chairs gr
 
 ## Canadian Universities Debating Championship 2025
 
-**Waterloo stealing alex zhu's partner pt 2** — Advait Sangle and Ted Ren
+**Waterloo stealing alex zhu's partner pt 2:** Advait Sangle and Ted Ren
 
-**Waterloo Homecoming 🕷️** — Nyx Kucharski and Jonathan Lyashko
+**Waterloo Homecoming 🕷️:** Nyx Kucharski and Jonathan Lyashko
 
-**Waterloo Society 145 study room** — Taira Mehta and Acon Lin
+**Waterloo Society 145 study room:** Taira Mehta and Acon Lin
 
-**Waterloo I ain't talking about Eiffel's** — Simran Singh and Mohamed Lateef
+**Waterloo I ain't talking about Eiffel's:** Simran Singh and Mohamed Lateef
 
 **Tournament Director:** Nyx Kucharski
 
@@ -77,15 +77,15 @@ Jessica Chen and Akshat break as judges
 
 ## Chancellor's Cup 2025
 
-**Hybrid stealing alex zhu's partner pt 1** — Ted Ren and David Zu
+**Hybrid stealing alex zhu's partner pt 1:** Ted Ren and David Zu
 
-**#1 goomy supporters :3** — Elaine Zhao and Sherry Shu
+**#1 goomy supporters :3:** Elaine Zhao and Sherry Shu
 
-**UW Far From Home** — Nyx Kucharski and Jonathan Lyashko
+**UW Far From Home:** Nyx Kucharski and Jonathan Lyashko
 
-**UW 404 appendix not found** — Matthew Tyhurst and Acon Lin
+**UW 404 appendix not found:** Matthew Tyhurst and Acon Lin
 
-**UW SM** — Simran Singh and Mohamed Lateef
+**UW SM:** Simran Singh and Mohamed Lateef
 
 **Equity:** Alice Qi
 
@@ -101,13 +101,13 @@ Jessica Chen breaks as a judge
 
 ## Unity Cup 2025
 
-**Overprotective Older Siblings** — Nyx Kucharski and Bilguun Tserenbadral
+**Overprotective Older Siblings:** Nyx Kucharski and Bilguun Tserenbadral
 
-**Waterloo six seeeven** — Acon Lin and Haoming Yi
+**Waterloo six seeeven:** Acon Lin and Haoming Yi
 
-**Waterloo Group 7 💎 💰 🪜 🔦 🥷** — Emma Greenley and Shira Jafri
+**Waterloo Group 7 💎 💰 🪜 🔦 🥷:** Emma Greenley and Shira Jafri
 
-**Waterloo Bakanation ✊🏽** — Mohamed Lateef and Simran Singh
+**Waterloo Bakanation ✊🏽:** Mohamed Lateef and Simran Singh
 
 **CA:** Ted Ren
 
@@ -121,19 +121,19 @@ Ted Ren breaks as a judge and chairs novice finals
 
 ## Oxford Charity Open 2025
 
-**elaine ⊕ advait** — Alex Zhu and Taira Mehta
+**elaine ⊕ advait:** Alex Zhu and Taira Mehta
 
 **Results:** elaine ⊕ advait wins the bronze final
 
 ## Hart House IV 2025
 
-**Waterloo taira ⊕ alex** — Elaine Zhao and Advait Sangle
+**Waterloo taira ⊕ alex:** Elaine Zhao and Advait Sangle
 
-**Waterloo ET** — Ted Ren and Nyx Kucharski
+**Waterloo ET:** Ted Ren and Nyx Kucharski
 
-**Waterloo LM** — Leonardo Zhou and Madhav Malhotra
+**Waterloo LM:** Leonardo Zhou and Madhav Malhotra
 
-**recent sad relationship spec holders** — Jaclyn Wang and Acon Lin
+**recent sad relationship spec holders:** Jaclyn Wang and Acon Lin
 
 **Equity:** Alice Qi
 
@@ -147,13 +147,13 @@ Ted Ren breaks as a judge and chairs novice finals
 
 ## Central Novice 2025
 
-**UW AA** — Ally MacLeod and Acon Lin
+**UW AA:** Ally MacLeod and Acon Lin
 
-**UW AC** — Arman Sydykhanov and Charlie Zhao
+**UW AC:** Arman Sydykhanov and Charlie Zhao
 
-**UW Kama Lime** — Emma Greenley and Kali Asmussen
+**UW Kama Lime:** Emma Greenley and Kali Asmussen
 
-**UW The Goofy Gooberz** — Mohamed Lateef and Simran Singh
+**UW The Goofy Gooberz:** Mohamed Lateef and Simran Singh
 
 **Judges:** Ted Ren and Nyx Kucharski
 
@@ -171,15 +171,15 @@ Charlie Zhao places 9th best NHSE speaker
 
 ## Princeton IV 2025
 
-**Waterloo you won't be an ocean away** — Alex Zhu and Advait Sangle
+**Waterloo you won't be an ocean away:** Alex Zhu and Advait Sangle
 
-**Hybrid 2 gay 2 asian** — Ted Ren and Aubrey Nan
+**Hybrid 2 gay 2 asian:** Ted Ren and Aubrey Nan
 
 **Results:** Waterloo you won't be an ocean away breaks to quarterfinals
 
 ## Tokyo IV 2025
 
-**Hybrid Red October** — Alex Zhu and Anders Cairns Woodruff
+**Hybrid Red October:** Alex Zhu and Anders Cairns Woodruff
 
 **Results:** Red October breaks to finals
 
@@ -187,43 +187,43 @@ Alex Zhu ties for 10th best speaker
 
 ## Drexel Pre-WUDC 2025
 
-**Hybrid Who's gonna portage the boats?** — Alex Zhu and Annika Frankiss
+**Hybrid Who's gonna portage the boats?:** Alex Zhu and Annika Frankiss
 
 **Results:** Who's gonna portage the boats? breaks to quarterfinals
 
 ## Ottawa Open 2025
 
-**Waterloo AFC Parkdale** — Alex Zhu and Advait Sangle
+**Waterloo AFC Parkdale:** Alex Zhu and Advait Sangle
 
-**Waterloo MC** — Taira Mehta and Guo Chen
+**Waterloo MC:** Taira Mehta and Guo Chen
 
-**Waterloo RZ** — Ted Ren and Eddy Zheng
+**Waterloo RZ:** Ted Ren and Eddy Zheng
 
-**Waterloo/Carleton KP** — Nyx Kucharski and Kaylie Precepa
+**Waterloo/Carleton KP:** Nyx Kucharski and Kaylie Precepa
 
 **Results:** Waterloo AFC Parkdale breaks to semifinals
 
 ## Warwick Pre-EUDC 2025
 
-**Hybrid Zhu-ko & Hum-iroh take on Ba Sing Se** — Alex Zhu and Humam Aziz
+**Hybrid Zhu-ko & Hum-iroh take on Ba Sing Se:** Alex Zhu and Humam Aziz
 
-**Hybrid uw(o)ds (t)ed** — Ted Ren and Edward Wang
+**Hybrid uw(o)ds (t)ed:** Ted Ren and Edward Wang
 
-**Hybrid 4 am start 😄 3 am start 😢** — Nyx Kucharski and Bilguun Tserenbadral
+**Hybrid 4 am start 😄 3 am start 😢:** Nyx Kucharski and Bilguun Tserenbadral
 
 **Results:** Zhu-ko & Hum-iroh take on Ba Sing Se breaks to semifinals
 
 ## Waterloo IV 2025
 
-**Waterloo BC** — Jessica Chen and Sarah Bansal
+**Waterloo BC:** Jessica Chen and Sarah Bansal
 
-**Waterloo XS** — Daisy Xiao and Shrirang Shivesh
+**Waterloo XS:** Daisy Xiao and Shrirang Shivesh
 
-**Waterloo Regret Reality** — Adit Sinha Roy and Kevin An
+**Waterloo Regret Reality:** Adit Sinha Roy and Kevin An
 
-**Waterloo NEWSbreakers** — Robert Cai and Prashanth Arun
+**Waterloo NEWSbreakers:** Robert Cai and Prashanth Arun
 
-**Waterloo Battery Boys** — Jackson Schuler and Nafay Khilji
+**Waterloo Battery Boys:** Jackson Schuler and Nafay Khilji
 
 **Organisation:** Elaine Zhao and Samuel Bai
 
@@ -259,17 +259,17 @@ Jessica Chen places 4th best novice speaker
 
 ## Zagreb Pre-EUDC 2025
 
-**Waterloo still waiting for the 504 streetcar** — Alex Zhu and Advait Sangle
+**Waterloo still waiting for the 504 streetcar:** Alex Zhu and Advait Sangle
 
 **Results:** Waterloo still waiting for the 504 streetcar breaks to quarterfinals
 
 ## North American Universities Debating Championship 2025
 
-**Waterloo 1** — Advait Sangle and Alex Zhu
+**Waterloo 1:** Advait Sangle and Alex Zhu
 
-**Waterloo 2** — Elaine Zhao and Taira Mehta
+**Waterloo 2:** Elaine Zhao and Taira Mehta
 
-**Waterloo 3** — Nihal Ahmed and Jaclyn Wang
+**Waterloo 3:** Nihal Ahmed and Jaclyn Wang
 
 **Tournament Director:** Samuel Bai
 
@@ -281,17 +281,17 @@ Jessica Chen places 4th best novice speaker
 
 ## McGill IV 2025
 
-**Hybrid HH/UW BG** — Guo Chen and Adam Banihani
+**Hybrid HH/UW BG:** Guo Chen and Adam Banihani
 
-**Hybrid HH/UW ZZ** — Alex Zhu and David Zu
+**Hybrid HH/UW ZZ:** Alex Zhu and David Zu
 
-**UW SR** — Ted Ren and Advait Sangle
+**UW SR:** Ted Ren and Advait Sangle
 
-**UW ZM** — Elaine Zhao and Taira Mehta
+**UW ZM:** Elaine Zhao and Taira Mehta
 
-**UW BM** — Ally MacLeod and Sarah Bansal
+**UW BM:** Ally MacLeod and Sarah Bansal
 
-**UW LS** — Simran Singh and Mohamed Lateef
+**UW LS:** Simran Singh and Mohamed Lateef
 
 **Judges:** Muriel Wang and Nihal Ahmed
 
@@ -301,11 +301,11 @@ Jessica Chen places 4th best novice speaker
 
 ## Canadian Parliamentary National Championship 2025
 
-**UWaterloo x UofT tsundere** — Guo Chen and Cam
+**UWaterloo x UofT tsundere:** Guo Chen and Cam
 
-**Organised Chaos** — Sayan Saha and Angie
+**Organised Chaos:** Sayan Saha and Angie
 
-**Waterloo Batson Banks** — Ted Ren and Jonathan Lyashko
+**Waterloo Batson Banks:** Ted Ren and Jonathan Lyashko
 
 **Results:** UWaterloo x UofT tsundere breaks to semifinals, Waterloo Batson Banks breaks to quarterfinals
 
@@ -329,17 +329,17 @@ Guo Chen places 6th best open speaker
 
 ## Leger Cup 2025
 
-**UW Fear is the mind-killer** — Alex Zhu and Ananya Bose
+**UW Fear is the mind-killer:** Alex Zhu and Ananya Bose
 
-**UW Epic of the musical brainrot** — Alice Qi and Muriel Wang
+**UW Epic of the musical brainrot:** Alice Qi and Muriel Wang
 
-**UW TunaMisu** — Nihal Ahmed and Jessica Chen
+**UW TunaMisu:** Nihal Ahmed and Jessica Chen
 
-**UW Overthinking Out Loud** — Mohamed Lateef and Simran Singh
+**UW Overthinking Out Loud:** Mohamed Lateef and Simran Singh
 
-**UW CZ** — Leonardo Zhou and Raysing
+**UW CZ:** Leonardo Zhou and Raysing
 
-**UW GM** — Emma Greenley and Ally MacLeod
+**UW GM:** Emma Greenley and Ally MacLeod
 
 **Judges:** Ted Ren, Jessica Tobin, Hamza and Kali Asmussen
 
@@ -357,9 +357,9 @@ Ted Ren, Jessica Tobin and Hamza break as judges, Ted Ren chairs semifinals and 
 
 ## Sutherland IV 2025
 
-**UW Walking talking WUDC manual** — Ted Ren and Muriel Wang
+**UW Walking talking WUDC manual:** Ted Ren and Muriel Wang
 
-**UW NS** — Scott and Nihal Ahmed
+**UW NS:** Scott and Nihal Ahmed
 
 **Results:** UW Walking talking WUDC manual breaks to quarterfinals
 
@@ -395,15 +395,15 @@ Muriel Wang places 9th best open speaker
 
 ## Father Roger Guindon Cup 2025
 
-**Hybrid Hart House/Waterloo Snorlax** — Alex Zhu and David Zu
+**Hybrid Hart House/Waterloo Snorlax:** Alex Zhu and David Zu
 
-**Independent CF** — Guo Chen and Annika Frankiss
+**Independent CF:** Guo Chen and Annika Frankiss
 
-**Waterloo Borscht and Road Initiative** — Ted Ren and Jonathan Lyashko
+**Waterloo Borscht and Road Initiative:** Ted Ren and Jonathan Lyashko
 
-**Waterloo You let him eat the biohazard cream cheese???** — Advait Sangle and Ananya Bose
+**Waterloo You let him eat the biohazard cream cheese???:** Advait Sangle and Ananya Bose
 
-**Waterloo anti-cube** — Elaine Zhao and Taira Mehta
+**Waterloo anti-cube:** Elaine Zhao and Taira Mehta
 
 **Results:** Hart House/Waterloo Snorlax breaks to grand finals, Independent CF and Waterloo Borscht and Road Initiative break to partial quarterfinals
 
@@ -415,11 +415,11 @@ Taira Mehta places 13th best open speaker
 
 ## Panama World Universities Debating Championship 2025
 
-**Waterloo A** — Alex Zhu and Guo Chen
+**Waterloo A:** Alex Zhu and Guo Chen
 
-**Waterloo B** — Ted Ren and Advait Sangle
+**Waterloo B:** Ted Ren and Advait Sangle
 
-**Waterloo C** — Elaine Zhao and Taira Mehta
+**Waterloo C:** Elaine Zhao and Taira Mehta
 
 **Judges:** Alice Qi and Nyx Kucharski
 

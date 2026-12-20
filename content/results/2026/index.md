@@ -19,15 +19,15 @@ showPagination: false
 
 ## Canadian Universities Debating Championship 2026
 
-**UW Why would I deceive you?** — Advait Sangle and Alex Zhu
+**UW Why would I deceive you?:** Advait Sangle and Alex Zhu
 
-**UW Warden Daughter or Accomplice Son** — Taira Mehta and Elaine Zhao
+**UW Warden Daughter or Accomplice Son:** Taira Mehta and Elaine Zhao
 
-**UW Guests of the J Tobin Hotel** — Jonathan Lyashko and Acon Lin
+**UW Guests of the J Tobin Hotel:** Jonathan Lyashko and Acon Lin
 
-**UW Use Your Brain** — Nonit Gupta and Emily Sloan
+**UW Use Your Brain:** Nonit Gupta and Emily Sloan
 
-**IND Hunger-bar-gate** — Jessica Tobin and Alice Qi
+**IND Hunger-bar-gate:** Jessica Tobin and Alice Qi
 
 **Judges:** Ted Ren, Eric and Nyx Kucharski
 
@@ -49,13 +49,13 @@ Ted Ren wins a Top 5 Institutional Judge Award, chairs novice semifinals, and pa
 
 ## Laurier Golden Cup 2026
 
-**UW Where the Vampires Hangout** — Acon Lin and Jonathan Lyashko
+**UW Where the Vampires Hangout:** Acon Lin and Jonathan Lyashko
 
-**UW LB** — Grace Li and Jayda Broeckert
+**UW LB:** Grace Li and Jayda Broeckert
 
-**UW GS** — Emily Sloan and Charlie Lui
+**UW GS:** Emily Sloan and Charlie Lui
 
-**UW LJ** — Jack Reynolds and Garvit Jain
+**UW LJ:** Jack Reynolds and Garvit Jain
 
 **Swing:** Taira Mehta
 
@@ -83,7 +83,7 @@ Alex Zhu, Jessica Tobin, Advait Sangle, Alice Qi, Arman Sydykhanov and Eric all 
 
 ## Yale IV 2026
 
-**Waterloo MC** — Taira Mehta and Guo Chen
+**Waterloo MC:** Taira Mehta and Guo Chen
 
 **Judges:** Ted Ren, Simran Singh and Mohamed Lateef
 
@@ -93,15 +93,15 @@ Alex Zhu, Jessica Tobin, Advait Sangle, Alice Qi, Arman Sydykhanov and Eric all 
 
 ## Chancellor's Cup 2026
 
-**UW too little, too late** — Advait Sangle and Nonit Gupta
+**UW too little, too late:** Advait Sangle and Nonit Gupta
 
-**UW C** — Jessica Tobin and Sarah Bansal
+**UW C:** Jessica Tobin and Sarah Bansal
 
-**UW A** — Ted Ren and Jessica Chen
+**UW A:** Ted Ren and Jessica Chen
 
-**UW D** — Acon Lin and Thomas Xu
+**UW D:** Acon Lin and Thomas Xu
 
-**Hybrid HH/UW NI** — Nyx Kucharski and Ibrahim Bilal
+**Hybrid HH/UW NI:** Nyx Kucharski and Ibrahim Bilal
 
 **Judges:** Breanna and Sitansh
 
@@ -121,15 +121,15 @@ Nonit Gupta places 3rd best novice speaker
 
 ## Hart House IV 2026
 
-**UW We're Here Because We're Here** — Alex Zhu and Advait Sangle
+**UW We're Here Because We're Here:** Alex Zhu and Advait Sangle
 
-**UW Frankly Sunstruck** — Frank Li and Andy Sun
+**UW Frankly Sunstruck:** Frank Li and Andy Sun
 
-**UW SY** — Eric Yang and Eva Siao
+**UW SY:** Eric Yang and Eva Siao
 
-**IND MC** — Taira Mehta and Guo Chen
+**IND MC:** Taira Mehta and Guo Chen
 
-**Hybrid Hungover Ricky and Just Ted** — Ted Ren and Ricky
+**Hybrid Hungover Ricky and Just Ted:** Ted Ren and Ricky
 
 **Equity:** Nyx Kucharski
 
@@ -149,17 +149,17 @@ Nyx Kucharski and Elaine Zhao break as judges, Nyx Kucharski panels novice semif
 
 ## Western IV 2026
 
-**Waterloo Chen & Ren** — Ted Ren and Jessica Chen
+**Waterloo Chen & Ren:** Ted Ren and Jessica Chen
 
 **Results:** Waterloo Chen & Ren breaks to semifinals
 
 ## Unity Cup 2026
 
-**UW hugh meower and playboy kitten** — Acon Lin and Jonathan Lyashko
+**UW hugh meower and playboy kitten:** Acon Lin and Jonathan Lyashko
 
-**UW Erase One Piece** — Rudhran Narendran and Emmy
+**UW Erase One Piece:** Rudhran Narendran and Emmy
 
-**UW GR** — Nonit Gupta and Jack Reynolds
+**UW GR:** Nonit Gupta and Jack Reynolds
 
 **Judges:** Jad and Ricky
 
@@ -177,9 +177,9 @@ Acon Lin places 7th best open speaker
 
 ## Central Novice 2026
 
-**UW LS** — Frank Li and Andy Sun
+**UW LS:** Frank Li and Andy Sun
 
-**UW YS** — Eric Yang and Rohan Sane
+**UW YS:** Eric Yang and Rohan Sane
 
 **Judge:** Mohamed Lateef
 
@@ -197,7 +197,7 @@ Rohan Sane places 10th best NHSE speaker
 
 ## Tartu Pre-EUDC 2026
 
-**Chen & Ren** — Ted Ren and Jessica Chen
+**Chen & Ren:** Ted Ren and Jessica Chen
 
 **Results:** Chen & Ren breaks to semifinals
 
@@ -207,9 +207,9 @@ Jessica Chen places 10th best speaker
 
 ## Waterloo IV 2026
 
-**Waterloo** — Arman Sydykhanov and Shaurya Rajput
+**Waterloo:** Arman Sydykhanov and Shaurya Rajput
 
-**Hybrid LN** — Eric Li and Clara Naini
+**Hybrid LN:** Eric Li and Clara Naini
 
 **Organisation:** Jonathan Lyashko, Acon Lin and Elaine Zhao
 
@@ -229,9 +229,9 @@ Eric Li places 10th best novice speaker
 
 ## Middlebury IV 2026
 
-**Hybrid john is tanner than I remember** — Jonathan Lyashko and Brandon Zhang
+**Hybrid john is tanner than I remember:** Jonathan Lyashko and Brandon Zhang
 
-**Hybrid UWODS they didnt send me their team name** — Eric Li and Hileri Patel
+**Hybrid UWODS they didnt send me their team name:** Eric Li and Hileri Patel
 
 **Results:** john is tanner than I remember breaks to finals
 
@@ -241,7 +241,7 @@ Eric Li ties for 4th best novice speaker
 
 ## Berkeley IV 2026
 
-**Hybrid Burrito Is Imminent** — Alex Zhu and Anders Cairns Woodruff
+**Hybrid Burrito Is Imminent:** Alex Zhu and Anders Cairns Woodruff
 
 **Results:** Burrito Is Imminent breaks to finals
 
@@ -249,15 +249,15 @@ Alex Zhu places 7th best speaker
 
 ## North American Universities Debating Championship 2026
 
-**Waterloo A** — Taira Mehta and Guo Chen
+**Waterloo A:** Taira Mehta and Guo Chen
 
 **Results:** Alex Zhu breaks as a judge
 
 ## Lord Dorchester Cup 2026
 
-**Hybrid a yelling advantage** — Advait Sangle and Ayal Mor
+**Hybrid a yelling advantage:** Advait Sangle and Ayal Mor
 
-**Hybrid wuhan haifa powered up remix** — Jonathan Lyashko and David Zu
+**Hybrid wuhan haifa powered up remix:** Jonathan Lyashko and David Zu
 
 **Tabs:** Elaine Zhao (co-director)
 
@@ -271,11 +271,11 @@ Advait Sangle ties for 8th best speaker
 
 ## Leger Cup 2026
 
-**Waterloo** — Nyx Kucharski and Sarah Bansal
+**Waterloo:** Nyx Kucharski and Sarah Bansal
 
-**Waterloo** — Jonathan Lyashko and Ted Ren
+**Waterloo:** Jonathan Lyashko and Ted Ren
 
-**Hybrid** — Shira Jafri and Noor
+**Hybrid:** Shira Jafri and Noor
 
 **Results:** Sarah Bansal places top novice speaker
 
@@ -287,11 +287,11 @@ Ted Ren places 9th best open speaker
 
 ## Seagram's IV 2026
 
-**Hybrid UW(O)DS RA** — Arman Sydykhanov and Richard
+**Hybrid UW(O)DS RA:** Arman Sydykhanov and Richard
 
-**Waterloo Bread & Spice** — Shira Jafri and Emma Greenley
+**Waterloo Bread & Spice:** Shira Jafri and Emma Greenley
 
-**Waterloo eight nineeee** — Acon Lin and Richard
+**Waterloo eight nineeee:** Acon Lin and Richard
 
 **Tournament Director:** Jonathan Lyashko
 
@@ -311,27 +311,27 @@ Acon Lin places 3rd best novice speaker
 
 ## Cornell Novice Nationals 2026
 
-**Waterloo SL** — Simran Singh and Mohamed Lateef
+**Waterloo SL:** Simran Singh and Mohamed Lateef
 
 {{< instagram-post id="DV8sn2qDfOe" >}}
 
 ## Sutherland IV 2026
 
-**Hybrid** — Jonathan Lyashko and Nirvan Bose
+**Hybrid:** Jonathan Lyashko and Nirvan Bose
 
 {{< instagram-post id="DV8sn2qDfOe" >}}
 
 ## McGill IV 2026
 
-**Waterloo Je Suis Geek en Tabarnak** — Taira Mehta and Guo Chen
+**Waterloo Je Suis Geek en Tabarnak:** Taira Mehta and Guo Chen
 
-**Waterloo What The Fuck is Mcgill** — Elaine Zhao and Advait Sangle
+**Waterloo What The Fuck is Mcgill:** Elaine Zhao and Advait Sangle
 
-**Hybrid Get it While it's Cold** — Jonathan Lyashko and David Zu
+**Hybrid Get it While it's Cold:** Jonathan Lyashko and David Zu
 
-**Hybrid UW(O)DS AA** — Acon Lin and Aarian Bhakoo
+**Hybrid UW(O)DS AA:** Acon Lin and Aarian Bhakoo
 
-**Waterloo SM** — Simran Singh and Mohamed Lateef
+**Waterloo SM:** Simran Singh and Mohamed Lateef
 
 **Judge:** Ted Ren
 
@@ -343,11 +343,11 @@ Acon Lin ties for 10th best novice speaker
 
 ## Ottawa IV 2026
 
-**Waterloo goosing it at rizz club** — Ted Ren and Jonathan Lyashko
+**Waterloo goosing it at rizz club:** Ted Ren and Jonathan Lyashko
 
-**Waterloo ZL** — Acon Lin and Elaine Zhao
+**Waterloo ZL:** Acon Lin and Elaine Zhao
 
-**Hybrid westerloo** — Arman Sydykhanov and Richard Sonibare
+**Hybrid westerloo:** Arman Sydykhanov and Richard Sonibare
 
 **Judge:** Jessica
 
@@ -361,11 +361,11 @@ Arman Sydykhanov places 9th best novice speaker
 
 ## Sofia World Universities Debating Championship 2026
 
-**Waterloo A** — Alex Zhu and Advait Sangle
+**Waterloo A:** Alex Zhu and Advait Sangle
 
-**Waterloo B** — Taira Mehta and Guo Chen
+**Waterloo B:** Taira Mehta and Guo Chen
 
-**Waterloo C** — Nyx Kucharski and Jonathan Lyashko
+**Waterloo C:** Nyx Kucharski and Jonathan Lyashko
 
 **Judges:** Ted Ren, Alice Qi and Jessica Tobin
 

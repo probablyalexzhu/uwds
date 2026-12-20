@@ -19,11 +19,11 @@ showPagination: false
 
 ## Canadian Universities Debating Championship 2024
 
-**UWDS Money Masala** — Shaurya Guleria and Jonathan Lyashko
+**UWDS Money Masala:** Shaurya Guleria and Jonathan Lyashko
 
-**UWDS Perfectly Normal** — Sayan Saha and Shreya Jain
+**UWDS Perfectly Normal:** Sayan Saha and Shreya Jain
 
-**UWDS ZZ** — Leonardo Zhou and Jess Zhang
+**UWDS ZZ:** Leonardo Zhou and Jess Zhang
 
 **Tournament Directors:** Ted Ren and Nyx Kucharski
 
@@ -53,15 +53,15 @@ Alex Zhu, Alice Qi, Elaine Zhao, Guo Chen, Jessica and Ted Ren break as judges
 
 ## Chancellor's Cup 2024
 
-**UW guorb and alexagon** — Guo Chen and Alex Zhu
+**UW guorb and alexagon:** Guo Chen and Alex Zhu
 
-**UW garc marneau dumbass punkimg** — Taira Mehta and Elaine Zhao
+**UW garc marneau dumbass punkimg:** Taira Mehta and Elaine Zhao
 
-**UW charlie and tao revenge tour** — Ted Ren and Advait Sangle
+**UW charlie and tao revenge tour:** Ted Ren and Advait Sangle
 
-**UW Who's Yer Fawder** — Nyx Kucharski and Jonathan Lyashko
+**UW Who's Yer Fawder:** Nyx Kucharski and Jonathan Lyashko
 
-**UW do NOT put our roommates in the same room** — Jaclyn Wang and Sayan Saha
+**UW do NOT put our roommates in the same room:** Jaclyn Wang and Sayan Saha
 
 **DCA:** Alice Qi
 
@@ -81,7 +81,7 @@ Alice Qi breaks as a judge
 
 ## Unity Cup 2024
 
-**UW Earl Grey** — Ted Ren and Nyx Kucharski
+**UW Earl Grey:** Ted Ren and Nyx Kucharski
 
 **Results:** UW Earl Grey wins grand finals
 
@@ -91,15 +91,15 @@ Ted Ren places 3rd best open speaker
 
 ## Hart House IV 2024
 
-**Waterloo moo deng and pesto** — Alex Zhu and Guo Chen
+**Waterloo moo deng and pesto:** Alex Zhu and Guo Chen
 
-**Waterloo B** — Ananya Bose and Inqiyad Patwary
+**Waterloo B:** Ananya Bose and Inqiyad Patwary
 
-**Waterloo charlie and tao** — Ted Ren and Advait Sangle
+**Waterloo charlie and tao:** Ted Ren and Advait Sangle
 
-**Waterloo concepts of a plan** — Elaine Zhao and Taira Mehta
+**Waterloo concepts of a plan:** Elaine Zhao and Taira Mehta
 
-**Waterloo Open to Network** — Eric Zou and Angela Zhou
+**Waterloo Open to Network:** Eric Zou and Angela Zhou
 
 **Judges:** Alice Qi and Nyx Kucharski
 
@@ -109,11 +109,11 @@ Ted Ren places 3rd best open speaker
 
 ## Central Novice 2024
 
-**UW Watermelon** — Samuel Bai and Nyx Kucharski
+**UW Watermelon:** Samuel Bai and Nyx Kucharski
 
-**UW JK** — Manal Khan and Krisha Jariwala
+**UW JK:** Manal Khan and Krisha Jariwala
 
-**UW SG** — Anish Neethi Ganesh and Sayan Saha
+**UW SG:** Anish Neethi Ganesh and Sayan Saha
 
 **Judges:** Alex Zhu, Guo Chen and Ted Ren
 
@@ -123,13 +123,13 @@ Alex Zhu, Guo Chen and Ted Ren break as judges
 
 ## Canadian Parliamentary National Championship 2024
 
-**Hybrid Broadview** — Ted Ren and Julia
+**Hybrid Broadview:** Ted Ren and Julia
 
-**Waterloo Wellesley** — Alex Zhu and Guo Chen
+**Waterloo Wellesley:** Alex Zhu and Guo Chen
 
-**Waterloo Sherbourne** — Taira Mehta and Elaine Zhao
+**Waterloo Sherbourne:** Taira Mehta and Elaine Zhao
 
-**Waterloo Bay** — Alice Qi and Nyx Kucharski
+**Waterloo Bay:** Alice Qi and Nyx Kucharski
 
 **Judges:** Jessica and Saharsh Suryadevara
 
@@ -139,11 +139,11 @@ Alex Zhu, Guo Chen and Ted Ren break as judges
 
 ## Leger Cup 2024
 
-**Hybrid UW(O)DS Presidents** — Ted Ren and Daniel
+**Hybrid UW(O)DS Presidents:** Ted Ren and Daniel
 
-**UW May thy knife chip and shatter!** — Ananya Bose and Alex Zhu
+**UW May thy knife chip and shatter!:** Ananya Bose and Alex Zhu
 
-**UW England is our city!** — Nyx Kucharski and Alice Qi
+**UW England is our city!:** Nyx Kucharski and Alice Qi
 
 **Judges:** Elaine Zhao and Jessica
 
@@ -169,15 +169,15 @@ Elaine Zhao and Jessica break as judges, Jessica chaired semifinals and Elaine Z
 
 ## McGill IV 2024
 
-**Southern AB** — Tanishq Bomman and Jaleelah Ammar
+**Southern AB:** Tanishq Bomman and Jaleelah Ammar
 
-**Waterloo BS** — Advait Sangle and Ananya Bose
+**Waterloo BS:** Advait Sangle and Ananya Bose
 
-**Waterloo CZ** — Guo Chen and Alex Zhu
+**Waterloo CZ:** Guo Chen and Alex Zhu
 
-**Waterloo PZ** — Inqiyad Patwary and Elaine Zhao
+**Waterloo PZ:** Inqiyad Patwary and Elaine Zhao
 
-**Waterloo BK** — Samuel Bai and Arul Kumar
+**Waterloo BK:** Samuel Bai and Arul Kumar
 
 **Judges:** Ted Ren, Jessica, Ximena
 
@@ -187,7 +187,7 @@ Elaine Zhao and Jessica break as judges, Jessica chaired semifinals and Elaine Z
 
 ## North American Women and Gender Minorities Debating Championship 2024
 
-**UW Every Wednesday I get a craving for Subway so severe that I can't even see or think straight** — Elaine Zhao and Ananya Bose
+**UW Every Wednesday I get a craving for Subway so severe that I can't even see or think straight:** Elaine Zhao and Ananya Bose
 
 **Results:** Team UW Every Wednesday I get a craving for Subway so severe that I can't even see or think straight: Elaine Zhao and Ananya Bose breaks to grand finals
 
@@ -197,15 +197,15 @@ Elaine Zhao and Ananya Bose tie as 2nd best speaker
 
 ## Father Roger Guindon Cup 2024
 
-**UW Jumama's trust fund babies** — Alex Zhu and Guo Chen
+**UW Jumama's trust fund babies:** Alex Zhu and Guo Chen
 
-**UW the gamification of period tracking** — Ananya Bose and Advait Sangle
+**UW the gamification of period tracking:** Ananya Bose and Advait Sangle
 
-**UW bizarre adventures (we miss jojo)** — Taira Mehta and Elaine Zhao
+**UW bizarre adventures (we miss jojo):** Taira Mehta and Elaine Zhao
 
-**UW physically taking 5 men** — Ted Ren and Samuel Bai
+**UW physically taking 5 men:** Ted Ren and Samuel Bai
 
-**UW uwu** — Alice Qi and Nyx Kucharski
+**UW uwu:** Alice Qi and Nyx Kucharski
 
 **Judges:** Jessica, Muriel Wang and David
 
@@ -220,19 +220,19 @@ Jessica and Muriel Wang break as judges
 
 ## Sutherland IV 2024
 
-**UW Tyler Li** — Ted Ren and Muriel Wang
+**UW Tyler Li:** Ted Ren and Muriel Wang
 
 **Results:** Team UW Tyler Li breaks to quarterfinals
 
 ## North American Debating Championship 2024
 
-**Waterloo WR** — Ted Ren and Muriel Wang
+**Waterloo WR:** Ted Ren and Muriel Wang
 
 ## Seagram's IV 2024
 
-**Waterloo Winging It** — Jessica Chen and Samuel Bai
+**Waterloo Winging It:** Jessica Chen and Samuel Bai
 
-**Waterloo Weighing Warriors** — Nyx Kucharski and Shubham
+**Waterloo Weighing Warriors:** Nyx Kucharski and Shubham
 
 **Tournament Directors:** Ananya Bose, Advait Sangle and Ted Ren
 
@@ -256,11 +256,11 @@ Samuel Bai places 8th best novice speaker
 
 ## World's Universities Debating Championship 2024
 
-**Waterloo A** — Ananya Bose and Guo Chen
+**Waterloo A:** Ananya Bose and Guo Chen
 
-**Waterloo B** — Jumanah Ahmed and Alex Zhu
+**Waterloo B:** Jumanah Ahmed and Alex Zhu
 
-**Waterloo C** — Taira Mehta and Elaine Zhao
+**Waterloo C:** Taira Mehta and Elaine Zhao
 
 **Judges:** Tanishq Bomman and Ted Ren
 
