@@ -21,6 +21,36 @@
   weight = 20
 
 [[main]]
+  name = "2026"
+  parent = "Results"
+  pageRef = "results/2026"
+  weight = 10
+
+[[main]]
+  name = "2025"
+  parent = "Results"
+  pageRef = "results/2025"
+  weight = 20
+
+[[main]]
+  name = "2024"
+  parent = "Results"
+  pageRef = "results/2024"
+  weight = 30
+
+[[main]]
+  name = "2023"
+  parent = "Results"
+  pageRef = "results/2023"
+  weight = 40
+
+[[main]]
+  name = "1981–2022"
+  parent = "Results"
+  pageRef = "results/1981-2022"
+  weight = 50
+
+[[main]]
   name = "Resources"
   pageRef = "resources"
   weight = 30
