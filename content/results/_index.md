@@ -5,7 +5,7 @@ showDate: false
 showWordCount: false
 showReadingTime: false
 
-summary: "Four decades of Waterloo debate, from our founding in 1981 through Worlds, NAUDC and the Ontario circuit."
+summary: "Results over four decades of debating, across Canada and the world."
 showSummary: true
 showAuthor: false
 showComments: false
@@ -14,5 +14,5 @@ showPagination: false
 ---
 
 {{< lead >}}
-Four decades of Waterloo debate, from our founding in 1981 through Worlds, NAUDC and the Ontario circuit.
+Results over four decades of debating, across Canada and the world.
 {{< /lead >}}
