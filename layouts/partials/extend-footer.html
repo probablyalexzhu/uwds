@@ -12,7 +12,8 @@
   // Scroll so the heading (not the theme's offset anchor) sits just below the fixed header.
   function reveal(el) {
     var target = el.closest("h1, h2, h3, h4, h5, h6") || el;
-    window.scrollTo(0, window.scrollY + target.getBoundingClientRect().top - headerHeight() - 16);
+    // Instant, not smooth: a smooth scroll passes lazy embeds on the way, which load and move the target mid-animation.
+    window.scrollTo({ top: window.scrollY + target.getBoundingClientRect().top - headerHeight() - 16, behavior: "instant" });
   }
 
   // 1. Pin the jump target until the layout settles or the reader scrolls.
@@ -27,7 +28,8 @@
     pinTimer = setTimeout(unpin, 10000);
   }
   if (window.ResizeObserver) {
-    new ResizeObserver(function () { if (pinned) reveal(pinned); }).observe(document.body);
+    // Watch <main>: the theme fixes <body> and <html> at the window height, so they never resize.
+    new ResizeObserver(function () { if (pinned) reveal(pinned); }).observe(document.querySelector("main") || document.body);
   }
   ["wheel", "touchstart", "keydown", "mousedown"].forEach(function (ev) {
     window.addEventListener(ev, function (e) {

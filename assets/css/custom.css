@@ -43,7 +43,8 @@ html {
   min-width: 0 !important;
   border-radius: 12px !important;
 }
-/* Placeholder before Instagram's script loads */
+/* Placeholder before Instagram's script loads (ig-pending = not yet in range, see instagram-post.html) */
+.ig-embed blockquote.ig-pending,
 .ig-embed blockquote.instagram-media {
   border: 1px solid rgb(var(--color-neutral-300));
   padding: 2.5rem 1rem;
@@ -52,7 +53,20 @@ html {
   quotes: none;
 }
 .ig-embed blockquote.instagram-media::before,
-.ig-embed blockquote.instagram-media::after { content: none; }
+.ig-embed blockquote.instagram-media::after,
+.ig-embed blockquote.ig-pending::before,
+.ig-embed blockquote.ig-pending::after { content: none; }
+/* Reserve roughly the height of a loaded post so the page doesn't jump as posts load */
+.ig-embed blockquote.ig-pending {
+  width: 100%;
+  max-width: 480px;
+  min-height: 520px;
+  margin: 0 auto;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
 
 /* Results pages: tighter spacing between result lines */
 .results-list p {

@@ -1,13 +1,43 @@
-{{- /* Usage: {{< instagram-post id="SHORTCODE" >}}, optional type="reel", captioned="true" */ -}}
+{{- /* Usage: {{< instagram-post id="SHORTCODE" >}}, optional type="reel", captioned="true"
+     Lazy: renders a light placeholder; Instagram's embed.js is loaded once, only when the
+     first post nears the screen, and each post is built only as it comes into range. */ -}}
 {{- $id := .Get "id" -}}
 {{- $type := .Get "type" | default "p" -}}
 {{- $url := printf "https://www.instagram.com/%s/%s/" $type $id -}}
 <div class="ig-embed">
-  <blockquote class="instagram-media"{{ if eq (.Get "captioned") "true" }} data-instgrm-captioned{{ end }} data-instgrm-permalink="{{ $url }}" data-instgrm-version="14">
+  <blockquote class="ig-pending"{{ if eq (.Get "captioned") "true" }} data-instgrm-captioned{{ end }} data-instgrm-permalink="{{ $url }}" data-instgrm-version="14">
     <a href="{{ $url }}" target="_blank" rel="noopener">View this post on Instagram</a>
   </blockquote>
 </div>
 {{- if not (.Page.Store.Get "igScript") }}
 {{- .Page.Store.Set "igScript" true }}
-<script async src="https://www.instagram.com/embed.js"></script>
+<script>
+(function () {
+  function init() {
+    var posts = document.querySelectorAll("blockquote.ig-pending");
+    if (!posts.length) return;
+    var state = "idle", queued = false;
+    function processEmbeds() { if (window.instgrm && window.instgrm.Embeds) window.instgrm.Embeds.process(); }
+    function schedule() {
+      if (state === "ready") {
+        if (!queued) { queued = true; requestAnimationFrame(function () { queued = false; processEmbeds(); }); }
+      } else if (state === "idle") {
+        state = "loading";
+        var s = document.createElement("script");
+        s.async = true;
+        s.src = "https://www.instagram.com/embed.js";
+        s.onload = function () { state = "ready"; processEmbeds(); };
+        document.head.appendChild(s);
+      }
+    }
+    function activate(el) { el.classList.remove("ig-pending"); el.classList.add("instagram-media"); schedule(); }
+    if (!("IntersectionObserver" in window)) { Array.prototype.forEach.call(posts, activate); return; }
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) { if (e.isIntersecting) { io.unobserve(e.target); activate(e.target); } });
+    }, { rootMargin: "900px 0px" });
+    Array.prototype.forEach.call(posts, function (el) { io.observe(el); });
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init); else init();
+})();
+</script>
 {{- end }}
