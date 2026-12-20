@@ -15,6 +15,8 @@ showRecent: false
 showPagination: false
 ---
 
+<div class="results-list">
+
 ## Vienna Pre-WUDC 2025
 
 Team Waterloo Apna time aayega: Alex Zhu and Advait Sangle
@@ -71,7 +73,7 @@ Acon Lin places 2nd best novice speaker
 
 Jessica Chen and Akshat break as judges
 
-<blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DSRHzqCDJD1/" data-instgrm-version="14"><a href="https://www.instagram.com/p/DSRHzqCDJD1/">View this post on Instagram</a></blockquote> <script async src="//www.instagram.com/embed.js"></script>
+{{< instagram-post id="DSRHzqCDJD1" >}}
 
 ## Chancellor's Cup 2025
 
@@ -95,7 +97,7 @@ Ted Ren places 9th best open speaker
 
 Jessica Chen breaks as a judge
 
-<blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DSMhGHvDvi6/" data-instgrm-version="14"><a href="https://www.instagram.com/p/DSMhGHvDvi6/">View this post on Instagram</a></blockquote> <script async src="//www.instagram.com/embed.js"></script>
+{{< instagram-post id="DSMhGHvDvi6" >}}
 
 ## Unity Cup 2025
 
@@ -115,7 +117,7 @@ Waterloo Bakanation ✊🏽 is the reserve novice break
 
 Ted Ren breaks as a judge and chairs novice finals
 
-<blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DR_psmCjvc5/" data-instgrm-version="14"><a href="https://www.instagram.com/p/DR_psmCjvc5/">View this post on Instagram</a></blockquote> <script async src="//www.instagram.com/embed.js"></script>
+{{< instagram-post id="DR_psmCjvc5" >}}
 
 ## Oxford Charity Open 2025
 
@@ -141,7 +143,7 @@ Results: Waterloo taira ⊕ alex breaks 10th to quarterfinals, Waterloo LM is th
 
 {{< youtube xNyV8NPOKOU >}}
 
-<blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DRF9GBgEbT0/" data-instgrm-version="14"><a href="https://www.instagram.com/p/DRF9GBgEbT0/">View this post on Instagram</a></blockquote> <script async src="//www.instagram.com/embed.js"></script>
+{{< instagram-post id="DRF9GBgEbT0" >}}
 
 ## Central Novice 2025
 
@@ -165,7 +167,7 @@ Ally MacLeod places 5th best NHSE speaker
 
 Charlie Zhao places 9th best NHSE speaker
 
-<blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DQDko92DDAp/" data-instgrm-version="14"><a href="https://www.instagram.com/p/DQDko92DDAp/">View this post on Instagram</a></blockquote> <script async src="//www.instagram.com/embed.js"></script>
+{{< instagram-post id="DQDko92DDAp" >}}
 
 ## Princeton IV 2025
 
@@ -253,7 +255,7 @@ Jessica Chen places 4th best novice speaker
 
 {{< youtube 8MTy3XhJ6eA >}}
 
-<blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DMEMzw3ArxL/" data-instgrm-version="14"><a href="https://www.instagram.com/p/DMEMzw3ArxL/">View this post on Instagram</a></blockquote> <script async src="//www.instagram.com/embed.js"></script>
+{{< instagram-post id="DMEMzw3ArxL" >}}
 
 ## Zagreb Pre-EUDC 2025
 
@@ -275,7 +277,7 @@ Judge: Guo Chen
 
 Results: Guo Chen breaks as a judge, panels quarterfinals and grand finals
 
-<blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DIHS_pPuomE/" data-instgrm-version="14"><a href="https://www.instagram.com/p/DIHS_pPuomE/">View this post on Instagram</a></blockquote> <script async src="//www.instagram.com/embed.js"></script>
+{{< instagram-post id="DIHS_pPuomE" >}}
 
 ## McGill IV 2025
 
@@ -295,7 +297,7 @@ Judges: Muriel Wang and Nihal Ahmed
 
 Results: HH/UW BG breaks to semifinals, UW SR and UW ZM break to quarterfinals
 
-<blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DHSGiQ7s45Q/" data-instgrm-version="14"><a href="https://www.instagram.com/p/DHSGiQ7s45Q/">View this post on Instagram</a></blockquote> <script async src="//www.instagram.com/embed.js"></script>
+{{< instagram-post id="DHSGiQ7s45Q" >}}
 
 ## Canadian Parliamentary National Championship 2025
 
@@ -311,7 +313,7 @@ Ted Ren places 5th best open speaker
 
 Guo Chen places 6th best open speaker
 
-<blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DHADffDM87C/" data-instgrm-version="14"><a href="https://www.instagram.com/p/DHADffDM87C/">View this post on Instagram</a></blockquote> <script async src="//www.instagram.com/embed.js"></script>
+{{< instagram-post id="DHADffDM87C" >}}
 
 ## Winter 2025 In-House Tournament (UWDS Internal)
 
@@ -323,7 +325,7 @@ Tabs: Alex Zhu
 
 Equity: Muriel Wang and Cilo
 
-<blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DGwSJsAOBvC/" data-instgrm-version="14"><a href="https://www.instagram.com/p/DGwSJsAOBvC/">View this post on Instagram</a></blockquote> <script async src="//www.instagram.com/embed.js"></script>
+{{< instagram-post id="DGwSJsAOBvC" >}}
 
 ## Leger Cup 2025
 
@@ -351,7 +353,7 @@ Jessica Chen places 2nd best novice speaker
 
 Ted Ren, Jessica Tobin and Hamza break as judges, Ted Ren chairs semifinals and Jessica Tobin chairs novice finals
 
-<blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DGPH8X9sRvU/" data-instgrm-version="14"><a href="https://www.instagram.com/p/DGPH8X9sRvU/">View this post on Instagram</a></blockquote> <script async src="//www.instagram.com/embed.js"></script>
+{{< instagram-post id="DGPH8X9sRvU" >}}
 
 ## Sutherland IV 2025
 
@@ -365,13 +367,13 @@ Ted Ren places 5th best open speaker
 
 Muriel Wang places 9th best open speaker
 
-<blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DGBUtxpRnk3/" data-instgrm-version="14"><a href="https://www.instagram.com/p/DGBUtxpRnk3/">View this post on Instagram</a></blockquote> <script async src="//www.instagram.com/embed.js"></script>
+{{< instagram-post id="DGBUtxpRnk3" >}}
 
 ## Sodales Magic Wand 2025
 
 Results: Nyx Kucharski breaks 2nd and places 3rd best speaker
 
-<blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DGBUtxpRnk3/" data-instgrm-version="14"><a href="https://www.instagram.com/p/DGBUtxpRnk3/">View this post on Instagram</a></blockquote> <script async src="//www.instagram.com/embed.js"></script>
+{{< instagram-post id="DGBUtxpRnk3" >}}
 
 ## Seagram's IV 2025
 
@@ -389,7 +391,7 @@ Judges: Advait Sangle, Alex Zhu, Alice Qi, Ananya Bose, Elaine Zhao, Guo Chen, J
 
 {{< youtube -oTW5lKB7rk >}}
 
-<blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DFYDjXduucY/" data-instgrm-version="14"><a href="https://www.instagram.com/p/DFYDjXduucY/">View this post on Instagram</a></blockquote> <script async src="//www.instagram.com/embed.js"></script>
+{{< instagram-post id="DFYDjXduucY" >}}
 
 ## Father Roger Guindon Cup 2025
 
@@ -409,7 +411,7 @@ Alex Zhu places 10th best open speaker
 
 Taira Mehta places 13th best open speaker
 
-<blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DFtz-fmsJmu/" data-instgrm-version="14"><a href="https://www.instagram.com/p/DFtz-fmsJmu/">View this post on Instagram</a></blockquote> <script async src="//www.instagram.com/embed.js"></script>
+{{< instagram-post id="DFtz-fmsJmu" >}}
 
 ## Panama World Universities Debating Championship 2025
 
@@ -425,4 +427,6 @@ Results: Waterloo A, Waterloo B and Waterloo C each finish on 14 points, with tw
 
 {{< youtube bRp_RvUUTHM >}}
 
-<blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DE_O9pUOml5/" data-instgrm-version="14"><a href="https://www.instagram.com/p/DE_O9pUOml5/">View this post on Instagram</a></blockquote> <script async src="//www.instagram.com/embed.js"></script>
+{{< instagram-post id="DE_O9pUOml5" >}}
+
+</div>

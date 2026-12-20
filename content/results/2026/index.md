@@ -15,6 +15,8 @@ showRecent: false
 showPagination: false
 ---
 
+<div class="results-list">
+
 ## Canadian Universities Debating Championship 2026
 
 Team UW Why would I deceive you?: Advait Sangle and Alex Zhu
@@ -43,7 +45,7 @@ Nonit Gupta places 13th best novice speaker
 
 Ted Ren wins a Top 5 Institutional Judge Award, chairs novice semifinals, and panels semifinals and grand finals
 
-<blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DhCP5QYmdiJ/" data-instgrm-version="14"><a href="https://www.instagram.com/p/DhCP5QYmdiJ/">View this post on Instagram</a></blockquote> <script async src="//www.instagram.com/embed.js"></script>
+{{< instagram-post id="DhCP5QYmdiJ" >}}
 
 ## Laurier Golden Cup 2026
 
@@ -77,7 +79,7 @@ Acon Lin places 12th best open speaker
 
 Alex Zhu, Jessica Tobin, Advait Sangle, Alice Qi, Arman Sydykhanov and Eric all break as judges
 
-<blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/Dg9J5fAGTWi/" data-instgrm-version="14"><a href="https://www.instagram.com/p/Dg9J5fAGTWi/">View this post on Instagram</a></blockquote> <script async src="//www.instagram.com/embed.js"></script>
+{{< instagram-post id="Dg9J5fAGTWi" >}}
 
 ## Yale IV 2026
 
@@ -87,7 +89,7 @@ Judges: Ted Ren, Simran Singh and Mohamed Lateef
 
 Results: Ted Ren panels quarterfinals
 
-<blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/Dg9Cz3tmd8L/" data-instgrm-version="14"><a href="https://www.instagram.com/p/Dg9Cz3tmd8L/">View this post on Instagram</a></blockquote> <script async src="//www.instagram.com/embed.js"></script>
+{{< instagram-post id="Dg9Cz3tmd8L" >}}
 
 ## Chancellor's Cup 2026
 
@@ -115,7 +117,7 @@ Sarah Bansal, Jessica Tobin and Nonit Gupta tie for 15th best open speaker
 
 Nonit Gupta places 3rd best novice speaker
 
-<blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DgOPLilGZfS/" data-instgrm-version="14"><a href="https://www.instagram.com/p/DgOPLilGZfS/">View this post on Instagram</a></blockquote> <script async src="//www.instagram.com/embed.js"></script>
+{{< instagram-post id="DgOPLilGZfS" >}}
 
 ## Hart House IV 2026
 
@@ -143,7 +145,7 @@ Andy Sun and Frank Li tie for 14th best novice speaker
 
 Nyx Kucharski and Elaine Zhao break as judges, Nyx Kucharski panels novice semifinals, Elaine Zhao chairs open semifinals and panels grand finals
 
-<blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DgOFhFamRXv/" data-instgrm-version="14"><a href="https://www.instagram.com/p/DgOFhFamRXv/">View this post on Instagram</a></blockquote> <script async src="//www.instagram.com/embed.js"></script>
+{{< instagram-post id="DgOFhFamRXv" >}}
 
 ## Western IV 2026
 
@@ -171,7 +173,7 @@ Jonathan Lyashko places 6th best open speaker
 
 Acon Lin places 7th best open speaker
 
-<blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DfiFtEWGfJI/" data-instgrm-version="14"><a href="https://www.instagram.com/p/DfiFtEWGfJI/">View this post on Instagram</a></blockquote> <script async src="//www.instagram.com/embed.js"></script>
+{{< instagram-post id="DfiFtEWGfJI" >}}
 
 ## Central Novice 2026
 
@@ -191,7 +193,7 @@ Andy Sun places 8th best speaker
 
 Rohan Sane places 10th best NHSE speaker
 
-<blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DfiFtEWGfJI/" data-instgrm-version="14"><a href="https://www.instagram.com/p/DfiFtEWGfJI/">View this post on Instagram</a></blockquote> <script async src="//www.instagram.com/embed.js"></script>
+{{< instagram-post id="DfiFtEWGfJI" >}}
 
 ## Tartu Pre-EUDC 2026
 
@@ -265,7 +267,7 @@ Results: a yelling advantage breaks to finals, wuhan haifa powered up remix brea
 
 Advait Sangle ties for 8th best speaker
 
-<blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DXfBFv6GaAE/" data-instgrm-version="14"><a href="https://www.instagram.com/p/DXfBFv6GaAE/">View this post on Instagram</a></blockquote> <script async src="//www.instagram.com/embed.js"></script>
+{{< instagram-post id="DXfBFv6GaAE" >}}
 
 ## Leger Cup 2026
 
@@ -281,7 +283,7 @@ Nyx Kucharski places 8th best open speaker
 
 Ted Ren places 9th best open speaker
 
-<blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DXezYW7kSns/" data-instgrm-version="14"><a href="https://www.instagram.com/p/DXezYW7kSns/">View this post on Instagram</a></blockquote> <script async src="//www.instagram.com/embed.js"></script>
+{{< instagram-post id="DXezYW7kSns" >}}
 
 ## Seagram's IV 2026
 
@@ -305,19 +307,19 @@ Results: Advait Sangle, Guo Chen, Jessica Chen, Jessica Tobin, Jonathan Lyashko,
 
 Acon Lin places 3rd best novice speaker
 
-<blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DVejcgomRn_/" data-instgrm-version="14"><a href="https://www.instagram.com/p/DVejcgomRn_/">View this post on Instagram</a></blockquote> <script async src="//www.instagram.com/embed.js"></script>
+{{< instagram-post id="DVejcgomRn_" >}}
 
 ## Cornell Novice Nationals 2026
 
 Team Waterloo SL: Simran Singh and Mohamed Lateef
 
-<blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DV8sn2qDfOe/" data-instgrm-version="14"><a href="https://www.instagram.com/p/DV8sn2qDfOe/">View this post on Instagram</a></blockquote> <script async src="//www.instagram.com/embed.js"></script>
+{{< instagram-post id="DV8sn2qDfOe" >}}
 
 ## Sutherland IV 2026
 
 Team Hybrid: Jonathan Lyashko and Nirvan Bose
 
-<blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DV8sn2qDfOe/" data-instgrm-version="14"><a href="https://www.instagram.com/p/DV8sn2qDfOe/">View this post on Instagram</a></blockquote> <script async src="//www.instagram.com/embed.js"></script>
+{{< instagram-post id="DV8sn2qDfOe" >}}
 
 ## McGill IV 2026
 
@@ -337,7 +339,7 @@ Results: Waterloo Je Suis Geek en Tabarnak breaks 4th to semifinals
 
 Acon Lin ties for 10th best novice speaker
 
-<blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DV9yEpnmTLY/" data-instgrm-version="14"><a href="https://www.instagram.com/p/DV9yEpnmTLY/">View this post on Instagram</a></blockquote> <script async src="//www.instagram.com/embed.js"></script>
+{{< instagram-post id="DV9yEpnmTLY" >}}
 
 ## Ottawa IV 2026
 
@@ -355,7 +357,7 @@ Acon Lin ties for 5th best novice speaker
 
 Arman Sydykhanov places 9th best novice speaker
 
-<blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DV8sn2qDfOe/" data-instgrm-version="14"><a href="https://www.instagram.com/p/DV8sn2qDfOe/">View this post on Instagram</a></blockquote> <script async src="//www.instagram.com/embed.js"></script>
+{{< instagram-post id="DV8sn2qDfOe" >}}
 
 ## Sofia World Universities Debating Championship 2026
 
@@ -373,4 +375,6 @@ Waterloo B finishes on 15 points, Waterloo C finishes on 12 points
 
 Ted Ren chairs 4 rounds
 
-<blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DU9U-cfmZTs/" data-instgrm-version="14"><a href="https://www.instagram.com/p/DU9U-cfmZTs/">View this post on Instagram</a></blockquote> <script async src="//www.instagram.com/embed.js"></script>
+{{< instagram-post id="DU9U-cfmZTs" >}}
+
+</div>
