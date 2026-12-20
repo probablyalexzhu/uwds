@@ -434,7 +434,7 @@ Sid Dadlani, Chris Braithwaite and Brooke break as judges
 
 ### Toronto World Universities Debating Championship 1991 💥
 
-**Results:** Waterloo A **breaks 6th to double octofinals** 💥, Waterloo's last break at Worlds until Sofia 2026
+**Results:** Waterloo A **breaks 6th to double octofinals** 💥
 
 ## 1989
 

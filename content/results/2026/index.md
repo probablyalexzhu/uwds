@@ -31,7 +31,7 @@ showPagination: false
 
 **Judges:** Ted Ren, Eric and Nyx Kucharski
 
-**Results:** UW Use Your Brain **sweeps the novice bracket and wins the Novice Championship!** 🏆 UW Why would I deceive you? and UW Warden Daughter or Accomplice Son break to quarterfinals
+**Results:** UW Use Your Brain **wins the Novice Championship** 🏆, UW Why would I deceive you? and UW Warden Daughter or Accomplice Son break to quarterfinals
 
 Alex Zhu **places best open speaker** 🎤
 
@@ -165,7 +165,7 @@ Nyx Kucharski and Elaine Zhao break as judges, Nyx Kucharski panels novice semif
 
 **Judges:** Jad and Ricky
 
-**Results:** UW GR **wins the Novice Championship** 🏆, keeping Waterloo's Unity Cup novice winning streak alive! UW hugh meower and playboy kitten breaks to open finals and finishes as runners up
+**Results:** UW GR **wins the Novice Championship** 🏆, UW hugh meower and playboy kitten breaks to open finals and finishes as runners up
 
 Nonit Gupta places **top novice speaker** 🎤 and 8th best open speaker
 
@@ -373,7 +373,7 @@ Arman Sydykhanov places 9th best novice speaker
 
 **Judges:** Ted Ren, Alice Qi and Jessica Tobin
 
-**Results:** Waterloo A finishes on 17 points and **breaks to partial double octofinals** 💥, finishing 48th in the world. This is the first time since 1991 that a Waterloo team has broken at Worlds! ([UWaterloo news](https://uwaterloo.ca/software-engineering/news/waterloo-team-breaks-world-universities-debating))
+**Results:** Waterloo A finishes on 17 points and **breaks to partial double octofinals** 💥, finishing 48th ([UWaterloo news](https://uwaterloo.ca/software-engineering/news/waterloo-team-breaks-world-universities-debating))
 
 Waterloo B finishes on 15 points, Waterloo C finishes on 12 points
 
