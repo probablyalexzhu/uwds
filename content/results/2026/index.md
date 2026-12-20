@@ -253,7 +253,9 @@ Alex Zhu places 7th best speaker
 
 **Waterloo A:** Taira Mehta and Guo Chen
 
-**Results:** Alex Zhu breaks as a judge
+**DCA:** Alex Zhu
+
+**Results:** Alex Zhu breaks as a judge and panels grand finals
 
 ## Lord Dorchester Cup 2026
 
