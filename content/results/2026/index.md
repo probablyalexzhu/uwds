@@ -43,6 +43,8 @@ Nonit Gupta places 13th best novice speaker
 
 Ted Ren wins a Top 5 Institutional Judge Award, chairs novice semifinals, and panels semifinals and grand finals
 
+<blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DhCP5QYmdiJ/" data-instgrm-version="14"><a href="https://www.instagram.com/p/DhCP5QYmdiJ/">View this post on Instagram</a></blockquote> <script async src="//www.instagram.com/embed.js"></script>
+
 ## Laurier Golden Cup 2026
 
 Team UW Where the Vampires Hangout: Acon Lin and Jonathan Lyashko
