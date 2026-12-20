@@ -3,6 +3,12 @@
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
 
   <url>
+    <loc>https://debate.uwaterloo.ca/results/2026/</loc>
+    <lastmod>2026-12-19T00:00:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://debate.uwaterloo.ca/resources/get-involved/</loc>
     <lastmod>2026-12-19T00:00:00+00:00</lastmod>
     <changefreq>daily</changefreq>
@@ -15,8 +21,32 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://debate.uwaterloo.ca/results/2025/</loc>
+    <lastmod>2026-12-18T00:00:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://debate.uwaterloo.ca/resources/novice/</loc>
     <lastmod>2026-12-19T00:00:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://debate.uwaterloo.ca/results/2024/</loc>
+    <lastmod>2026-12-17T00:00:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://debate.uwaterloo.ca/results/2023/</loc>
+    <lastmod>2026-12-16T00:00:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://debate.uwaterloo.ca/results/1981-2022/</loc>
+    <lastmod>2026-12-15T00:00:00+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>

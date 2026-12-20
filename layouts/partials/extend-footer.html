@@ -1,0 +1,81 @@
+<script>
+/* Table of contents helpers:
+   1. Keep a jumped-to heading in place while embeds above it (Instagram, YouTube) load and change height.
+   2. Highlight the current section in the table of contents and keep it scrolled into view. */
+(function () {
+  var toc = document.querySelector(".toc");
+  // The theme renders the table of contents twice (desktop .toc-right, mobile .toc-inside); spy on the desktop one.
+  var tocList = toc && toc.querySelector(".toc-right #TableOfContents");
+  var links = tocList ? Array.prototype.slice.call(tocList.querySelectorAll('a[href^="#"]')) : [];
+  var header = document.querySelector("div.fixed.inset-x-0");
+  function headerHeight() { return header ? header.getBoundingClientRect().bottom : 0; }
+  // Scroll so the heading (not the theme's offset anchor) sits just below the fixed header.
+  function reveal(el) {
+    var target = el.closest("h1, h2, h3, h4, h5, h6") || el;
+    window.scrollTo(0, window.scrollY + target.getBoundingClientRect().top - headerHeight() - 16);
+  }
+
+  // 1. Pin the jump target until the layout settles or the reader scrolls.
+  var pinned = null, pinTimer = null;
+  function unpin() { pinned = null; clearTimeout(pinTimer); }
+  function pin(id) {
+    var el = document.getElementById(id);
+    if (!el) return;
+    pinned = el;
+    reveal(el);
+    clearTimeout(pinTimer);
+    pinTimer = setTimeout(unpin, 10000);
+  }
+  if (window.ResizeObserver) {
+    new ResizeObserver(function () { if (pinned) reveal(pinned); }).observe(document.body);
+  }
+  ["wheel", "touchstart", "keydown", "mousedown"].forEach(function (ev) {
+    window.addEventListener(ev, function (e) {
+      if (ev === "mousedown" && e.target.closest && e.target.closest('a[href^="#"]')) return;
+      unpin();
+    }, { passive: true });
+  });
+  document.addEventListener("click", function (e) {
+    var a = e.target.closest && e.target.closest('a[href^="#"]');
+    if (!a) return;
+    var id = decodeURIComponent(a.getAttribute("href").slice(1));
+    if (!id || !document.getElementById(id)) return;
+    e.preventDefault();
+    history.pushState(null, "", "#" + encodeURIComponent(id));
+    pin(id);
+  });
+  window.addEventListener("popstate", function () {
+    if (location.hash) pin(decodeURIComponent(location.hash.slice(1)));
+  });
+  if (location.hash) {
+    var initial = decodeURIComponent(location.hash.slice(1));
+    pin(initial);
+    window.addEventListener("load", function () { if (pinned) reveal(pinned); });
+  }
+
+  // 2. Scroll-spy for the table of contents.
+  if (!links.length) return;
+  var heads = links.map(function (a) { return document.getElementById(decodeURIComponent(a.getAttribute("href").slice(1))); });
+  var current = null, ticking = false;
+  function update() {
+    ticking = false;
+    var line = headerHeight() + 40, idx = 0;
+    for (var i = 0; i < heads.length; i++) {
+      if (heads[i] && heads[i].getBoundingClientRect().top <= line) idx = i;
+    }
+    var a = links[idx];
+    if (!a) return;
+    if (a === current) return;
+    if (current) current.classList.remove("toc-active");
+    a.classList.add("toc-active");
+    current = a;
+    // Keep the active entry visible inside the scrollable table of contents.
+    var tr = toc.getBoundingClientRect(), ar = a.getBoundingClientRect();
+    if (ar.top < tr.top + 40 || ar.bottom > tr.bottom - 40) {
+      toc.scrollTop += (ar.top - tr.top) - tr.height / 3;
+    }
+  }
+  window.addEventListener("scroll", function () { if (!ticking) { ticking = true; requestAnimationFrame(update); } }, { passive: true });
+  update();
+})();
+</script>

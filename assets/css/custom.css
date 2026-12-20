@@ -28,3 +28,78 @@ html {
     height: auto !important;
     aspect-ratio: 2.4 / 1;
 }
+
+/* Instagram embeds: centred card with consistent spacing */
+.ig-embed {
+  display: flex;
+  justify-content: center;
+  margin: 1.75rem 0;
+}
+.ig-embed .instagram-media,
+.ig-embed iframe.instagram-media {
+  margin: 0 auto !important;
+  width: 100% !important;
+  max-width: 480px !important;
+  min-width: 0 !important;
+  border-radius: 12px !important;
+}
+/* Placeholder before Instagram's script loads */
+.ig-embed blockquote.instagram-media {
+  border: 1px solid rgb(var(--color-neutral-300));
+  padding: 2.5rem 1rem;
+  text-align: center;
+  font-style: normal;
+  quotes: none;
+}
+.ig-embed blockquote.instagram-media::before,
+.ig-embed blockquote.instagram-media::after { content: none; }
+
+/* Results pages: tighter spacing between result lines */
+.results-list p {
+  margin-top: 0.2em;
+  margin-bottom: 0.2em;
+}
+.results-list h2 {
+  margin-top: 2.25em;
+  margin-bottom: 0.6em;
+}
+.results-list h3 {
+  margin-top: 1.75em;
+  margin-bottom: 0.4em;
+}
+.results-list .ig-embed,
+.results-list .youtube,
+.results-list div:has(> iframe) {
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+}
+
+/* Results pages: visual hierarchy */
+.results-list h2 {
+  border-top: 1px solid rgb(var(--color-neutral-200));
+  padding-top: 1.1em;
+  margin-top: 1.4em;
+}
+.results-list > h2:first-child { border-top: 0; padding-top: 0; }
+.dark .results-list h2 { border-top-color: rgb(var(--color-neutral-700)); }
+.results-list p > strong:first-child {
+  font-weight: 650;
+  color: rgb(var(--color-neutral-900));
+}
+.dark .results-list p > strong:first-child { color: rgb(var(--color-neutral-100)); }
+
+/* Table of contents: scroll independently of the page when it's taller than the window */
+@media (min-width: 1024px) {
+  .toc {
+    max-height: calc(100vh - 160px);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    scrollbar-width: thin;
+  }
+}
+/* Active section in the table of contents (set by extend-footer.html) */
+#TableOfContents a.toc-active {
+  color: rgb(var(--color-primary-600));
+  font-weight: 600;
+}
+.dark #TableOfContents a.toc-active { color: rgb(var(--color-primary-400)); }
