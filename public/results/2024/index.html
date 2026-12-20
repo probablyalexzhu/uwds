@@ -28,8 +28,8 @@
   
   
   
-  <link type="text/css" rel="stylesheet" href="/css/main.bundle.min.ae35b0f1a65af88e1d5c1e0d073403a4d816fedc505fa1a3fced1a2810b50d16f7bb0b26363aef034c7c665e84dab23ca66644fca55654faeafdbae211043c34.css"
-    integrity="sha512-rjWw8aZa&#43;I4dXB4NBzQDpNgW/txQX6Gj/O0aKBC1DRb3uwsmNjrvA0x8Zl6E2rI8pmZE/KVWVPrq/briEQQ8NA==" />
+  <link type="text/css" rel="stylesheet" href="/css/main.bundle.min.0c05cbdf725a92225823e8c3cfd5ba23908d4768c1297066aad414e0a107c9602bf7b2d9db24b28c696b7af4c337735e47f012c13818c04d048a1fd12f5af68e.css"
+    integrity="sha512-DAXL33JakiJYI&#43;jDz9W6I5CNR2jBKXBmqtQU4KEHyWAr97LZ2ySyjGlrevTDN3NeR/ASwTgYwE0Eih/RL1r2jg==" />
   
   
   <script type="text/javascript" src="/js/appearance.min.516a16745bea5a9bd011138d254cc0fd3973cd55ce6e15f3dec763e7c7c2c7448f8fe7b54cca811cb821b0c7e12cd161caace1dd794ac3d34d40937cbcc9ee12.js"
@@ -860,11 +860,39 @@
 </div>
 
 <div class="ig-embed">
-  <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DE_OSMPAonD/" data-instgrm-version="14">
+  <blockquote class="ig-pending" data-instgrm-permalink="https://www.instagram.com/p/DE_OSMPAonD/" data-instgrm-version="14">
     <a href="https://www.instagram.com/p/DE_OSMPAonD/" target="_blank" rel="noopener">View this post on Instagram</a>
   </blockquote>
 </div>
-<script async src="https://www.instagram.com/embed.js"></script>
+<script>
+(function () {
+  function init() {
+    var posts = document.querySelectorAll("blockquote.ig-pending");
+    if (!posts.length) return;
+    var state = "idle", queued = false;
+    function processEmbeds() { if (window.instgrm && window.instgrm.Embeds) window.instgrm.Embeds.process(); }
+    function schedule() {
+      if (state === "ready") {
+        if (!queued) { queued = true; requestAnimationFrame(function () { queued = false; processEmbeds(); }); }
+      } else if (state === "idle") {
+        state = "loading";
+        var s = document.createElement("script");
+        s.async = true;
+        s.src = "https://www.instagram.com/embed.js";
+        s.onload = function () { state = "ready"; processEmbeds(); };
+        document.head.appendChild(s);
+      }
+    }
+    function activate(el) { el.classList.remove("ig-pending"); el.classList.add("instagram-media"); schedule(); }
+    if (!("IntersectionObserver" in window)) { Array.prototype.forEach.call(posts, activate); return; }
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) { if (e.isIntersecting) { io.unobserve(e.target); activate(e.target); } });
+    }, { rootMargin: "900px 0px" });
+    Array.prototype.forEach.call(posts, function (el) { io.observe(el); });
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init); else init();
+})();
+</script>
 
 <h2 class="relative group">Chancellor&rsquo;s Cup 2024 🏆 
     <div id="chancellors-cup-2024-" class="anchor"></div>
@@ -928,7 +956,7 @@
 <p><strong>Judges:</strong> Jessica and Saharsh Suryadevara</p>
 <p><strong>Results:</strong> Waterloo Wellesley breaks to semifinals, Waterloo Bay breaks to novice finals</p>
 <div class="ig-embed">
-  <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/C5EeSJ6A142/" data-instgrm-version="14">
+  <blockquote class="ig-pending" data-instgrm-permalink="https://www.instagram.com/p/C5EeSJ6A142/" data-instgrm-version="14">
     <a href="https://www.instagram.com/p/C5EeSJ6A142/" target="_blank" rel="noopener">View this post on Instagram</a>
   </blockquote>
 </div>
@@ -951,7 +979,7 @@
 <p>Alice Qi places 9th best open speaker 4th novice speaker</p>
 <p>Elaine Zhao and Jessica break as judges, Jessica chaired semifinals and Elaine Zhao chaired grand finals</p>
 <div class="ig-embed">
-  <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/C4_rvWYAX_u/" data-instgrm-version="14">
+  <blockquote class="ig-pending" data-instgrm-permalink="https://www.instagram.com/p/C4_rvWYAX_u/" data-instgrm-version="14">
     <a href="https://www.instagram.com/p/C4_rvWYAX_u/" target="_blank" rel="noopener">View this post on Instagram</a>
   </blockquote>
 </div>
@@ -968,7 +996,7 @@
 <p><strong>Judges:</strong> Ted Ren, Jessica, Ximena</p>
 <p><strong>Results:</strong> Team Southern AB breaks to grand finals</p>
 <div class="ig-embed">
-  <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/C41JB_Gg_Vr/" data-instgrm-version="14">
+  <blockquote class="ig-pending" data-instgrm-permalink="https://www.instagram.com/p/C41JB_Gg_Vr/" data-instgrm-version="14">
     <a href="https://www.instagram.com/p/C41JB_Gg_Vr/" target="_blank" rel="noopener">View this post on Instagram</a>
   </blockquote>
 </div>
@@ -981,7 +1009,7 @@
 <p><strong>Results:</strong> Team UW Every Wednesday I get a craving for Subway so severe that I can&rsquo;t even see or think straight: Elaine Zhao and Ananya Bose breaks to grand finals</p>
 <p>Elaine Zhao and Ananya Bose tie as 2nd best speaker</p>
 <div class="ig-embed">
-  <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/C3QZde2glIf/" data-instgrm-version="14">
+  <blockquote class="ig-pending" data-instgrm-permalink="https://www.instagram.com/p/C3QZde2glIf/" data-instgrm-version="14">
     <a href="https://www.instagram.com/p/C3QZde2glIf/" target="_blank" rel="noopener">View this post on Instagram</a>
   </blockquote>
 </div>
@@ -1000,7 +1028,7 @@
 <p>Guo Chen places 10th open speaker</p>
 <p>Jessica and Muriel Wang break as judges</p>
 <div class="ig-embed">
-  <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/C2s1BGcgOV1/" data-instgrm-version="14">
+  <blockquote class="ig-pending" data-instgrm-permalink="https://www.instagram.com/p/C2s1BGcgOV1/" data-instgrm-version="14">
     <a href="https://www.instagram.com/p/C2s1BGcgOV1/" target="_blank" rel="noopener">View this post on Instagram</a>
   </blockquote>
 </div>
@@ -1031,7 +1059,7 @@
 <p>Jessica Chen places 7th best novice speaker</p>
 <p>Samuel Bai places 8th best novice speaker</p>
 <div class="ig-embed">
-  <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/C2dbK9zg36T/" data-instgrm-version="14">
+  <blockquote class="ig-pending" data-instgrm-permalink="https://www.instagram.com/p/C2dbK9zg36T/" data-instgrm-version="14">
     <a href="https://www.instagram.com/p/C2dbK9zg36T/" target="_blank" rel="noopener">View this post on Instagram</a>
   </blockquote>
 </div>
@@ -1056,7 +1084,7 @@
 </div>
 
 <div class="ig-embed">
-  <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/C13c1ObA9u-/" data-instgrm-version="14">
+  <blockquote class="ig-pending" data-instgrm-permalink="https://www.instagram.com/p/C13c1ObA9u-/" data-instgrm-version="14">
     <a href="https://www.instagram.com/p/C13c1ObA9u-/" target="_blank" rel="noopener">View this post on Instagram</a>
   </blockquote>
 </div>
@@ -1210,7 +1238,8 @@
   
   function reveal(el) {
     var target = el.closest("h1, h2, h3, h4, h5, h6") || el;
-    window.scrollTo(0, window.scrollY + target.getBoundingClientRect().top - headerHeight() - 16);
+    
+    window.scrollTo({ top: window.scrollY + target.getBoundingClientRect().top - headerHeight() - 16, behavior: "instant" });
   }
 
   
@@ -1225,7 +1254,8 @@
     pinTimer = setTimeout(unpin, 10000);
   }
   if (window.ResizeObserver) {
-    new ResizeObserver(function () { if (pinned) reveal(pinned); }).observe(document.body);
+    
+    new ResizeObserver(function () { if (pinned) reveal(pinned); }).observe(document.querySelector("main") || document.body);
   }
   ["wheel", "touchstart", "keydown", "mousedown"].forEach(function (ev) {
     window.addEventListener(ev, function (e) {

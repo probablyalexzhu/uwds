@@ -28,8 +28,8 @@
   
   
   
-  <link type="text/css" rel="stylesheet" href="/css/main.bundle.min.ae35b0f1a65af88e1d5c1e0d073403a4d816fedc505fa1a3fced1a2810b50d16f7bb0b26363aef034c7c665e84dab23ca66644fca55654faeafdbae211043c34.css"
-    integrity="sha512-rjWw8aZa&#43;I4dXB4NBzQDpNgW/txQX6Gj/O0aKBC1DRb3uwsmNjrvA0x8Zl6E2rI8pmZE/KVWVPrq/briEQQ8NA==" />
+  <link type="text/css" rel="stylesheet" href="/css/main.bundle.min.0c05cbdf725a92225823e8c3cfd5ba23908d4768c1297066aad414e0a107c9602bf7b2d9db24b28c696b7af4c337735e47f012c13818c04d048a1fd12f5af68e.css"
+    integrity="sha512-DAXL33JakiJYI&#43;jDz9W6I5CNR2jBKXBmqtQU4KEHyWAr97LZ2ySyjGlrevTDN3NeR/ASwTgYwE0Eih/RL1r2jg==" />
   
   
   <script type="text/javascript" src="/js/appearance.min.516a16745bea5a9bd011138d254cc0fd3973cd55ce6e15f3dec763e7c7c2c7448f8fe7b54cca811cb821b0c7e12cd161caace1dd794ac3d34d40937cbcc9ee12.js"
@@ -940,7 +940,8 @@ to go from thinking of an idea to ironing out a good debate argument</p>
   
   function reveal(el) {
     var target = el.closest("h1, h2, h3, h4, h5, h6") || el;
-    window.scrollTo(0, window.scrollY + target.getBoundingClientRect().top - headerHeight() - 16);
+    
+    window.scrollTo({ top: window.scrollY + target.getBoundingClientRect().top - headerHeight() - 16, behavior: "instant" });
   }
 
   
@@ -955,7 +956,8 @@ to go from thinking of an idea to ironing out a good debate argument</p>
     pinTimer = setTimeout(unpin, 10000);
   }
   if (window.ResizeObserver) {
-    new ResizeObserver(function () { if (pinned) reveal(pinned); }).observe(document.body);
+    
+    new ResizeObserver(function () { if (pinned) reveal(pinned); }).observe(document.querySelector("main") || document.body);
   }
   ["wheel", "touchstart", "keydown", "mousedown"].forEach(function (ev) {
     window.addEventListener(ev, function (e) {
