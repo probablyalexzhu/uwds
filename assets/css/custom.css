@@ -103,3 +103,12 @@ html {
   font-weight: 600;
 }
 .dark #TableOfContents a.toc-active { color: rgb(var(--color-primary-400)); }
+
+/* Nav dropdowns (Results, Resources): solid background matching the header
+   instead of the theme's translucent blur. */
+.menuhide > div {
+    background-color: rgb(var(--color-neutral));
+}
+.dark .menuhide > div {
+    background-color: rgb(var(--color-neutral-800));
+}

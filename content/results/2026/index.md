@@ -6,7 +6,7 @@ showDate: false
 showWordCount: false
 showReadingTime: false
 
-summary: "Sofia WUDC, NAUDC, Hart House, CUDC and more, including the CUDC 2026 Novice Championship"
+summary: "Sofia WUDC 2026 break, NAUDC, Hart House, CUDC and more"
 showSummary: true
 showAuthor: false
 showTableOfContents: true

@@ -45,7 +45,7 @@
   weight = 40
 
 [[main]]
-  name = "1981-2022"
+  name = "1981–2022"
   parent = "Results"
   pageRef = "results/1981-2022"
   weight = 50

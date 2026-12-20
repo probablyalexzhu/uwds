@@ -1,5 +1,5 @@
 ---
-title: "1981-2022"
+title: "1981–2022"
 date: 2026-12-15
 weight: 5
 showDate: false
