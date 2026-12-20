@@ -185,9 +185,9 @@ Team Hybrid LN: Eric Li and Clara Naini
 
 Organisation: Jonathan Lyashko, Acon Lin and Elaine Zhao
 
-CAs: Caitlin Mah, Guo Chen, Rhys Nickerson, Simran Singh and Tanya Chawla
+CAs: Guo Chen and Simran Singh
 
-Tabs: Elaine Zhao and Gin Nguyen
+Tabs: Elaine Zhao
 
 Equity: Nyx Kucharski and Mohamed Lateef
 
@@ -500,7 +500,7 @@ Team Waterloo Battery Boys: Jackson Schuler and Nafay Khilji
 
 Organisation: Elaine Zhao and Samuel Bai
 
-CAs: Jaleelah Ammar, Alex Zhu, Guo Chen and John Washburn
+CAs: Alex Zhu and Guo Chen
 
 DCA: Mohamed Lateef
 
@@ -659,11 +659,11 @@ Team UWDS ZZ: Leonardo Zhou and Jess Zhang
 
 Tournament Directors: Ted Ren and Nyx Kucharski
 
-CAs: Alex Zhu, Guo Chen, Anaïs Kneppers, Caitlin Mah and Emily Chen
+CAs: Alex Zhu and Guo Chen
 
 Tabs: Saharsh Suryadevara and Samuel Bai
 
-Equity: Alice Qi, Isabelle Feng and Silin Wei
+Equity: Alice Qi
 
 Social Directors: Elaine Zhao and Taira Mehta
 
