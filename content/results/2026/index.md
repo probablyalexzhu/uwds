@@ -45,6 +45,8 @@ Nonit Gupta places 13th best novice speaker
 
 Ted Ren wins a Top 5 Institutional Judge Award, chairs novice semifinals, and panels semifinals and grand finals
 
+{{< youtube P4-Z_jEhSWs >}}
+
 {{< instagram-post id="DhCP5QYmdiJ" >}}
 
 ## Laurier Golden Cup 2026 🎤
@@ -359,7 +361,7 @@ Arman Sydykhanov places 9th best novice speaker
 
 {{< instagram-post id="DV8sn2qDfOe" >}}
 
-## Sofia World Universities Debating Championship 2026
+## Sofia World Universities Debating Championship 2026 💥
 
 **Waterloo A:** Alex Zhu and Advait Sangle
 

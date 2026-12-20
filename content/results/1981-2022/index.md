@@ -6,7 +6,7 @@ showDate: false
 showWordCount: false
 showReadingTime: false
 
-summary: "Four decades of Waterloo debate, from our founding in 1981 through Worlds, NAUDC and the Ontario circuit"
+summary: "Toronto WUDC 1991 break, Hart House, Western IV, Chancellor's Cup and more"
 showSummary: true
 showAuthor: false
 showTableOfContents: true
@@ -432,7 +432,7 @@ Sid Dadlani, Chris Braithwaite and Brooke break as judges
 
 ## 1991
 
-### Toronto World Universities Debating Championship 1991
+### Toronto World Universities Debating Championship 1991 💥
 
 **Results:** Waterloo A breaks 6th to double octofinals, Waterloo's last break at Worlds until Sofia 2026
 

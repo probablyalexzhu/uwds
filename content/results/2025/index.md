@@ -203,6 +203,8 @@ Alex Zhu ties for 10th best speaker
 
 **Results:** Waterloo AFC Parkdale breaks to semifinals
 
+{{< youtube F5FqJK7U63Q >}}
+
 ## Warwick Pre-EUDC 2025
 
 **Hybrid Zhu-ko & Hum-iroh take on Ba Sing Se:** Alex Zhu and Humam Aziz

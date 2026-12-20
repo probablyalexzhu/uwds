@@ -5,7 +5,7 @@ showDate: false
 showWordCount: false
 showReadingTime: false
 
-summary: "We've been around for a while and the results speak for themselves."
+summary: "Four decades of Waterloo debate, from our founding in 1981 through Worlds, NAUDC and the Ontario circuit."
 showSummary: true
 showAuthor: false
 showComments: false
@@ -14,5 +14,5 @@ showPagination: false
 ---
 
 {{< lead >}}
-We've been around for a while and the results speak for themselves.
+Four decades of Waterloo debate, from our founding in 1981 through Worlds, NAUDC and the Ontario circuit.
 {{< /lead >}}
