@@ -1,6 +1,7 @@
 ---
 title: Advanced Guide
-date: 2024-02-12
+weight: 2
+date: 2026-12-19
 showDate: false
 showWordCount: false
 showReadingTime: false

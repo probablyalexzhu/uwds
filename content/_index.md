@@ -3,18 +3,14 @@ title: Home page
 summary: "Waterloo's varsity debate team"
 ---
 
-### As Waterloo's varsity debate team, we:
+<p class="text-xl font-bold text-neutral-800 dark:text-neutral-200" style="margin:0 0 0.6em">As Waterloo's varsity debate team, we:</p>
 
-{{< typeit
-  startDelay=1500
-  tag=h2
-  lifeLike=true
-  speed=75
-  breakLines=true
-  loop=false
->}}
-Compete across Canada and internationally
-Host weekly meetings and socials
-Foster an open and welcoming community
-And more... 
-{{< /typeit >}}
+<div class="text-xl font-semibold" style="margin-bottom:1.2rem">
+<p style="margin:0.4em 0">Compete across Canada and internationally</p>
+<p style="margin:0.4em 0">Host weekly meetings and socials</p>
+<p style="margin:0.4em 0">Foster a welcoming community</p>
+</div>
+
+{{< button href="https://discord.gg/DzF6ubWkRc" target="_blank" >}}
+Join Us
+{{< /button >}}
