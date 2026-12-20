@@ -19,19 +19,19 @@ showPagination: false
 
 ## Canadian Universities Debating Championship 2026
 
-Team UW Why would I deceive you?: Advait Sangle and Alex Zhu
+**UW Why would I deceive you?** — Advait Sangle and Alex Zhu
 
-Team UW Warden Daughter or Accomplice Son: Taira Mehta and Elaine Zhao
+**UW Warden Daughter or Accomplice Son** — Taira Mehta and Elaine Zhao
 
-Team UW Guests of the J Tobin Hotel: Jonathan Lyashko and Acon Lin
+**UW Guests of the J Tobin Hotel** — Jonathan Lyashko and Acon Lin
 
-Team UW Use Your Brain: Nonit Gupta and Emily Sloan
+**UW Use Your Brain** — Nonit Gupta and Emily Sloan
 
-Team IND Hunger-bar-gate: Jessica Tobin and Alice Qi
+**IND Hunger-bar-gate** — Jessica Tobin and Alice Qi
 
-Judges: Ted Ren, Eric and Nyx Kucharski
+**Judges:** Ted Ren, Eric and Nyx Kucharski
 
-Results: UW Use Your Brain sweeps the novice bracket and wins the Novice Championship! UW Why would I deceive you? and UW Warden Daughter or Accomplice Son break to quarterfinals
+**Results:** UW Use Your Brain sweeps the novice bracket and wins the Novice Championship! UW Why would I deceive you? and UW Warden Daughter or Accomplice Son break to quarterfinals
 
 Alex Zhu places best open speaker
 
@@ -49,25 +49,25 @@ Ted Ren wins a Top 5 Institutional Judge Award, chairs novice semifinals, and pa
 
 ## Laurier Golden Cup 2026
 
-Team UW Where the Vampires Hangout: Acon Lin and Jonathan Lyashko
+**UW Where the Vampires Hangout** — Acon Lin and Jonathan Lyashko
 
-Team UW LB: Grace Li and Jayda Broeckert
+**UW LB** — Grace Li and Jayda Broeckert
 
-Team UW GS: Emily Sloan and Charlie Lui
+**UW GS** — Emily Sloan and Charlie Lui
 
-Team UW LJ: Jack Reynolds and Garvit Jain
+**UW LJ** — Jack Reynolds and Garvit Jain
 
-Swing: Taira Mehta
+**Swing:** Taira Mehta
 
-Tournament Director: Jessica Tobin
+**Tournament Director:** Jessica Tobin
 
-CA: Alex Zhu
+**CA:** Alex Zhu
 
-Tabs: Eric
+**Tabs:** Eric
 
-Judges: Alex Zhu, Jessica Tobin, Advait Sangle, Alice Qi, Arman Sydykhanov and Eric
+**Judges:** Alex Zhu, Jessica Tobin, Advait Sangle, Alice Qi, Arman Sydykhanov and Eric
 
-Results: UW Where the Vampires Hangout and UW LJ break to open semifinals, UW LB breaks to novice finals
+**Results:** UW Where the Vampires Hangout and UW LJ break to open semifinals, UW LB breaks to novice finals
 
 Garvit Jain places top novice speaker and 11th best open speaker
 
@@ -83,29 +83,29 @@ Alex Zhu, Jessica Tobin, Advait Sangle, Alice Qi, Arman Sydykhanov and Eric all 
 
 ## Yale IV 2026
 
-Team Waterloo MC: Taira Mehta and Guo Chen
+**Waterloo MC** — Taira Mehta and Guo Chen
 
-Judges: Ted Ren, Simran Singh and Mohamed Lateef
+**Judges:** Ted Ren, Simran Singh and Mohamed Lateef
 
-Results: Ted Ren panels quarterfinals
+**Results:** Ted Ren panels quarterfinals
 
 {{< instagram-post id="Dg9Cz3tmd8L" >}}
 
 ## Chancellor's Cup 2026
 
-Team UW too little, too late: Advait Sangle and Nonit Gupta
+**UW too little, too late** — Advait Sangle and Nonit Gupta
 
-Team UW C: Jessica Tobin and Sarah Bansal
+**UW C** — Jessica Tobin and Sarah Bansal
 
-Team UW A: Ted Ren and Jessica Chen
+**UW A** — Ted Ren and Jessica Chen
 
-Team UW D: Acon Lin and Thomas Xu
+**UW D** — Acon Lin and Thomas Xu
 
-Team Hybrid HH/UW NI: Nyx Kucharski and Ibrahim Bilal
+**Hybrid HH/UW NI** — Nyx Kucharski and Ibrahim Bilal
 
-Judges: Breanna and Sitansh
+**Judges:** Breanna and Sitansh
 
-Results: UW too little, too late, UW C and HH/UW NI break to semifinals
+**Results:** UW too little, too late, UW C and HH/UW NI break to semifinals
 
 Advait Sangle places 5th best open speaker
 
@@ -121,21 +121,21 @@ Nonit Gupta places 3rd best novice speaker
 
 ## Hart House IV 2026
 
-Team UW We're Here Because We're Here: Alex Zhu and Advait Sangle
+**UW We're Here Because We're Here** — Alex Zhu and Advait Sangle
 
-Team UW Frankly Sunstruck: Frank Li and Andy Sun
+**UW Frankly Sunstruck** — Frank Li and Andy Sun
 
-Team UW SY: Eric Yang and Eva Siao
+**UW SY** — Eric Yang and Eva Siao
 
-Team IND MC: Taira Mehta and Guo Chen
+**IND MC** — Taira Mehta and Guo Chen
 
-Team Hybrid Hungover Ricky and Just Ted: Ted Ren and Ricky
+**Hybrid Hungover Ricky and Just Ted** — Ted Ren and Ricky
 
-Equity: Nyx Kucharski
+**Equity:** Nyx Kucharski
 
-Judges: Arman Sydykhanov, Nyx Kucharski, Elaine Zhao and Raed
+**Judges:** Arman Sydykhanov, Nyx Kucharski, Elaine Zhao and Raed
 
-Results: UW We're Here Because We're Here breaks 5th to quarterfinals
+**Results:** UW We're Here Because We're Here breaks 5th to quarterfinals
 
 Alex Zhu places 13th best open speaker
 
@@ -149,21 +149,21 @@ Nyx Kucharski and Elaine Zhao break as judges, Nyx Kucharski panels novice semif
 
 ## Western IV 2026
 
-Team Waterloo Chen & Ren: Ted Ren and Jessica Chen
+**Waterloo Chen & Ren** — Ted Ren and Jessica Chen
 
-Results: Waterloo Chen & Ren breaks to semifinals
+**Results:** Waterloo Chen & Ren breaks to semifinals
 
 ## Unity Cup 2026
 
-Team UW hugh meower and playboy kitten: Acon Lin and Jonathan Lyashko
+**UW hugh meower and playboy kitten** — Acon Lin and Jonathan Lyashko
 
-Team UW Erase One Piece: Rudhran Narendran and Emmy
+**UW Erase One Piece** — Rudhran Narendran and Emmy
 
-Team UW GR: Nonit Gupta and Jack Reynolds
+**UW GR** — Nonit Gupta and Jack Reynolds
 
-Judges: Jad and Ricky
+**Judges:** Jad and Ricky
 
-Results: UW GR wins the Novice Championship, keeping Waterloo's Unity Cup novice winning streak alive! UW hugh meower and playboy kitten breaks to open finals and finishes as runners up
+**Results:** UW GR wins the Novice Championship, keeping Waterloo's Unity Cup novice winning streak alive! UW hugh meower and playboy kitten breaks to open finals and finishes as runners up
 
 Nonit Gupta places top novice speaker and 8th best open speaker
 
@@ -177,15 +177,15 @@ Acon Lin places 7th best open speaker
 
 ## Central Novice 2026
 
-Team UW LS: Frank Li and Andy Sun
+**UW LS** — Frank Li and Andy Sun
 
-Team UW YS: Eric Yang and Rohan Sane
+**UW YS** — Eric Yang and Rohan Sane
 
-Judge: Mohamed Lateef
+**Judge:** Mohamed Lateef
 
-Equity: Nyx Kucharski
+**Equity:** Nyx Kucharski
 
-Results: UW LS breaks to semifinals, Nyx Kucharski breaks as a judge
+**Results:** UW LS breaks to semifinals, Nyx Kucharski breaks as a judge
 
 Frank Li places 2nd best speaker
 
@@ -197,9 +197,9 @@ Rohan Sane places 10th best NHSE speaker
 
 ## Tartu Pre-EUDC 2026
 
-Team Chen & Ren: Ted Ren and Jessica Chen
+**Chen & Ren** — Ted Ren and Jessica Chen
 
-Results: Chen & Ren breaks to semifinals
+**Results:** Chen & Ren breaks to semifinals
 
 Ted Ren ties for 7th best speaker
 
@@ -207,21 +207,21 @@ Jessica Chen places 10th best speaker
 
 ## Waterloo IV 2026
 
-Team Waterloo: Arman Sydykhanov and Shaurya Rajput
+**Waterloo** — Arman Sydykhanov and Shaurya Rajput
 
-Team Hybrid LN: Eric Li and Clara Naini
+**Hybrid LN** — Eric Li and Clara Naini
 
-Organisation: Jonathan Lyashko, Acon Lin and Elaine Zhao
+**Organisation:** Jonathan Lyashko, Acon Lin and Elaine Zhao
 
-CAs: Guo Chen and Simran Singh
+**CAs:** Guo Chen and Simran Singh
 
-Tabs: Elaine Zhao
+**Tabs:** Elaine Zhao
 
-Equity: Nyx Kucharski and Mohamed Lateef
+**Equity:** Nyx Kucharski and Mohamed Lateef
 
-Judges: Acon Lin, Advait Sangle, Alex Zhu, Demi Pan, Elaine Zhao, Fardowsa Khalif, Guo Chen, Haadi Bajwa, Jonathan Lyashko, Mohamed Lateef, Nyx Kucharski, Simran Singh and Zoey Zhang
+**Judges:** Acon Lin, Advait Sangle, Alex Zhu, Demi Pan, Elaine Zhao, Fardowsa Khalif, Guo Chen, Haadi Bajwa, Jonathan Lyashko, Mohamed Lateef, Nyx Kucharski, Simran Singh and Zoey Zhang
 
-Results: Acon Lin, Advait Sangle, Elaine Zhao and Guo Chen break as judges
+**Results:** Acon Lin, Advait Sangle, Elaine Zhao and Guo Chen break as judges
 
 Eric Li places 10th best novice speaker
 
@@ -229,11 +229,11 @@ Eric Li places 10th best novice speaker
 
 ## Middlebury IV 2026
 
-Team Hybrid john is tanner than I remember: Jonathan Lyashko and Brandon Zhang
+**Hybrid john is tanner than I remember** — Jonathan Lyashko and Brandon Zhang
 
-Team Hybrid UWODS they didnt send me their team name: Eric Li and Hileri Patel
+**Hybrid UWODS they didnt send me their team name** — Eric Li and Hileri Patel
 
-Results: john is tanner than I remember breaks to finals
+**Results:** john is tanner than I remember breaks to finals
 
 Jonathan Lyashko places 5th best speaker
 
@@ -241,29 +241,29 @@ Eric Li ties for 4th best novice speaker
 
 ## Berkeley IV 2026
 
-Team Hybrid Burrito Is Imminent: Alex Zhu and Anders Cairns Woodruff
+**Hybrid Burrito Is Imminent** — Alex Zhu and Anders Cairns Woodruff
 
-Results: Burrito Is Imminent breaks to finals
+**Results:** Burrito Is Imminent breaks to finals
 
 Alex Zhu places 7th best speaker
 
 ## North American Universities Debating Championship 2026
 
-Team Waterloo A: Taira Mehta and Guo Chen
+**Waterloo A** — Taira Mehta and Guo Chen
 
-Results: Alex Zhu breaks as a judge
+**Results:** Alex Zhu breaks as a judge
 
 ## Lord Dorchester Cup 2026
 
-Team Hybrid a yelling advantage: Advait Sangle and Ayal Mor
+**Hybrid a yelling advantage** — Advait Sangle and Ayal Mor
 
-Team Hybrid wuhan haifa powered up remix: Jonathan Lyashko and David Zu
+**Hybrid wuhan haifa powered up remix** — Jonathan Lyashko and David Zu
 
-Tabs: Elaine Zhao (co-director)
+**Tabs:** Elaine Zhao (co-director)
 
-Judge: Elaine Zhao
+**Judge:** Elaine Zhao
 
-Results: a yelling advantage breaks to finals, wuhan haifa powered up remix breaks to semifinals
+**Results:** a yelling advantage breaks to finals, wuhan haifa powered up remix breaks to semifinals
 
 Advait Sangle ties for 8th best speaker
 
@@ -271,13 +271,13 @@ Advait Sangle ties for 8th best speaker
 
 ## Leger Cup 2026
 
-Team Waterloo: Nyx Kucharski and Sarah Bansal
+**Waterloo** — Nyx Kucharski and Sarah Bansal
 
-Team Waterloo: Jonathan Lyashko and Ted Ren
+**Waterloo** — Jonathan Lyashko and Ted Ren
 
-Team Hybrid: Shira Jafri and Noor
+**Hybrid** — Shira Jafri and Noor
 
-Results: Sarah Bansal places top novice speaker
+**Results:** Sarah Bansal places top novice speaker
 
 Nyx Kucharski places 8th best open speaker
 
@@ -287,23 +287,23 @@ Ted Ren places 9th best open speaker
 
 ## Seagram's IV 2026
 
-Team Hybrid UW(O)DS RA: Arman Sydykhanov and Richard
+**Hybrid UW(O)DS RA** — Arman Sydykhanov and Richard
 
-Team Waterloo Bread & Spice: Shira Jafri and Emma Greenley
+**Waterloo Bread & Spice** — Shira Jafri and Emma Greenley
 
-Team Waterloo eight nineeee: Acon Lin and Richard
+**Waterloo eight nineeee** — Acon Lin and Richard
 
-Tournament Director: Jonathan Lyashko
+**Tournament Director:** Jonathan Lyashko
 
-CAs: Jonathan Lyashko, Advait Sangle and Taira Mehta
+**CAs:** Jonathan Lyashko, Advait Sangle and Taira Mehta
 
-Tabs: Ted Ren
+**Tabs:** Ted Ren
 
-Equity: Alice Qi
+**Equity:** Alice Qi
 
-Judges: Advait Sangle, Elizabeth, Guo Chen, Jessica Chen, Jessica Tobin, Jonathan Lyashko, Nyx Kucharski, Sarah Bansal, Taira Mehta and Ted Ren
+**Judges:** Advait Sangle, Elizabeth, Guo Chen, Jessica Chen, Jessica Tobin, Jonathan Lyashko, Nyx Kucharski, Sarah Bansal, Taira Mehta and Ted Ren
 
-Results: Advait Sangle, Guo Chen, Jessica Chen, Jessica Tobin, Jonathan Lyashko, Taira Mehta and Ted Ren break as judges
+**Results:** Advait Sangle, Guo Chen, Jessica Chen, Jessica Tobin, Jonathan Lyashko, Taira Mehta and Ted Ren break as judges
 
 Acon Lin places 3rd best novice speaker
 
@@ -311,31 +311,31 @@ Acon Lin places 3rd best novice speaker
 
 ## Cornell Novice Nationals 2026
 
-Team Waterloo SL: Simran Singh and Mohamed Lateef
+**Waterloo SL** — Simran Singh and Mohamed Lateef
 
 {{< instagram-post id="DV8sn2qDfOe" >}}
 
 ## Sutherland IV 2026
 
-Team Hybrid: Jonathan Lyashko and Nirvan Bose
+**Hybrid** — Jonathan Lyashko and Nirvan Bose
 
 {{< instagram-post id="DV8sn2qDfOe" >}}
 
 ## McGill IV 2026
 
-Team Waterloo Je Suis Geek en Tabarnak: Taira Mehta and Guo Chen
+**Waterloo Je Suis Geek en Tabarnak** — Taira Mehta and Guo Chen
 
-Team Waterloo What The Fuck is Mcgill: Elaine Zhao and Advait Sangle
+**Waterloo What The Fuck is Mcgill** — Elaine Zhao and Advait Sangle
 
-Team Hybrid Get it While it's Cold: Jonathan Lyashko and David Zu
+**Hybrid Get it While it's Cold** — Jonathan Lyashko and David Zu
 
-Team Hybrid UW(O)DS AA: Acon Lin and Aarian Bhakoo
+**Hybrid UW(O)DS AA** — Acon Lin and Aarian Bhakoo
 
-Team Waterloo SM: Simran Singh and Mohamed Lateef
+**Waterloo SM** — Simran Singh and Mohamed Lateef
 
-Judge: Ted Ren
+**Judge:** Ted Ren
 
-Results: Waterloo Je Suis Geek en Tabarnak breaks 4th to semifinals
+**Results:** Waterloo Je Suis Geek en Tabarnak breaks 4th to semifinals
 
 Acon Lin ties for 10th best novice speaker
 
@@ -343,15 +343,15 @@ Acon Lin ties for 10th best novice speaker
 
 ## Ottawa IV 2026
 
-Team Waterloo goosing it at rizz club: Ted Ren and Jonathan Lyashko
+**Waterloo goosing it at rizz club** — Ted Ren and Jonathan Lyashko
 
-Team Waterloo ZL: Acon Lin and Elaine Zhao
+**Waterloo ZL** — Acon Lin and Elaine Zhao
 
-Team Hybrid westerloo: Arman Sydykhanov and Richard Sonibare
+**Hybrid westerloo** — Arman Sydykhanov and Richard Sonibare
 
-Judge: Jessica
+**Judge:** Jessica
 
-Results: westerloo breaks to novice finals
+**Results:** westerloo breaks to novice finals
 
 Acon Lin ties for 5th best novice speaker
 
@@ -361,15 +361,15 @@ Arman Sydykhanov places 9th best novice speaker
 
 ## Sofia World Universities Debating Championship 2026
 
-Team Waterloo A: Alex Zhu and Advait Sangle
+**Waterloo A** — Alex Zhu and Advait Sangle
 
-Team Waterloo B: Taira Mehta and Guo Chen
+**Waterloo B** — Taira Mehta and Guo Chen
 
-Team Waterloo C: Nyx Kucharski and Jonathan Lyashko
+**Waterloo C** — Nyx Kucharski and Jonathan Lyashko
 
-Judges: Ted Ren, Alice Qi and Jessica Tobin
+**Judges:** Ted Ren, Alice Qi and Jessica Tobin
 
-Results: Waterloo A finishes on 17 points and breaks to partial double octofinals, finishing 48th in the world. This is the first time since 1991 that a Waterloo team has broken at Worlds! ([UWaterloo news](https://uwaterloo.ca/software-engineering/news/waterloo-team-breaks-world-universities-debating))
+**Results:** Waterloo A finishes on 17 points and breaks to partial double octofinals, finishing 48th in the world. This is the first time since 1991 that a Waterloo team has broken at Worlds! ([UWaterloo news](https://uwaterloo.ca/software-engineering/news/waterloo-team-breaks-world-universities-debating))
 
 Waterloo B finishes on 15 points, Waterloo C finishes on 12 points
 

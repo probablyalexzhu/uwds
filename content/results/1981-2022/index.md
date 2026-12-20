@@ -21,11 +21,11 @@ showPagination: false
 
 ### Father Roger Guindon Cup 2022
 
-Team Waterloo Guindon/Guindoff : Ananya Bose and Saharsh Suryadevara
+**Waterloo Guindon/Guindoff** — Ananya Bose and Saharsh Suryadevara
 
-Team Waterloo UW1 : Ted Ren and Muriel Wang
+**Waterloo UW1** — Ted Ren and Muriel Wang
 
-Results : Waterloo Guindon/Guindoff breaks to Novice Finals
+**Results:** Waterloo Guindon/Guindoff breaks to Novice Finals
 
 Ananya Bose places 5th best Novice speaker
 
@@ -33,19 +33,19 @@ Ananya Bose places 5th best Novice speaker
 
 ### British Parliamentary National Championship 2022
 
-Team UW Jungkook Best FIFA Opener: Jumanah Ahmed and Tanishq Bomman
+**UW Jungkook Best FIFA Opener** — Jumanah Ahmed and Tanishq Bomman
 
-Team UW fifa x budweiser; lovers to enemies: Ananya Bose and Guo Chen
+**UW fifa x budweiser; lovers to enemies** — Ananya Bose and Guo Chen
 
-Team UW Harold and Kumar: The World: Taira Mehta and Elaine Zhao
+**UW Harold and Kumar: The World** — Taira Mehta and Elaine Zhao
 
-Team UW Luis Suarez' Fourth Biting Incident: Celeste Laube and Graydon Power
+**UW Luis Suarez' Fourth Biting Incident** — Celeste Laube and Graydon Power
 
-Team UW Saudi Sports Tourism Ambassadors: Ted Ren and Nicholas Aboagye
+**UW Saudi Sports Tourism Ambassadors** — Ted Ren and Nicholas Aboagye
 
-Judges: Mark, Saharsh Suryadevara, Sami and Sydney
+**Judges:** Mark, Saharsh Suryadevara, Sami and Sydney
 
-Results: UW fifa x budweiser; lovers to enemies and UW Harold and Kumar: The World break to Novice Semi Finals
+**Results:** UW fifa x budweiser; lovers to enemies and UW Harold and Kumar: The World break to Novice Semi Finals
 
 Guo Chen places 6th best Novice speaker
 
@@ -57,25 +57,25 @@ Ananya Bose places 10th best Novice speaker
 
 ### Columbia Cup Fall 2022 (UWDS internal)
 
-Champions : Yvonne Wang and Tanishq Bomman
+**Champions:** Yvonne Wang and Tanishq Bomman
 
-Runners Up : Elaine Zhao and Taira Mehta
+**Runners Up:** Elaine Zhao and Taira Mehta
 
-Finalists : Ananya Bose and Guo Chen, Ted Ren and Muriel Wang
+**Finalists:** Ananya Bose and Guo Chen, Ted Ren and Muriel Wang
 
 ### Chancellor's Cup 2022
 
-Team Waterloo Legally Blonde : Celeste Laube and Alice Feng
+**Waterloo Legally Blonde** — Celeste Laube and Alice Feng
 
-Team Waterloo BW : Tanishq Bomman and Yvonne Wang
+**Waterloo BW** — Tanishq Bomman and Yvonne Wang
 
-Team Waterloo Skunks : Saharsh Suryadevara and Nicholas Aboagye
+**Waterloo Skunks** — Saharsh Suryadevara and Nicholas Aboagye
 
-Team Waterloo Thank Mr.Goose : Ananya Bose and Liz Yanguez
+**Waterloo Thank Mr.Goose** — Ananya Bose and Liz Yanguez
 
-Judges : Ibrahim and Ben
+**Judges:** Ibrahim and Ben
 
-Results : Waterloo BW wins Novice Championship
+**Results:** Waterloo BW wins Novice Championship
 
 Tanishq Bomman places 3rd best Novice speaker
 
@@ -85,21 +85,21 @@ Yvonne Wang places 4th best Novice speaker
 
 ### Western IV 2022
 
-Team Waterloo A : Ted Ren and Saharsh Suryadevara
+**Waterloo A** — Ted Ren and Saharsh Suryadevara
 
 ### Hart House IV 2022
 
-Team Waterloo FL : Celeste Laube and Alice Feng
+**Waterloo FL** — Celeste Laube and Alice Feng
 
-Team Waterloo AC : Jumanah Ahmed and Juan Carlos Segovia Garza
+**Waterloo AC** — Jumanah Ahmed and Juan Carlos Segovia Garza
 
-Team Waterloo ZM : Elaine Zhao and Taira Mehta
+**Waterloo ZM** — Elaine Zhao and Taira Mehta
 
-Team Waterloo SD : Saharsh Suryadevara and William
+**Waterloo SD** — Saharsh Suryadevara and William
 
-Judges : Liz Yanguez, Isabel, Serafima
+**Judges:** Liz Yanguez, Isabel, Serafima
 
-Results : Waterloo AC breaks to Open Quarter Finals
+**Results:** Waterloo AC breaks to Open Quarter Finals
 
 {{< instagram-post id="Cjx_3tqAWmQ" captioned="true" >}}
 
@@ -191,11 +191,11 @@ Towseef places 10th best open speaker and 4th best ESL speaker
 
 ### Thailand World Universities Debating Championship 2020
 
-Team Waterloo A: Brian Forbes and Samuel Wu
+**Waterloo A** — Brian Forbes and Samuel Wu
 
-Team Waterloo B: Jessica Zhang and Meehakk Mulani
+**Waterloo B** — Jessica Zhang and Meehakk Mulani
 
-Results: Waterloo A finishes on 16 points, Waterloo B finishes on 10 points
+**Results:** Waterloo A finishes on 16 points, Waterloo B finishes on 10 points
 
 ## 2019
 
@@ -291,9 +291,9 @@ Mallory breaks as a judge
 
 ### Mexico World Universities Debating Championship 2018
 
-Team Waterloo A: David Yin and Sid Dadlani
+**Waterloo A** — David Yin and Sid Dadlani
 
-Results: Waterloo A finishes on 13 points
+**Results:** Waterloo A finishes on 13 points
 
 ## 2017
 
@@ -382,65 +382,65 @@ Sid Dadlani, Chris Braithwaite and Brooke break as judges
 ## 2011
 ### Botswana WUDC 2011
 
-Team Waterloo A: Andrew Choat and Megan Brown
+**Waterloo A** — Andrew Choat and Megan Brown
 
-Results: Waterloo A finishes 87th of 316 teams on 16 points
+**Results:** Waterloo A finishes 87th of 316 teams on 16 points
 
 ## 2010
 
 ### Koç World Universities Debating Championship 2010
 
-Team Waterloo A: Andrew Choat and Dafne Gokcen
+**Waterloo A** — Andrew Choat and Dafne Gokcen
 
-Results: Waterloo A finishes 138th of 388 teams on 15 points
+**Results:** Waterloo A finishes 138th of 388 teams on 15 points
 
 ## 2009
 
 ### Cork World Universities Debating Championship 2009
 
-Team Waterloo A: Thor Thurn and Dafne Gokcen
+**Waterloo A** — Thor Thurn and Dafne Gokcen
 
-Results: Waterloo A finishes 204th of 316 teams on 12 points
+**Results:** Waterloo A finishes 204th of 316 teams on 12 points
 
 ## 2003
 
 ### Stellenbosch World Universities Debating Championship 2003
 
-Team Waterloo A: Joanna Nairn and Michael Currie
+**Waterloo A** — Joanna Nairn and Michael Currie
 
-Team Waterloo B: Christopher Ferguson and Aaron Shull
+**Waterloo B** — Christopher Ferguson and Aaron Shull
 
-Results: Waterloo A finishes 68th of 193 teams on 15 points, Waterloo B finishes 103rd on 13 points
+**Results:** Waterloo A finishes 68th of 193 teams on 15 points, Waterloo B finishes 103rd on 13 points
 
 ## 2002
 
 ### Toronto World Universities Debating Championship 2002
 
-Results: Waterloo finishes 196th of 228 teams on 10 points
+**Results:** Waterloo finishes 196th of 228 teams on 10 points
 
 ## 1996
 
 ### Cork World Universities Debating Championship 1996
 
-Results: Waterloo A finishes 186th of 247 teams
+**Results:** Waterloo A finishes 186th of 247 teams
 
 ## 1995
 
 ### Princeton World Universities Debating Championship 1995
 
-Results: Waterloo A finishes 73rd of 243 teams with 5 wins
+**Results:** Waterloo A finishes 73rd of 243 teams with 5 wins
 
 ## 1991
 
 ### Toronto World Universities Debating Championship 1991
 
-Results: Waterloo A breaks 6th to double octofinals, Waterloo's last break at Worlds until Sofia 2026
+**Results:** Waterloo A breaks 6th to double octofinals, Waterloo's last break at Worlds until Sofia 2026
 
 ## 1989
 
 ### Princeton World Universities Debating Championship 1989
 
-Results: David Bigelow places 31st best speaker
+**Results:** David Bigelow places 31st best speaker
 
 ...
 
@@ -448,6 +448,6 @@ Results: David Bigelow places 31st best speaker
 
 ### University of Waterloo Debate Society Was Established
 
-More records: [CUSID Wikipedia](https://en.wikipedia.org/wiki/Canadian_University_Society_for_Intercollegiate_Debate)
+**More records:** [CUSID Wikipedia](https://en.wikipedia.org/wiki/Canadian_University_Society_for_Intercollegiate_Debate)
 
 </div>

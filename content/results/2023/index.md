@@ -19,25 +19,25 @@ showPagination: false
 
 ## Celestial Cup Fall 2023 (UWDS Internal)
 
-Champions: Advait Sangle and Jonathan Lyashko
+**Champions:** Advait Sangle and Jonathan Lyashko
 
-Finalists: Jess Zhang and Nyx Kucharski, Alex Zhu and Rayed, Erica and Kelvin
+**Finalists:** Jess Zhang and Nyx Kucharski, Alex Zhu and Rayed, Erica and Kelvin
 
 {{< instagram-post id="Cyl6ruvughL" type="reel" >}}
 
 ## Queen’s IV: Chancellor’s Cup 2023
 
-Team Hybrid UW(O)DS: Ted Ren and Allen Zhu
+**Hybrid UW(O)DS** — Ted Ren and Allen Zhu
 
-Team UW it’s so joever 🙃: Ananya Bose and Elaine Zhao
+**UW it’s so joever 🙃** — Ananya Bose and Elaine Zhao
 
-Team UW nvm we’re barack 🫡: Alex Zhu and Guo Chen
+**UW nvm we’re barack 🫡** — Alex Zhu and Guo Chen
 
-Team UW Covfefe and Hamberders: Advait Sangle and Arul Kumar
+**UW Covfefe and Hamberders** — Advait Sangle and Arul Kumar
 
-Judges: Nick and Alice Qi
+**Judges:** Nick and Alice Qi
 
-Results: UW nvm we’re barack 🫡 break to finals, UW Covfefe and Hamberders breaks to novice finals, Alice Qi breaks as a judge
+**Results:** UW nvm we’re barack 🫡 break to finals, UW Covfefe and Hamberders breaks to novice finals, Alice Qi breaks as a judge
 
 Guo Chen places 10th open speaker and top novice speaker
 
@@ -53,34 +53,34 @@ Arul Kumar places 6th novice speaker
 
 ## Hart House IV 2023
 
-Team UW retiring any second now: Alex Zhu and Jumanah Ahmed
+**UW retiring any second now** — Alex Zhu and Jumanah Ahmed
 
-Team UW BC: Ananya Bose and Guo Chen
+**UW BC** — Ananya Bose and Guo Chen
 
-Team UW ZM: Taira Mehta and Elaine Zhao
+**UW ZM** — Taira Mehta and Elaine Zhao
 
-Team UW BlackPink: Ted Ren and Muriel Wang
+**UW BlackPink** — Ted Ren and Muriel Wang
 
-Team UW Rhetorical Roundabouts: Advait Sangle and Alex Horoyski
+**UW Rhetorical Roundabouts** — Advait Sangle and Alex Horoyski
 
-Judge: Saharsh Suryadevara
+**Judge:** Saharsh Suryadevara
 
-Result: Alex Zhu finishes third novice speaker
+**Result:** Alex Zhu finishes third novice speaker
 
 {{< youtube DSdRQ4TGYrI >}}
 {{< instagram-post id="CznK1v-A5SJ" >}}
 
 ## Central Novice 2023
 
-Team UW Kessel Dogs: Alex Zhu and Jonathan Lyashko
+**UW Kessel Dogs** — Alex Zhu and Jonathan Lyashko
 
-Team UW Flames: Advait Sangle and Cameron
+**UW Flames** — Advait Sangle and Cameron
 
-Team UW lost to a Zamboni driver: Alice Qi and Saad
+**UW lost to a Zamboni driver** — Alice Qi and Saad
 
-Judge: Ted Ren
+**Judge:** Ted Ren
 
-Results: UW Kessel dogs breaks to open finals, UW Flames breaks to NHSE finals and finishes as runner ups, Ted Ren breaks as a judge
+**Results:** UW Kessel dogs breaks to open finals, UW Flames breaks to NHSE finals and finishes as runner ups, Ted Ren breaks as a judge
 
 Alex Zhu places top speaker
 
@@ -93,17 +93,17 @@ Advait Sangle places 2nd NHSE speaker
 
 ## Toronto Open 2023
 
-Team UW retiring any 2nd now: Jumanah Ahmed and Alex Zhu
+**UW retiring any 2nd now** — Jumanah Ahmed and Alex Zhu
 
-Team UW BP: Ananya Bose and Inqiyad Patwary
+**UW BP** — Ananya Bose and Inqiyad Patwary
 
-Team UW ZM: Taira Mehta and Elaine Zhao
+**UW ZM** — Taira Mehta and Elaine Zhao
 
-Team UW don’t say more shitty things: Ted Ren and Muriel Wang
+**UW don’t say more shitty things** — Ted Ren and Muriel Wang
 
-Judges: Graydon Power, Alice Qi and Advait Sangle
+**Judges:** Graydon Power, Alice Qi and Advait Sangle
 
-Results:
+**Results:** 
 
 UW retiring any 2nd now wins Senior Championship
 
@@ -121,23 +121,23 @@ Alex Zhu places 3rd best Novice speaker
 
 ## Princeton IV 2023
 
-Team UW ✨ generation gap ✨: Jumanah Ahmed and Alex Zhu
+**UW ✨ generation gap ✨** — Jumanah Ahmed and Alex Zhu
 
-Team UW BlackPink: Muriel Wang and Ted Ren
+**UW BlackPink** — Muriel Wang and Ted Ren
 
-Judge: Alex Horoyski
+**Judge:** Alex Horoyski
 
 ## Leger Cup 2023
 
-Team UW zugzwang go bragh: Alex Zhu and Ananya Bose
+**UW zugzwang go bragh** — Alex Zhu and Ananya Bose
 
-Team UW Harold and Kumar: Chainsaw Man: Taira Mehta and Elaine Zhao
+**UW Harold and Kumar: Chainsaw Man** — Taira Mehta and Elaine Zhao
 
-Team UW 1: Celeste Laube and Alice Feng
+**UW 1** — Celeste Laube and Alice Feng
 
-Judges: Saharsh Suryadevara
+**Judges:** Saharsh Suryadevara
 
-Results: UW zugzwang go bragh breaks to open semifinals, UW Harold and Kumar: Chainsaw Man breaks to novice finals, Saharsh Suryadevara breaks as a judge
+**Results:** UW zugzwang go bragh breaks to open semifinals, UW Harold and Kumar: Chainsaw Man breaks to novice finals, Saharsh Suryadevara breaks as a judge
 
 Alex Zhu places 5th open speaker and 2nd Novice speaker
 
@@ -151,19 +151,19 @@ Elaine Zhao places 10th open speaker and 7th Novice speaker
 
 ## Lord Dorchester Cup 2023
 
-Team WDU Bubblegum: Ananya Bose and Ted Ren
+**WDU Bubblegum** — Ananya Bose and Ted Ren
 
 ## Sutherland IV 2023
 
-Team Hybrid John Cook: last dance: Jumanah Ahmed and Mir Abdullah Al Rakib
+**Hybrid John Cook: last dance** — Jumanah Ahmed and Mir Abdullah Al Rakib
 
-Team Waterloo BM: Ananya Bose and Taira Mehta
+**Waterloo BM** — Ananya Bose and Taira Mehta
 
-Team Waterloo Ted Cruz 🤝 Modi: Ted Ren and Saharsh Suryadevara
+**Waterloo Ted Cruz 🤝 Modi** — Ted Ren and Saharsh Suryadevara
 
-Judges: Muriel Wang
+**Judges:** Muriel Wang
 
-Results: Waterloo BM breaks to open semi finals, Hybrid John Cook: last dance breaks to open quarter finals, Waterloo Ted Cruz 🤝 Modi breaks novice semi finals, Muriel Wang breaks as a judge
+**Results:** Waterloo BM breaks to open semi finals, Hybrid John Cook: last dance breaks to open quarter finals, Waterloo Ted Cruz 🤝 Modi breaks novice semi finals, Muriel Wang breaks as a judge
 
 Jumanah Ahmed places best open speaker
 
@@ -179,35 +179,35 @@ Ted Ren places 3rd Novice speaker
 
 ## North American Debating Championship 2023
 
-Team UWaterloo 1: Jumanah Ahmed and Tanishq Bomman
+**UWaterloo 1** — Jumanah Ahmed and Tanishq Bomman
 
-Team UWaterloo 2: Saharsh Suryadevara and Sophie
+**UWaterloo 2** — Saharsh Suryadevara and Sophie
 
-Team UWaterloo 3: Ted Ren and Muriel Wang
+**UWaterloo 3** — Ted Ren and Muriel Wang
 
-Judges: Ananya Bose, Guo Chen and Elaine Zhao
+**Judges:** Ananya Bose, Guo Chen and Elaine Zhao
 
-Results: Ananya Bose breaks as a judge
+**Results:** Ananya Bose breaks as a judge
 
 ## Seagram's IV 2023
 
-Team Like no one ever was: Saharsh Suryadevara and Celeste Laube
+**Like no one ever was** — Saharsh Suryadevara and Celeste Laube
 
-Team I want to be the very best: Alice Feng and Muriel Wang
+**I want to be the very best** — Alice Feng and Muriel Wang
 
-Team The Cogent Contrivers: Alex Zhu and Liz Yanguez
+**The Cogent Contrivers** — Alex Zhu and Liz Yanguez
 
-Team The Baiters!: Emre and Sepehr
+**The Baiters!** — Emre and Sepehr
 
-Tournament Director: Jumanah Ahmed
+**Tournament Director:** Jumanah Ahmed
 
-Tabs: Guo Chen
+**Tabs:** Guo Chen
 
-DCAs: Elaine Zhao, Ted Ren
+**DCAs:** Elaine Zhao, Ted Ren
 
-Judges: Ananya Bose, Elaine Zhao, Guo Chen, Jumanah Ahmed, Mark, Morgan, Parker and Ted Ren
+**Judges:** Ananya Bose, Elaine Zhao, Guo Chen, Jumanah Ahmed, Mark, Morgan, Parker and Ted Ren
 
-Results: Ananya Bose, Elaine Zhao, Guo Chen, Jumanah Ahmed and Ted Ren break as judges
+**Results:** Ananya Bose, Elaine Zhao, Guo Chen, Jumanah Ahmed and Ted Ren break as judges
 
 Alice Feng places 6th best open speaker
 
@@ -217,13 +217,13 @@ Alex Zhu places 9th best novice speaker
 
 ## Madrid World Universities Debating Championship 2023
 
-Team Waterloo A: Alice Feng and Celeste Laube
+**Waterloo A** — Alice Feng and Celeste Laube
 
-Team Waterloo B: Jumanah Ahmed and Juan Carlos Segovia Garza
+**Waterloo B** — Jumanah Ahmed and Juan Carlos Segovia Garza
 
-Judges: Bianca
+**Judges:** Bianca
 
-Results: Waterloo A finishes on 11 points, Waterloo B finishes on 13 points
+**Results:** Waterloo A finishes on 11 points, Waterloo B finishes on 13 points
 
 {{< instagram-post id="CmtQhvBOOTM" >}}
 
