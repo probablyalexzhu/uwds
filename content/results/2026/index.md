@@ -257,9 +257,31 @@ Team Hybrid a yelling advantage: Advait Sangle and Ayal Mor
 
 Team Hybrid wuhan haifa powered up remix: Jonathan Lyashko and David Zu
 
+Tabs: Elaine Zhao (co-director)
+
+Judge: Elaine Zhao
+
 Results: a yelling advantage breaks to finals, wuhan haifa powered up remix breaks to semifinals
 
 Advait Sangle ties for 8th best speaker
+
+<blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DXfBFv6GaAE/" data-instgrm-version="14"><a href="https://www.instagram.com/p/DXfBFv6GaAE/">View this post on Instagram</a></blockquote> <script async src="//www.instagram.com/embed.js"></script>
+
+## Leger Cup 2026
+
+Team Waterloo: Nyx Kucharski and Sarah Bansal
+
+Team Waterloo: Jonathan Lyashko and Ted Ren
+
+Team Hybrid: Shira Jafri and Noor
+
+Results: Sarah Bansal places top novice speaker
+
+Nyx Kucharski places 8th best open speaker
+
+Ted Ren places 9th best open speaker
+
+<blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DXezYW7kSns/" data-instgrm-version="14"><a href="https://www.instagram.com/p/DXezYW7kSns/">View this post on Instagram</a></blockquote> <script async src="//www.instagram.com/embed.js"></script>
 
 ## Seagram's IV 2026
 
@@ -277,11 +299,25 @@ Tabs: Ted Ren
 
 Equity: Alice Qi
 
-Judges: Elizabeth, Guo Chen, Jessica Chen, Jessica Tobin, Nyx Kucharski and Sarah Bansal
+Judges: Advait Sangle, Elizabeth, Guo Chen, Jessica Chen, Jessica Tobin, Jonathan Lyashko, Nyx Kucharski, Sarah Bansal, Taira Mehta and Ted Ren
 
 Results: Advait Sangle, Guo Chen, Jessica Chen, Jessica Tobin, Jonathan Lyashko, Taira Mehta and Ted Ren break as judges
 
 Acon Lin places 3rd best novice speaker
+
+<blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DVejcgomRn_/" data-instgrm-version="14"><a href="https://www.instagram.com/p/DVejcgomRn_/">View this post on Instagram</a></blockquote> <script async src="//www.instagram.com/embed.js"></script>
+
+## Cornell Novice Nationals 2026
+
+Team Waterloo SL: Simran Singh and Mohamed Lateef
+
+<blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DV8sn2qDfOe/" data-instgrm-version="14"><a href="https://www.instagram.com/p/DV8sn2qDfOe/">View this post on Instagram</a></blockquote> <script async src="//www.instagram.com/embed.js"></script>
+
+## Sutherland IV 2026
+
+Team Hybrid: Jonathan Lyashko and Nirvan Bose
+
+<blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DV8sn2qDfOe/" data-instgrm-version="14"><a href="https://www.instagram.com/p/DV8sn2qDfOe/">View this post on Instagram</a></blockquote> <script async src="//www.instagram.com/embed.js"></script>
 
 ## McGill IV 2026
 
@@ -295,23 +331,31 @@ Team Hybrid UW(O)DS AA: Acon Lin and Aarian Bhakoo
 
 Team Waterloo SM: Simran Singh and Mohamed Lateef
 
-Results: Waterloo Je Suis Geek en Tabarnak breaks to semifinals
+Judge: Ted Ren
+
+Results: Waterloo Je Suis Geek en Tabarnak breaks 4th to semifinals
 
 Acon Lin ties for 10th best novice speaker
+
+<blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DV9yEpnmTLY/" data-instgrm-version="14"><a href="https://www.instagram.com/p/DV9yEpnmTLY/">View this post on Instagram</a></blockquote> <script async src="//www.instagram.com/embed.js"></script>
 
 ## Ottawa IV 2026
 
 Team Waterloo goosing it at rizz club: Ted Ren and Jonathan Lyashko
 
-Team Waterloo ZL: Acon Lin
+Team Waterloo ZL: Acon Lin and Elaine Zhao
 
 Team Hybrid westerloo: Arman Sydykhanov and Richard Sonibare
+
+Judge: Jessica
 
 Results: westerloo breaks to novice finals
 
 Acon Lin ties for 5th best novice speaker
 
 Arman Sydykhanov places 9th best novice speaker
+
+<blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DV8sn2qDfOe/" data-instgrm-version="14"><a href="https://www.instagram.com/p/DV8sn2qDfOe/">View this post on Instagram</a></blockquote> <script async src="//www.instagram.com/embed.js"></script>
 
 ## Sofia World Universities Debating Championship 2026
 
@@ -328,3 +372,5 @@ Results: Waterloo A finishes on 17 points and breaks to partial double octofinal
 Waterloo B finishes on 15 points, Waterloo C finishes on 12 points
 
 Ted Ren chairs 4 rounds
+
+<blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DU9U-cfmZTs/" data-instgrm-version="14"><a href="https://www.instagram.com/p/DU9U-cfmZTs/">View this post on Instagram</a></blockquote> <script async src="//www.instagram.com/embed.js"></script>

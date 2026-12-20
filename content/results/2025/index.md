@@ -71,6 +71,8 @@ Acon Lin places 2nd best novice speaker
 
 Jessica Chen and Akshat break as judges
 
+<blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DSRHzqCDJD1/" data-instgrm-version="14"><a href="https://www.instagram.com/p/DSRHzqCDJD1/">View this post on Instagram</a></blockquote> <script async src="//www.instagram.com/embed.js"></script>
+
 ## Chancellor's Cup 2025
 
 Team Hybrid stealing alex zhu's partner pt 1: Ted Ren and David Zu
@@ -85,13 +87,15 @@ Team UW SM: Simran Singh and Mohamed Lateef
 
 Equity: Alice Qi
 
-Judges: Emma Greenley, Madhav Malhotra and Jessica Chen
+Judges: Emma Greenley, Madhav Malhotra and Jessica Chen (panels grand finals)
 
 Results: Hybrid stealing alex zhu's partner pt 1 breaks to open semifinals, UW 404 appendix not found breaks to novice finals
 
 Ted Ren places 9th best open speaker
 
 Jessica Chen breaks as a judge
+
+<blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DSMhGHvDvi6/" data-instgrm-version="14"><a href="https://www.instagram.com/p/DSMhGHvDvi6/">View this post on Instagram</a></blockquote> <script async src="//www.instagram.com/embed.js"></script>
 
 ## Unity Cup 2025
 
@@ -107,7 +111,11 @@ CA: Ted Ren
 
 Results: Waterloo six seeeven wins the Novice Championship, Waterloo Group 7 💎 💰 🪜 🔦 🥷 breaks to novice finals, Overprotective Older Siblings breaks to open semifinals
 
+Waterloo Bakanation ✊🏽 is the reserve novice break
+
 Ted Ren breaks as a judge and chairs novice finals
+
+<blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DR_psmCjvc5/" data-instgrm-version="14"><a href="https://www.instagram.com/p/DR_psmCjvc5/">View this post on Instagram</a></blockquote> <script async src="//www.instagram.com/embed.js"></script>
 
 ## Oxford Charity Open 2025
 
@@ -127,11 +135,13 @@ Team recent sad relationship spec holders: Jaclyn Wang and Acon Lin
 
 Equity: Alice Qi
 
-Judges: Emma Greenley and Shira Jafri
+Judges: Alice Qi, Emma Greenley and Shira Jafri
 
-Results: Waterloo taira ⊕ alex breaks to quarterfinals
+Results: Waterloo taira ⊕ alex breaks 10th to quarterfinals, Waterloo LM is the reserve novice break
 
 {{< youtube xNyV8NPOKOU >}}
+
+<blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DRF9GBgEbT0/" data-instgrm-version="14"><a href="https://www.instagram.com/p/DRF9GBgEbT0/">View this post on Instagram</a></blockquote> <script async src="//www.instagram.com/embed.js"></script>
 
 ## Central Novice 2025
 
@@ -154,6 +164,8 @@ Arman Sydykhanov places 8th best open speaker and top NHSE speaker
 Ally MacLeod places 5th best NHSE speaker
 
 Charlie Zhao places 9th best NHSE speaker
+
+<blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DQDko92DDAp/" data-instgrm-version="14"><a href="https://www.instagram.com/p/DQDko92DDAp/">View this post on Instagram</a></blockquote> <script async src="//www.instagram.com/embed.js"></script>
 
 ## Princeton IV 2025
 
@@ -241,6 +253,8 @@ Jessica Chen places 4th best novice speaker
 
 {{< youtube 8MTy3XhJ6eA >}}
 
+<blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DMEMzw3ArxL/" data-instgrm-version="14"><a href="https://www.instagram.com/p/DMEMzw3ArxL/">View this post on Instagram</a></blockquote> <script async src="//www.instagram.com/embed.js"></script>
+
 ## Zagreb Pre-EUDC 2025
 
 Team Waterloo still waiting for the 504 streetcar: Alex Zhu and Advait Sangle
@@ -255,9 +269,13 @@ Team Waterloo 2: Elaine Zhao and Taira Mehta
 
 Team Waterloo 3: Nihal Ahmed and Jaclyn Wang
 
+Tournament Director: Samuel Bai
+
 Judge: Guo Chen
 
-Results: Guo Chen breaks as a judge
+Results: Guo Chen breaks as a judge, panels quarterfinals and grand finals
+
+<blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DIHS_pPuomE/" data-instgrm-version="14"><a href="https://www.instagram.com/p/DIHS_pPuomE/">View this post on Instagram</a></blockquote> <script async src="//www.instagram.com/embed.js"></script>
 
 ## McGill IV 2025
 
@@ -277,6 +295,8 @@ Judges: Muriel Wang and Nihal Ahmed
 
 Results: HH/UW BG breaks to semifinals, UW SR and UW ZM break to quarterfinals
 
+<blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DHSGiQ7s45Q/" data-instgrm-version="14"><a href="https://www.instagram.com/p/DHSGiQ7s45Q/">View this post on Instagram</a></blockquote> <script async src="//www.instagram.com/embed.js"></script>
+
 ## Canadian Parliamentary National Championship 2025
 
 Team UWaterloo x UofT tsundere: Guo Chen and Cam
@@ -290,6 +310,8 @@ Results: UWaterloo x UofT tsundere breaks to semifinals, Waterloo Batson Banks b
 Ted Ren places 5th best open speaker
 
 Guo Chen places 6th best open speaker
+
+<blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DHADffDM87C/" data-instgrm-version="14"><a href="https://www.instagram.com/p/DHADffDM87C/">View this post on Instagram</a></blockquote> <script async src="//www.instagram.com/embed.js"></script>
 
 ## Leger Cup 2025
 
