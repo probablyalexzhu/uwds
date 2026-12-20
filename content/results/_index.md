@@ -5,7 +5,7 @@ showDate: false
 showWordCount: false
 showReadingTime: false
 
-summary: "We've been around for a while and the results speak for themselves."
+summary: "Results over four decades of debating, across Canada and the world."
 showSummary: true
 showAuthor: false
 showComments: false
@@ -14,5 +14,5 @@ showPagination: false
 ---
 
 {{< lead >}}
-We've been around for a while and the results speak for themselves.
+Results over four decades of debating, across Canada and the world.
 {{< /lead >}}
